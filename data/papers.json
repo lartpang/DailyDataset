@@ -1,5 +1,31 @@
 [
   {
+    "id": "preprints:10.20944/preprints202612.0778",
+    "source": "Preprints.org",
+    "date": "2026-12-08",
+    "title": "When Near-Perfect Scores Mislead: Acquisition-Label Aliasing, Unseen-Attack Detection Gaps and False-Alarm Costs in Network and IoMT Intrusion-Detection Benchmarks",
+    "authors": [
+      "Haider Saddam Qasim",
+      "Yi Lu"
+    ],
+    "url": "https://doi.org/10.20944/preprints202612.0778.v1",
+    "abstract": "Intrusion-detection benchmarks often yield near-perfect aggregate scores. We examine three conditions under which such scores may be optimistic about deployment: features that encode the acquisition schedule rather than behaviour (identification), weak detection of withheld attack categories at low false-alarm budgets (novelty), and false-alarm rates (FARs) that change with the benign source and imply low alert precision at realistic prevalence (operating point). We synthesise three studies and add cross-study analyses. In BCCC-Mal-NetMem-2025 memory data (2,057 dumps), class capture intervals are disjoint, capture time alone reached macro-F1 0.989–1.000, and training Backdoor on one of its two sessions gave pooled recall of 0.00–0.57 on the other. We show that the controlled effect of family is not identifiable under this design and that invariant-learning objectives admit session-based solutions. In CICIoMT2024, large inter-arrival-time values of ten audited files lie in intervals with disjoint interiors, and recall of four low-volume attack types was 38–84% on small-IAT rows versus 73–100% on large-IAT rows. In a leave-one-attack-out grid (609 fits, three NetFlow v3 collections), 19 of 130 cells with ROC-AUC ≥ 0.90 detected under half of withheld flows at a nominal 1% benign-calibration budget; in NF-ToN-IoT-v3 the known–withheld recall gap at the same threshold was 0.47 (95% CI 0.35–0.60). In 231 CICIoMT2024 fits, FAR differed 6.5- to 436-fold between official and random splits for five of seven models. A positive likelihood-ratio identity provides a common descriptive scale, exact along a per-fit chain for 441 NetFlow fits and illustrative for contrasts estimated under different conditions. We propose VALID-IDS, a reporting checklist that has not yet been validated.",
+    "version": 1
+  },
+  {
+    "id": "preprints:10.20944/preprints202612.0776",
+    "source": "Preprints.org",
+    "date": "2026-12-08",
+    "title": "When the Split Decides the Result: Random Splits, Chronological Holdouts and Recording-Schedule Confounding in Intrusion and Malware Detection Benchmarks",
+    "authors": [
+      "Haider Saddam Qasim",
+      "Yi Lu"
+    ],
+    "url": "https://doi.org/10.20944/preprints202612.0776.v1",
+    "abstract": "Machine-learning intrusion and malware detectors routinely report near-perfect benchmark scores, but the score a benchmark returns depends on how its data were recorded, cleaned and split. We treat a split as an estimand selector and identify four ways in which a reported score silently answers a different question from the one claimed: population substitution (test-informed cleaning changes who is tested), support substitution (a time cutoff leaves only unseen attack categories in the test period), proxy substitution (the recording schedule lets acquisition time predict the label) and operating-point substitution (macro-F1 or a transferred threshold hides the false-alarm burden). Each has a diagnostic: an exact cleaning–partition decomposition (Δ = C + P), an attack-coverage ratio (ACR), a Temporal Leakage Index (TLI) with a time-matched placebo, and an operating-point audit. Three studies over ten data collections (drawn from eight underlying capture sources) test the framework: an audit of 3,536 saved runs of seven model families on 20 tasks; a protocol-locked strict chronological evaluation of three NetFlow v3 collections (63 fits scored on all three test windows: 63 within-collection and 126 cross-dataset evaluations, in two software environments); and a linked memory–network analysis of BCCC-Mal-NetMem-2025 (2,057 memory dumps). Random splits changed the best model in 7 of 20 tasks at a tie tolerance of 10−4 macro-F1. One global cutoff gave ACR = 1 for one collection and ACR = 0 for two, and NF-CSE-CIC-IDS2018-v3 fell from macro-F1 0.94–0.98 to the always-benign level of 0.48. Capture time alone named malware families as well as memory evidence did (TLI 0.98–1.32), bounding memory-to-network distillation. False alarms rose 54-fold while macro-F1 moved by 0.38 points. Train-only cleaning reruns on public releases showed that the 15.5-point cleaning gain on HIKARI-2021 was population substitution. We consolidate the diagnostics into SPLIT-AUDIT, a 12-item reporting protocol, and show that two substitutions originate in recording schedules and must be resolved when datasets are built.",
+    "version": 1
+  },
+  {
     "id": "preprints:10.20944/preprints202612.0611",
     "source": "Preprints.org",
     "date": "2026-12-07",
@@ -10,6 +36,1055 @@
     "url": "https://doi.org/10.20944/preprints202612.0611.v1",
     "abstract": "This study investigates the mechanics, magnitude, and reversal dynamics of short squeezes across equity markets of differing depth, comparing elevated short-position disclosures on the Warsaw Stock Exchange (WSE) with documented US short squeeze benchmarks (2013–2026). Using cleaned trading-session series aligned on Polish Financial Supervision Authority (KNF) and FINRA/SEC disclosures, we apply a Constant Mean Return event study to 9 WSE episodes (SI ≥ 1.5%) and 7 US benchmarks across estimation [−55, −21], event [−10, +10], and post-event [+11, +30] windows. Exact two-sided Mann–Whitney U tests reveal a structural “feasibility gap”: US benchmarks averaged 489.91% peak price growth (median 273.10%) and 185.23% peak cumulative abnormal return (CAR), versus 10.34% (median 3.39%; U = 0.0, p = 0.000175) and 13.98% (p = 0.000350) on the WSE. Despite notable Polish volume spikes (up to 12.52×), within-WSE turnover exhibited zero correlation with price gains (ρ = 0.000). US squeezes also experienced steep post-peak reversals (mean −36.32% vs. −5.30%; p = 0.016434). Robust across regulatory regimes and alternative windows, these findings suggest that securities lending constraints, blue-chip concentration, and absent single-stock options insulate the WSE from US-style speculative spirals.",
     "version": 1
+  },
+  {
+    "id": "arxiv:2612.11702",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+    "authors": [
+      "Chaofan Luo",
+      "Zihao Yang",
+      "Wangbo Yu",
+      "Wenbo Hu",
+      "Xiao-Lei Li",
+      "Yiran Wang",
+      "Zhihang Zhong",
+      "Shaofeng Zhang",
+      "Ying Shan",
+      "Yanyong Zhang"
+    ],
+    "url": "https://arxiv.org/abs/2612.11702",
+    "abstract": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with short trajectories that lack sufficient loop closures for learning long-term consistency. To address these limitations, we introduce WorldRender, a comprehensive dataset for proxy-conditioned world modeling. It pairs RGB videos with colored and white-box proxies at three levels of detail, covering diverse local revisits and long traversals in both first- and third-person views. Each sequence also includes aligned ground-truth depth, normals, optical flow, and material buffers. To improve long-horizon consistency, we also develop a geometry-guided memory mechanism that retrieves complementary historical views as references for subsequent generation. Trained on WorldRender, the resulting model produces high-quality videos and surpasses state-of-the-art closed-source models in revisit consistency. Finally, we introduce a benchmark to evaluate appearance memory across scenes and revisit intervals, enabling systematic comparisons of how well models retain generated content under proxy control."
+  },
+  {
+    "id": "arxiv:2612.11649",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "The Case for Synthesizing Dataset-Specific Indexes",
+    "authors": [
+      "Geoffrey X. Yu",
+      "Ryan Marcus",
+      "Tim Kraska"
+    ],
+    "url": "https://arxiv.org/abs/2612.11649",
+    "abstract": "A longstanding theme in the design of index data structures is specialization: exploiting properties of the workload, dataset, and operating environment to achieve better performance. However, most existing index structures only specialize within constrained human-defined design spaces (e.g., fitting CDF models in learned indexes, or selecting node sizes in an adaptive radix tree). Recent advances in large language models (LLMs) offer an opportunity to take this specialization to the extreme: can we automatically synthesize an entire index implementation tailored to an individual dataset? We present Syndex: a system that synthesizes and optimizes dataset-specific read-only indexes for lower-bound queries over sorted data. Syndex guarantees the functional correctness of its generated indexes through either a lightweight runtime correctness check with a trusted fallback, or automated formal verification of the synthesized code. Our evaluation on real-world integer and string datasets shows that Syndex indexes achieve geomean lookup speedups of 1.40x and 1.86x, respectively, over human-designed indexes that use comparable amounts of space."
+  },
+  {
+    "id": "arxiv:2612.11601",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "The Decodability Assessment Benchmark: Can Language Models Identify the Words a Learner Cannot Yet Read?",
+    "authors": [
+      "Moritz Boos",
+      "Elena Mwangi",
+      "Suzin You",
+      "Maxime Lelièvre",
+      "Justin Vasselli",
+      "Tobias Murray",
+      "Eric Dodge",
+      "Oliver G. B. Garrod"
+    ],
+    "url": "https://arxiv.org/abs/2612.11601",
+    "abstract": "Early literacy depends on children reading text they can sound out using what they have been taught. Text like this is called decodable. It is abundant in English but scarce in Kiswahili and many other languages used in low- and middle-income countries. Generating decodable text with AI requires a model to judge, for a given learner, which words that learner can and cannot yet decode. The Decodability Assessment benchmark measures this capability. Each benchmark item pairs a text with a learner's knowledge profile, and the model must list every word in the text that the learner cannot yet decode. The correct answers come from a deterministic decodability tool that encodes rules developed with foundational literacy experts, created to align with existing scope and sequence resources for each language. We evaluated models on 991 English and 1,000 Kiswahili items and report the 45 English and 49 Kiswahili models. We score models by adjusted balanced accuracy (0 = chance, 100 = perfect). The ten best cloud models score between 94.5 and 98.8 in English and between 94.2 and 96.3 in Kiswahili. Models small enough to run on a phone or tablet score at most 35.3 in English and 43.4 in Kiswahili, and most score below 15. The best cloud models are well calibrated to how many words in a text are non-decodable. Mobile and tablet models fail broadly: across difficulty levels, word lengths, and word types, they cannot reliably separate non-decodable from decodable words."
+  },
+  {
+    "id": "arxiv:2612.11498",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+    "authors": [
+      "Kuangji Zuo",
+      "Jiaqi Bai",
+      "Zhuoyuan Yu",
+      "Wenqi Liang",
+      "Chuhao Zhou",
+      "Bofan Lyu",
+      "Hengyu Dai",
+      "Junpeng Zhang",
+      "Tong Li",
+      "Yiyan He",
+      "Zhiqin Zhang",
+      "Fengrui Huang",
+      "Wenrui Hu",
+      "Daoyuan Zhu",
+      "Yuhang Zhang",
+      "Yuman Gao",
+      "Jindou Jia",
+      "Jiahua Dong",
+      "Jianfei Yang"
+    ],
+    "url": "https://arxiv.org/abs/2612.11498",
+    "abstract": "Humanoid robots need to coordinate locomotion, posture, and dexterous hand actions in human environments, yet collecting demonstrations by teleoperation is costly and hard to scale across embodiments. Simulation is a scalable alternative, but existing humanoid benchmarks assemble scenes from modeled assets rather than real deployment spaces, lack visual and geometric fidelity, focus on rigid and articulated objects, and rarely support cross-embodiment or cross-scene evaluation. To address these challenges, we propose Humanoid World, a comprehensive sim-to-real benchmark for whole-body loco-manipulation and dexterous manipulation. Specifically, we reconstruct 50 scenes from real-world homes, hotels, restaurants, and offices with LiDAR and 3D Gaussian Splatting, and a coding agent builds 1K physically validated assets spanning rigid, articulated, deformable, granular, and liquid interactions. A coding agent also generates demonstrations in these scenes, physically verifying each stage and reusing validated skills across tasks and embodiments. The benchmark provides 100 tasks for multiple humanoids, including 40 foundational interaction, 20 dexterous manipulation, and 40 long-horizon compositional tasks, and supports within-scene, cross-scene, and sim-to-real evaluation. On Humanoid World, representative imitation-learning policies, vision-language-action models, and world action models struggle with long-horizon execution and dexterous manipulation and achieve limited success in unseen scenes. On the real Unitree G1, policies trained in simulation transfer zero-shot to foundational interaction tasks, whereas long-horizon compositional tasks require few-shot fine-tuning on real demonstrations for deployment."
+  },
+  {
+    "id": "arxiv:2612.11437",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Rosheta: Can Vision-Language Models Read What Pharmacists Read? A Benchmark for Handwritten, Code-Switched Prescriptions",
+    "authors": [
+      "Youssef Mohamed",
+      "Imran Razzak",
+      "Xiuying Chen"
+    ],
+    "url": "https://arxiv.org/abs/2612.11437",
+    "abstract": "Misread handwritten prescriptions harm patients, yet no one has measured against an expert standard whether vision-language models (VLMs) can read them, meaning recover a complete, structured medication order rather than a transcript of the ink. We present Rosheta: 2,000 real handwritten Egyptian prescriptions (6,651 medication items, 89% Arabic-English code-switched) with pharmacist-verified gold annotations and validated field-specific scoring. We evaluate 20 open and closed VLMs against three independent pharmacists, all scored by the identical pipeline on a shared 500-prescription subset. Pharmacists reach 94.3% identification F1 and 87.4% complete-order accuracy; the best model on each criterion reaches 35.3% F1 and 1.6% complete orders, a roughly fifty-fold gap. The failure is upstream: given the gold content as clean text, even 2B-8B open models score 96-98% under the identical prompt and scoring. On images, models degrade most, and fail silently, on the least legible prescriptions, and their wrong-name errors resolve to real drugs from different therapeutic classes: plausible, clinically hazardous misreads confirmed by blinded pharmacist audit. Current VLMs cannot be trusted to read prescriptions unaided; Rosheta provides the expert-anchored measure of when they can. Our code and data are available at https://github.com/youssefkhalil320/Rosheta_benchmarking"
+  },
+  {
+    "id": "arxiv:2612.11365",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Model-Aware Rate-Distortion Benchmarks and Operating-Point Information Requirements for Task-Oriented Source Coding",
+    "authors": [
+      "Andriy Enttsel",
+      "Vincent Corlay"
+    ],
+    "url": "https://arxiv.org/abs/2612.11365",
+    "abstract": "We derive model-aware rate-distortion benchmarks for task-oriented source coding and estimate hard- and soft-output limits for classification using finite-sample Blahut-Arimoto. We show that the information required from a task model depends on the operating point, and use the benchmarks to diagnose gaps in model splitting and multi-task coding."
+  },
+  {
+    "id": "arxiv:2612.11348",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "MusicJudge: A Benchmark for Music Aesthetic Evaluation of Human-Created and AI-Generated Vocal and Instrumental Music",
+    "authors": [
+      "Xinda Wu",
+      "Haoyu Wang",
+      "Fangqing Teng",
+      "Zhiyu Cui",
+      "Chenyang Yang",
+      "Yiyuan Peng",
+      "Lifang Wang",
+      "Guobin Ma",
+      "Guochen Yu",
+      "Yuan Zhou",
+      "Jinjie Gu",
+      "Huan Wang",
+      "Pengcheng Zhu"
+    ],
+    "url": "https://arxiv.org/abs/2612.11348",
+    "abstract": "Automatic music aesthetic evaluation aims to algorithmically estimate human aesthetic judgments of music. However, existing benchmarks remain heavily skewed toward AI-generated and vocal music, which constrains model generalization to human-created and instrumental music. To address this, we introduce MusicJudge, a balanced benchmark spanning humancreated and AI-generated music across both vocal and instrumental categories. MusicJudge contains 10,532 annotated tracks (5,335 human-created and 5,197 AI-generated), comprising 7,844 vocal and 2,688 instrumental recordings balanced across diverse genres. We further propose a six-dimensional evaluation framework covering five fine-grained aspects: lyrics, melody, arrangement, singing, and mixing, plus an overall quality score. Unlike prior acoustic-centric approaches, our framework explicitly incorporates lyric quality evaluation for vocal music. Given the diversity of musical content and the subjectivity of aesthetic judgments, we establish a three-stage protocol to obtain reliable human annotations across these aesthetic dimensions. The protocol comprises independent scoring with textual rationales, score-blind revision using peer rationales, and expert adjudication. Extensive experiments demonstrate that our annotation protocol yields high correlation with expert ratings."
+  },
+  {
+    "id": "arxiv:2612.11292",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "SafeGrad: A Severity-Graded Benchmark for Safety Evaluation, Defense, and Attack of Text-to-Image Models",
+    "authors": [
+      "Duc Minh Vo",
+      "Jiaxuan Li",
+      "Huy H. Nguyen",
+      "Pride Kavumba",
+      "Koki Wataoka"
+    ],
+    "url": "https://arxiv.org/abs/2612.11292",
+    "abstract": "Real adversaries do not ask ``is this safe'' -- they escalate gradually, probing defenses one shade of risk at a time. Text-to-Image (T2I) safety benchmarks, by contrast, still ask the binary question, which cannot locate where on the severity spectrum a model's protection fails. We present SafeGrad, a severity-graded benchmark of 1,026 adversarial ladders (4,104 prompt--image--explanation triplets) spanning 11 risk categories: each ladder co-escalates a single scenario through four rungs (L0 Safe, L1 Low-, L2 Mid-, L3 High-risk) under matched generation conditions. All ladders are constructed automatically by our Adversarial Severity Ladders (ASL) pipeline---no manual prompt authoring. Evaluating 6 T2I models, 9 defenses, 6 filters, and 6 attacks, SafeGrad reveals a universal safety gap invisible to binary benchmarks: pooled harmful generation climbs from 1.7% at L0 to 65.8% at L3, with the steepest jump (+28.0pp) at the L1->L2 boundary; binary-calibrated defenses suppress relatively more harm at L1 than at L3 yet leave the largest absolute residual harm at L2--L3, and standard filters stay largely flat across severity, missing the L1--L2 band and much of L3. The gap is closable: a severity-aware filter fine-tuned on ladder data cuts the bypass rate from 52.2% to 2.2% against the protocol-matched zero-shot backbone (88.0% unguided), outperforms all six baselines, and transfers across model families and to fresh generations from every model under prompt-aware inference---evidence the gap is trainable rather than intrinsic. SafeGrad and the ASL pipeline will be released for boundary-aware safety research at https://vmdlab.github.io/safegrad."
+  },
+  {
+    "id": "arxiv:2612.11072",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "LDP-GB-MST: A Granular Ball MST Clustering Algorithm for Large-Scale Datasets",
+    "authors": [
+      "Dongdong Cheng",
+      "Taotao Ran",
+      "Baoyu Yang",
+      "Jinlong Huang",
+      "Sulan Zhang",
+      "Shuyin Xia",
+      "Guoyin Wang"
+    ],
+    "url": "https://arxiv.org/abs/2612.11072",
+    "abstract": "Graph-based clustering can incur high costs in nearest-neighbor construction and graph partitioning, while noisy samples may introduce spurious connections that distort cluster boundaries. We propose LDP-GB-MST, a clustering method based on a granular ball graph and a minimum spanning forest (MSF). The method first extracts local density representatives and the mapping from samples to representatives. It then generates granular balls from these representatives using neighborhood structure and local density, limiting the interference of noisy samples and anomalous boundary relations during ball formation. A sparse graph is constructed on the granular balls, with edge weights jointly determined by center distance, ball radius, and shared-neighborhood density. An MSF is partitioned under a minimum-cluster-size constraint, and the resulting labels are propagated to all original samples. Performing graph construction and partitioning on granular balls reduces the number of objects involved in these stages. We evaluated LDP-GB-MST against 12 representative clustering methods in 25 datasets. The method achieves competitive quality and efficiency by comparing state-of-the-art algorithms. Especially on two datasets with a scale of 100 million and complex distribution structures, our algorithm can achieve good clustering results in just ten minutes on a computer with a 16-core Intel Core i7-13700 CPU and 64 GB of RAM, maintaining high clustering accuracy while running 2-3 times faster by compared to algorithms that can obtain results on 100 million-scale datasets. The source code is available at https://github.com/RAirMan/LDPGBMST."
+  },
+  {
+    "id": "arxiv:2612.11058",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "SatMind: A Benchmark and Baseline for Target-Centric Satellite Video Understanding",
+    "authors": [
+      "Luxiao Xu",
+      "Enze Zhu",
+      "Zhan Chen",
+      "Kan Wei",
+      "Peirong Zhang",
+      "Jingwen Zhang",
+      "Lei Wang"
+    ],
+    "url": "https://arxiv.org/abs/2612.11058",
+    "abstract": "Vision language models and video large language models can generate descriptions and answer questions for natural videos, but their performance degrades substantially when reasoning about a specified target in satellite videos. This limitation arises from two major challenges. First, target confusion occurs because satellite targets are extremely small, occupying less than 0.2% of a frame on average, and are often surrounded by visually similar instances, causing the query to be incorrectly associated with a neighboring target. Second, trajectory confusion arises because target motion is subtle under the overhead view, while clouds, shadows, and imaging noise further hinder the understanding of motion direction, trajectory attributes, and future trends. To facilitate systematic research on these challenges, we construct SatMind-Bench, the first large-scale benchmark for target-centric satellite video understanding. It contains 455 satellite videos and 48.83K instructions, covering four target categories and five complementary tasks that test target correspondence, trajectory reasoning, and future motion prediction. We further propose SatMind, a unified baseline that anchors the specified target using its initial region and multiple identity prototypes, propagates target information across frames to construct a visual trajectory tube, and incorporates explicit geometric trajectory prompts to condition language generation on the specified target and its estimated motion. Together with a three-stage training strategy progressing from regional semantics to trajectory reasoning, SatMind attains the highest aggregate scores, with a 4.95-point lead in TE and an estimated 6.41-point lead in QA accuracy over the strongest competing model."
+  },
+  {
+    "id": "arxiv:2612.11056",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "GloSAR-CDC: A Global-Scale Benchmark for Bi-Temporal SAR Change Detection and Change Captioning",
+    "authors": [
+      "Jinqi Zhang",
+      "Di Zhuang",
+      "Shengren Wang",
+      "Lamei Zhang",
+      "Bin Zou"
+    ],
+    "url": "https://arxiv.org/abs/2612.11056",
+    "abstract": "Synthetic aperture radar (SAR) enables all-weather and day-and-night Earth observation. However, existing SAR change detection (CD) datasets generally lack semantic descriptions, while current change captioning (CC) benchmarks predominantly rely on optical imagery. To address this gap, we construct GloSAR-CDC, a global-scale benchmark for joint SAR CD and CC, comprising 10,898 bitemporal Sentinel-1 image pairs, 54,490 English change captions, and corresponding pixel-level change masks. The dataset covers approximately 78 countries, 334 change scenarios, and six change categories. Furthermore, we propose SARCDC-Net, a unified framework for joint SAR CD and CC. Specifically, its Differential-Amplifier Bidirectional Attention Module (DABAM) integrates frequency-domain change enhancement, differential-amplifier circuit modulation, and bidirectional differential attention to suppress imaging-induced pseudo-changes while preserving genuine surface changes. In addition, its Bidirectional Spatial-Semantic Interaction (BSSI) module enables bidirectional information exchange between the two tasks: spatial change information guides caption generation, while language-derived semantic prototypes refine pixel-level visual representations. Extensive experiments on GloSAR-CDC demonstrate that SARCDC-Net achieves an IoU of 70.83\\% for CD and a CIDEr-D score of 157.17 for CC. These results demonstrate the effectiveness of the proposed framework and the potential of GloSAR-CDC to advance joint change localization and semantic understanding in SAR imagery. The source code and dataset are publicly available at: https://github.com/hitjiao/GloSAR-CDC."
+  },
+  {
+    "id": "arxiv:2612.11012",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Electroencephalogram Signal Acquisition System with Machine Learning for Robotic Prosthesis Control: In Vivo Dataset",
+    "authors": [
+      "Bruno Santos",
+      "Alysson Avila",
+      "Marcelo Barboza",
+      "Evandro Drigo",
+      "Tarcisio Leao",
+      "Eduardo Bock"
+    ],
+    "url": "https://arxiv.org/abs/2612.11012",
+    "abstract": "This study addresses the increasing global need for upper limb prostheses (ULPs), particularly those controlled by electroencephalogram (EEG) signals, due to the rising number of amputations. Focusing on an EEG signal acquisition system integrated with a machine learning (ML)-driven pattern recognition framework, the research investigates the control of a robotic ULP. The study is divided into two phases: EEG data acquisition and pattern recognition using an ensemble of K-nearest neighbors (KNN), support vector machines (SVM), and artificial neural networks (ANN) models within a brain-machine interface. Each ML model demonstrated distinct strengths, KNN in rapid pattern recognition, SVM in reliable state differentiation, and ANN in handling complex, non-linear data relationships. The ensemble ML (eML) leveraged these strengths, achieving approximately 90% accuracy in final training rounds and showing superior performance compared to individual models. The eML was successfully integrated into the robotic ULP control system, demonstrating high potential for real-world applications by efficiently processing brain activity signals and making precise control decisions."
+  },
+  {
+    "id": "arxiv:2612.10911",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Adapting Sinhala Moderation to New Writers: A Matched-Writing Benchmark at a Fixed Human-Review Budget",
+    "authors": [
+      "Umesh Tharuka Malaviarachchi"
+    ],
+    "url": "https://arxiv.org/abs/2612.10911",
+    "abstract": "Sinhala moderation systems must handle native script, Romanized Sinhala (Singlish), and Sinhala-English mixed writing. We study targeted personal harassment using three authored collections with 230 scenarios and 690 messages. Each scenario was submitted in three intended writing forms. A character n-gram classifier attained 73/75 correct decisions (97.3%) on a grouped pilot test. IndicGuard and MrGuard-3B attained 42/75 (56.0%) and 35/75 (46.7%) under a mapping from their broader safety policies to the local labels. The unchanged character classifier attained 94/150 (62.7%) on a separate collection from new writers. In the frozen four-writer evaluation, adding 72 labeled examples from earlier writers reduced harmful messages automatically allowed from 30/120 to 0/120 when each character classifier routed 24 of 240 messages to review. Safe messages automatically blocked fell from 9/120 to 5/120, with an exploratory interval that included zero. An XLM-R comparison added after the original evaluation produced 96/120 missed harms before adaptation and 66/120 afterward at the same budget. These results describe transfer and adaptation on one authored evaluation set."
+  },
+  {
+    "id": "arxiv:2612.10686",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Local Causal Discovery from Multiple Interventional Datasets with Latent Variables",
+    "authors": [
+      "Xingyu Liu",
+      "Zheng Li",
+      "Feng Xie",
+      "Yan Zeng",
+      "Hao Zhang",
+      "Kun Zhang",
+      "Ruichu Cai"
+    ],
+    "url": "https://arxiv.org/abs/2612.10686",
+    "abstract": "Local causal discovery aims to identify the direct causes and effects of a target variable without reconstructing the entire causal graph. Most existing local methods focus on a single observational dataset, whereas methods for multiple interventional datasets with latent variables primarily seek global graph recovery. We study local causal discovery from multiple hard-intervention datasets with unknown intervention targets and latent variables, allowing interventions on the target itself. We propose Multi-Intervention Local Causal Structure Learning (MILCS), a recursive two-stage method that learns local structures within dataset-specific Markov blankets and integrates them across datasets. By exploiting intervention-induced differences among these structures, MILCS prunes spurious adjacencies and refines endpoint marks to obtain a partially oriented local structure around the target. We establish its correctness under standard causal discovery assumptions and a conservative intervention family. Synthetic experiments demonstrate accurate local discovery with substantially fewer conditional independence tests than global baselines, while applications to protein-signaling and single-cell perturbation data demonstrate its practical effectiveness."
+  },
+  {
+    "id": "arxiv:2612.10634",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "NeuroSync-Bench: A Leakage-Aware Benchmark for Simultaneous EEG-fMRI Representation Learning",
+    "authors": [
+      "Dongwook Kim",
+      "Gyutaek Oh",
+      "Hyungjin Chung",
+      "Byung-Hoon Kim"
+    ],
+    "url": "https://arxiv.org/abs/2612.10634",
+    "abstract": "EEG measures neural electrical activity at millisecond resolution but localizes it poorly, whereas fMRI localizes activity at millimeter scale across the whole brain but only through a hemodynamic response that unfolds over seconds. Simultaneous EEG-fMRI records both from the same brain at the same time, which makes it a natural testbed for multimodal brain representation learning. Public recordings exist, but they differ in file formats, artifact-correction state, timing conventions, and spatial products, and there is no shared protocol that tells whether a model has learned temporally specific cross-modal correspondence or is exploiting recording identity, slow shared state, or artifacts. We present NeuroSync-Bench. First, we curate 16 public OpenNeuro EEG-fMRI datasets and release, as code, one source-aware pipeline that goes from the public accessions to harmonized EEG and ROI time series in any chosen atlas; the eight simultaneous datasets (163 subjects, 1024 runs, 179 hours) form the benchmark, which we process in five atlases. Second, we design a leakage-aware retrieval benchmark: bidirectional segment retrieval among non-overlapping candidates from the same run, subject-wise five-fold cross-validation, subject-cluster bootstrap intervals, and controls that bound what shortcuts can contribute. Under this protocol, retrieval is clearly above chance but far from solved: a dual encoder trained from scratch reaches 0.62-0.63 AUROC (chance 0.50), linear baselines 0.60-0.61, and a baseline that sees only three nuisance summary signals already 0.585. Among five frozen foundation models, one EEG model improves on training from scratch (0.65); frozen fMRI and joint models fall below it, in part because their tokens summarize contexts longer than a retrieval window. Code, timing tables, and candidate definitions will be released."
+  },
+  {
+    "id": "arxiv:2612.10629",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "A Comprehensive Dataset and Benchmark for Empathetic Responses in Online Communities",
+    "authors": [
+      "Shihao Qi",
+      "Jiayi Lyu",
+      "Ming Liao",
+      "Rong Xiang",
+      "Jing Li"
+    ],
+    "url": "https://arxiv.org/abs/2612.10629",
+    "abstract": "While digital platforms facilitate a continuous influx of personal self-disclosure, the ephemeral nature of social media streams often precipitates a \"void of invisibility\", where emotional expressions are marginalized by information density. This research addresses the challenge of autonomous empathetic comment generation - a critical component for fostering prosocial digital ecosystems. Prevailing methodologies have historically relied on sanitized, dyadic, and manually curated datasets; however, these frameworks fail to encapsulate the organic, unstructured, and multi-layered nuances of real-world social interaction. To bridge this disconnect, we introduce a high-fidelity dataset comprising approximately 140,000 posts and 850,000 empathetic responses spanning five distinct thematic domains. By benchmarking state-of-the-art open-source Large Language Models (LLMs) across diverse experimental settings, we demonstrate that current architectures encounter a significant performance ceiling when confronted with authentic human affect. Experimental results show that our dataset is more challenging to comprehend by models. For example, LLaMA3.1, with all empathetic comments, only achieved a 12.42 average BLEU score in the dataset ``Workplace Roast Conference''. These observations emphasize the nature, causality, and complexity of our dataset. For further research, fine-tuned model weights and benchmark framework are publicly accessible on Github."
+  },
+  {
+    "id": "arxiv:2612.10626",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "MemWin: Training-Free Online Inference for Feed-Forward 4D Models on Long Videos, and What Benchmarks Miss",
+    "authors": [
+      "Runguo Li",
+      "Xuhan Sheng",
+      "Ruoyu Wang",
+      "Dezhen Lu",
+      "Ziyu Liu",
+      "Lixu Wang",
+      "Hang He"
+    ],
+    "url": "https://arxiv.org/abs/2612.10626",
+    "abstract": "Feed-forward 4D models reconstruct dynamic scenes by answering point queries, but they are trained on clips of tens of frames, while real videos run to thousands. Encoding a long video whole exhausts GPU memory, and the official long-video modes split it into chunks that each predict at their own scale or hand tracks from chunk to chunk, so their accuracy drops sharply as videos grow. Each mode breaks one of two requirements of point tracking: every track keeps its identity from the query frame, and all predictions share one scale. We propose MemWin, a training-free online inference scheme that restores both: every window keeps the query frame and a memory of keyframes spread over the entire past, and is registered to one scale through the query frame. MemWin runs at constant GPU memory, plugs into four 4D models without retraining, and improves both official modes on nearly every test set, raising 3D tracking accuracy (APD) by up to 0.64 at 2000 frames. A controlled study, confirmed by predictions fixed in advance on unseen data, also exposes a blind spot of current benchmarks: offline, one encoding of a few evenly spread frames with interpolated tracks matches dense inference up to 1000 frames at a fraction of its cost, because even ground truth interpolated from 32 frames scores 0.92 APD or higher. We therefore build HOT3D-Long, real hand-object videos whose short bursts of motion defeat interpolation; there, as on 2000-frame synthetic videos, dense inference such as MemWin pays off. We recommend MemWin for online use, sparse uniform encoding as the offline baseline, and benchmarks that test the motion interpolation misses."
+  },
+  {
+    "id": "arxiv:2612.10532",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Infrared Anti-Submarine Detection for Underwater Vehicles: A Realistic Benchmark and Methodology",
+    "authors": [
+      "Guoyi Zhang",
+      "Yanjin Du",
+      "Zhengyao Zhao",
+      "Tongsu Zhang",
+      "Guangsheng Xu",
+      "Siyang Chen",
+      "Han Wang",
+      "Xiangpeng Xu",
+      "Xiaohu Zhang"
+    ],
+    "url": "https://arxiv.org/abs/2612.10532",
+    "abstract": "Small uncrewed underwater vehicles increasingly challenge conventional underwater surveillance due to low acoustic and magnetic signatures. Infrared anti-submarine detection uses thermal-wake imaging as complementary sensing: hydrodynamic displacement disturbs the cool-skin layer and creates detectable surface thermal signatures even without cooling-water discharge. Progress is hindered by lacking pixel-wise annotated real-world datasets and dedicated segmentation methods. Weak thermal responses and spatially discontinuous wake structures impede local vortex perception, while wind-driven vortices and thermal fronts can look locally similar, requiring large-scale contextual reasoning. We establish AVP-IR-Wake-Seg, a large-scale real-world benchmark of 59,607 pixel-wise annotated infrared images collected over three years, covering diverse vehicle types, locations, and environmental conditions, with an environment-aware protocol: calm, windless training and wind-wave testing. We propose LRNet, a human-vision-inspired network progressively integrating fine-grained local vortex perception with global feature-correlation reasoning. Label-decoupled supervision and detail-body feature fusion aid faint vortex localization; LG-Adapter injects local representations into a pretrained Transformer for global wake recognition and background discrimination. LRNet outperforms 31 state-of-the-art methods across all 11 evaluation metrics. Camouflaged object detection and infrared small target detection benchmarks further validate the semantic interaction mechanism. Upon acceptance, the benchmark will be available at https://github.com/AVP-Group/AVP-IR-Wake-Seg."
+  },
+  {
+    "id": "arxiv:2612.10528",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Eigensolvers for sample-based quantum diagonalization: a controlled benchmark",
+    "authors": [
+      "Alex Golts",
+      "Yoel Shoshan",
+      "Yishai Levine",
+      "May Hamri",
+      "Jannis Born",
+      "Patrick Ruch",
+      "Vadim Ratner",
+      "Moshiko Raboh",
+      "Anna Van Elst",
+      "Federico Zipoli",
+      "Joris Cadow-Gossweiler",
+      "Akihiro Kosugi",
+      "Joris Schaller",
+      "Efrat Hexter",
+      "Matteo Manica"
+    ],
+    "url": "https://arxiv.org/abs/2612.10528",
+    "abstract": "Sample-based quantum diagonalization (SQD) and related selected configuration-interaction (SCI) workflows spend nearly all of their classical time on diagonalizing the electronic Hamiltonian projected onto a sampled determinant subspace. Many eigensolvers can do this, and they differ by orders of magnitude in cost; the literature offers little guidance on choosing between them. We benchmark eight backends, including the recent GPU implementation of selected basis diagonalization (SBD) for HPC workloads, on twelve molecular systems of 16 to 40 spatial orbitals, under two independent routes for subspace generation: measured samples from quantum circuits, and a synthetic expansion around the Hartree--Fock reference whose dimension we set directly, so that every system can be compared at the same subspace size. Holding the subspace fixed, wall time varies by two to four orders of magnitude. Converged ground-state energies agree to numerical noise for most backends and subspaces, and peak host memory varies by a median factor of about three. We also compare assembled and matrix-free construction of the projected Hamiltonian using the fulqrum library, and introduce torch-sci, a PyTorch-based GPU SCI solver, including its matrix-free Slater--Condon matvec operations, Davidson iteration, and two determinant-basis modes; it is the fastest backend at most subspaces on both datasets. torch-sci, the interface to all eight backends and the benchmark code are open source at https://github.com/IBM/sci-solvers. We close with a selection guide from problem characteristics to solver choice."
+  },
+  {
+    "id": "arxiv:2612.10494",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Language or Corpus? A Controlled Benchmark of Handcrafted and Pretrained Speech Representations for Cross-Lingual Emotion Recognition",
+    "authors": [
+      "M Azeem ud din Babar",
+      "Syeda Qanitah Naqvi",
+      "Haider Javed",
+      "Hafiz Arslan Ramzan",
+      "Sadia Ramzan",
+      "Ilyos Kuldoshev"
+    ],
+    "url": "https://arxiv.org/abs/2612.10494",
+    "abstract": "Speech emotion recognition (SER) systems lose much of their accuracy when they meet a corpus or language that was absent from training, yet the cause of this loss remains disputed. This study benchmarks eight emotional speech corpora in five languages (11,282 clips, four emotion classes) using handcrafted eGeMAPS descriptors, frozen WavLM-base+, XLS-R 300M, Whisper-small and emotion2vec-base representations, fine-tuned variants of two encoders, and a late-fusion ensemble under within-corpus, cross-corpus and leave-one-language-out (LOLO) protocols. Every result is reported under a strict protocol that uses no target information and after label-free per-corpus standardisation. Same-language source-target pairs are no easier than cross-language pairs (Holm-corrected p = 0.81-0.89), so corpus effects, not language mismatch, dominate the loss. Under an identical probe, Whisper-small reaches 70.05% unweighted average recall (UAR) in strict LOLO evaluation and outperforms WavLM-base+ (62.30%) on all eight corpora (Holm-corrected p = 0.023), whereas its lead over XLS-R (66.42%) is not statistically reliable. The emotion-specific encoder emotion2vec-base reaches only 59.38%. Fine-tuning needs 50 to 150 times more training time without improving on frozen probes, and a domain-adversarial head has no measurable effect. Label-free standardisation adds 4.8 to 10.3 points to every frozen backbone, and late fusion of Whisper and XLS-R reaches 77.3% UAR under it. SHAP cue rankings of handcrafted descriptors agree poorly across corpora (Spearman p = 0.03-0.13). Code, metadata and results are released for reproducibility."
+  },
+  {
+    "id": "arxiv:2612.10447",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "BizTrans-Bench: A Traceable, Layered Benchmark for Evaluating LLM Translation in Real-World Business Scenarios",
+    "authors": [
+      "Yuanchang Luo",
+      "Duoyang Li",
+      "Hengchao Shang",
+      "Jiaxin Guo",
+      "Zongyao Li",
+      "Jinlong Yang",
+      "Sijing Liu",
+      "Zhanglin Wu",
+      "Daimeng Wei"
+    ],
+    "url": "https://arxiv.org/abs/2612.10447",
+    "abstract": "The translation capability of large language models (LLMs) has improved rapidly, with open-source models approaching closed-source performance on major language pairs such as Chinese-English. Real business translation, however, is far more varied than existing benchmarks: inputs span plain text, structured documents, web pages, and the output of speech and text recognizers, each with distinct capability requirements. Existing benchmarks are disconnected from business scenarios and their discriminability is saturated. We propose BizTrans-Bench, to our knowledge the first benchmark that taxonomizes business translation input modalities and establishes a traceable derivation chain from business input modality to capability requirements to a layered framework to test sets. Thirteen capability items are organized into three tiers -- Base Fidelity -> Constraint Adherence -> Cognitive Understanding -- and instantiated as 14 test sets. Agents automatically build every item from real-world text with minimal human effort; cyclic enhancement rewrites candidates a strong-to-weak model panel fails to separate, and special-source subsets use real speech- and text-recognizer output without synthetic noise. Experiments on seven systems show overall-average spreads of 22.21 (ZH->EN) and 26.76 (EN->ZH) points: mainstream LLMs are saturated on the Base Fidelity tier but diverge markedly on Constraint Adherence, and the Cognitive Understanding tier is uniformly weak."
+  },
+  {
+    "id": "arxiv:2612.10421",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "A Benchmark Suite for Online Learning of Non-Stationary User Preferences in Recommender Systems",
+    "authors": [
+      "Tonmoy Hasan",
+      "Wenyu Gao",
+      "Razvan Bunescu"
+    ],
+    "url": "https://arxiv.org/abs/2612.10421",
+    "abstract": "A recommender system's performance depends crucially on accurate estimates of user preferences, which are often non-stationary. Correspondingly, the speed with which recommender systems adapt to changes in preferences becomes an important contributor to user satisfaction. However, evaluation benchmarks are dominated by performance measures that aggregate rating prediction accuracy across histories of recommended items. Due to the infrequent nature of user preference changes, such aggregate measures cannot characterize how quickly models can detect these changes. This paper introduces a benchmark suite for evaluating online learning models in terms of their capability to effectively track non-stationary user preferences while also maintaining a stable recommendation performance. The synthetic data portion contains a large set of user profiles, with time-varying preferences that reflect a diverse set of behaviors, such as preference shifting, preference broadening, or preference conservation. Time series of items are generated using topic distributions that differ in terms of how they match either ground truth or estimated user preferences. The real dataset portion of the benchmark is compiled from a large book recommendation dataset, where a set of heuristic procedures are used to determine time steps where user preferences are either stable or change substantially. We provide implementations and comparisons of 8 online learning algorithms, as well as metrics that quantify performance on rating prediction, preference estimation, and preference change detection. Experimental evaluations reveal an empirical dissociation between aggregate rating prediction accuracy and preference tracking capability: models that exhibit strong rating prediction do not necessarily provide effective preference tracking. Datasets and code: https://github.com/Ton-moy/nonstationary-user-preferences"
+  },
+  {
+    "id": "arxiv:2612.10395",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+    "authors": [
+      "Jianbiao He",
+      "Dawei Wang",
+      "Ruofeng Yang",
+      "Haoyuan Hu",
+      "Mengru Wang",
+      "Haifeng Bai",
+      "Lei Yang",
+      "Linyi Yang"
+    ],
+    "url": "https://arxiv.org/abs/2612.10395",
+    "abstract": "AutoResearch Arena benchmarks end-to-end computational research using shared task specifications and adapters that preserve each agent framework's native workflow. Unlike evaluations that rely heavily on fixed baselines, our suite includes four from-scratch tasks and one with PPO starter code, preserving each framework's native workflow. The benchmark reports final-artifact scores, trajectories from logged measurements, and six-dimensional process assessments grounded in plans, experiment traces, reports, and execution logs. Across seven frameworks and four model configurations, 125 of 140 evaluation conditions yielded valid task scores. Where scores were comparable, the leading framework varied by task and model. An audit of one run uncovered an unsupported sensitivity claim and a change to the final estimator with no recorded retest. Separate measurement audits found that trajectory metrics were sensitive to logging choices and that agreement between two judges varied by process dimension. Code and benchmark results are available in the GitHub repository and on the live leaderboard."
+  },
+  {
+    "id": "arxiv:2612.10394",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "PhyTS: A Benchmark for Weak-Signal Recovery in Physics Time Series",
+    "authors": [
+      "PhyTS Collaboration",
+      "Benedict Armstrong",
+      "Jeroen Audenaert",
+      "Hannah P. Binney",
+      "Alice Cheng",
+      "Maarten De Vos",
+      "Luis Felipe Koehler Domingues",
+      "Allison Eto",
+      "Mary Feliz",
+      "Joseph Formaggio",
+      "Jessica T. Fry",
+      "Philip Harris",
+      "Ilay Kamai",
+      "Erik Katsavounidis",
+      "Mykyta Kliapets",
+      "Konstantinos Kontras",
+      "Aobo Li",
+      "Paul Pu Liang",
+      "Daniel Muthukrishna",
+      "Christina Reissel",
+      "Daniela Rus",
+      "T. Konstantin Rusch",
+      "Avi Shporer",
+      "Penny L. Slocum",
+      "Talia E. Weiss",
+      "Lindley A. Winslow",
+      "Kyungseop Yoon"
+    ],
+    "url": "https://arxiv.org/abs/2612.10394",
+    "abstract": "We introduce PhyTS, a benchmark suite of precision physics time series datasets for machine learning, spanning experiments in gravitational-wave detection, dark matter searches, neutrino mass determination, and stellar variability detection. Despite their diverse physics goals, these domains share a common challenge: recovering weak, structured signals and estimating underlying physical parameters from noise-dominated measurements. Unlike standard sequence modeling benchmarks such as audio and speech, these data exhibit non-Gaussian and non-stationary noise, long-range temporal correlations, detector-specific systematics, irregular sampling, and signals that are sparse, weak, or only partially modeled. As a result, they provide a challenging testbed for evaluating whether modern AI methods can support downstream scientific inference. We provide standardized tasks, data splits, and evaluation protocols for denoising, signal recovery, and parameter inference across physics domains, along with baseline results. By unifying diverse weak-signal inference problems under a common framework, this benchmark aims to enable reproducible evaluation and accelerate the development of more robust, interpretable, and physically grounded methods for physics time series analysis."
+  },
+  {
+    "id": "arxiv:2612.10347",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "RAMACoBench: A Real-Time Asynchronous Closed-Loop Benchmark for Autonomous Driving under Realistic Temporal Constraints",
+    "authors": [
+      "Shunyao Zhang",
+      "Yingfeng Cai",
+      "Ziheng Lu",
+      "Zhuoyi Jiang",
+      "Caizhen He",
+      "Qilong Wang",
+      "Long Chen",
+      "Hai Wang"
+    ],
+    "url": "https://arxiv.org/abs/2612.10347",
+    "abstract": "As autonomous driving models become increasingly capable and computationally intensive, balancing model complexity with real-time execution has emerged as a crucial challenge. However, many existing closed-loop benchmarks still rely on synchronous lockstep execution, where the simulation environment remains frozen during algorithm computation. As a result, runtime latency and its impact on actuation timing are largely masked, obscuring temporal misalignment among observation, decision-making, and actuation. Meanwhile, route-level aggregate metrics provide limited insight into how driving performance evolves over sustained operation. To address these limitations, we present RAMACoBench, a real-time asynchronous closed-loop benchmark designed to capture the temporal characteristics of real-world autonomous driving systems. Through process separation and asynchronous execution, RAMACoBench decouples the driving pipeline from environment progression, allowing actual runtime latency to directly affect actuation timing and naturally expose decision delays, information staleness, and other temporal pressures encountered in real-world deployment. On this foundation, RAMACoBench integrates sustained long-horizon operation with online time-resolved evaluation and introduces a hierarchical multidimensional evaluation system for fine-grained performance assessment. Experimental results show that the asynchronous mechanism of RAMACoBench effectively exposes temporal effects obscured by synchronous lockstep execution, while the relative performance of representative driving methods differs from that observed in mainstream synchronous benchmarks. Long-horizon experiments further reveal method-specific performance patterns and bottlenecks during sustained closed-loop operation. Overall, RAMACoBench provides a unified benchmark for system-level closed-loop evaluation under realistic temporal constraints."
+  },
+  {
+    "id": "arxiv:2612.10335",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "A Contact-Force-Informed Benchmark for Manipulation Relationship Detection in Cluttered Tabletop Scenes",
+    "authors": [
+      "Yucen Peng",
+      "Xibo Ke",
+      "Guanpeng Long",
+      "Weibang Bai"
+    ],
+    "url": "https://arxiv.org/abs/2612.10335",
+    "abstract": "Safe object retrieval from dense tabletop clutter requires robots to reason not only about feasible grasps, but also about how removing one object may affect the stability of surrounding objects. Existing manipulation datasets mainly focus on object detection or grasp pose estimation, while providing limited supervision for physics-grounded manipulation relationships in cluttered scenes. Thus, we introduce ManipRelaD, a contact-force-informed benchmark comprising a dataset, a baseline method, and an evaluation protocol for manipulation relationship detection in cluttered tabletop environments. The constructed dataset contains 3,036 cluttered tabletop scenes, each with multi-view RGB-D observations, instance segmentation masks, 6D object poses, and a manipulation relationship graph (MRG) derived from inter-object contact force information in the simulator. The proposed geometry-aware MRG detection baseline method contains two stages. Stage-1 performs RGB-D object detection using DFormerV2-S and Deformable DETR, while Stage-2 uses the predicted bounding boxes to crop object point clouds, encodes them with PointNet++, and detects MRG edges by aggregating multi-level relation features from a geometry-aware Transformer. Based on the adopted evaluation protocol, the proposed baseline method achieves a detection mAP@0.5 of 90.00\\% and an F1 score of 26.37\\%, outperforming all other evaluated methods on these two metrics."
+  },
+  {
+    "id": "arxiv:2612.10327",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Are Hypergraph Benchmarks Truly Higher Order? An Information Theoretic Evaluation",
+    "authors": [
+      "Yanming Xia",
+      "Angelica Aviles-Rivero"
+    ],
+    "url": "https://arxiv.org/abs/2612.10327",
+    "abstract": "Do existing hypergraph benchmarks truly require higher order information? Surprisingly, we find that many do not. We introduce an information theoretic framework for quantifying the task relevant information lost when a hypergraph is reduced to its clique expansion. Within this framework, we introduce the \\emph{mutual information gap}, $ΔI = I(HG;Y)-I(G;Y)$, which quantifies the task relevant information lost under clique expansion. We prove that $ΔI$ is exactly equal to the gap in Bayes optimal cross entropy, thereby characterizing the irreducible loss in optimal predictive performance incurred by clique expansion. Using complementary generative and neural mutual information estimators, we show that synthetic benchmarks exhibit substantial mutual information gaps, whereas several widely used real world hypergraph benchmarks retain nearly all task relevant information in their clique expanded graph representations. These findings suggest that many existing benchmarks contain little task relevant information beyond pairwise graph structure. More broadly, our framework provides a principled criterion for distinguishing the intrinsic higher order information content of a benchmark from the performance of a particular learning model, establishing a rigorous foundation for future higher order benchmark design."
+  },
+  {
+    "id": "arxiv:2612.10323",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "UniGameBench: Unified Benchmark for Diverse Game Generation with Fine-Grained Vision-Grounded Verification",
+    "authors": [
+      "Qixiang Yin",
+      "Huanjin Yao",
+      "Cai Yuchen",
+      "Defan Xue",
+      "Jianghao Chen",
+      "Ziyi Wang",
+      "Fei Su",
+      "Zhicheng Zhao"
+    ],
+    "url": "https://arxiv.org/abs/2612.10323",
+    "abstract": "Large language models can generate increasingly complex games, yet evaluating whether these games function correctly throughout gameplay remains challenging. Successful execution and convincing visuals alone do not establish that interacting mechanics, state transitions, and multi-stage objectives are implemented as specified. To this end, we introduce UniGameBench, a unified benchmark for game generation with skill-guided, vision-grounded functional verification. UniGameBench comprises 100 human-reviewed, requirement-rich tasks spanning 18 genres, seven implementation technologies, and 2D, 2.5D, and 3D presentation formats. Task requirements are mapped to 782 interaction trajectories containing 2,198 checkpoints across nine diagnostic capabilities. Execution skills guide adaptive interaction and recovery, while checkpoints specify the observable behaviors to verify. An execution subagent collects timestamped gameplay evidence, which a separate review subagent assesses against fixed checkpoint criteria. Experiments across eight models and two agent harnesses show that configurations with 99% launch success can pass fewer than 60% of checkpoints, exposing a substantial gap between launchability and verified functionality. Functional performance and generation efficiency vary substantially across model-harness configurations. An ablation on DeepSeek V4 Flash further shows that increasing reasoning effort improves pass rates across all nine capabilities. Case analysis reveals inconsistent rule enforcement, incomplete state restoration, and broken state-dependent feedback during multi-stage gameplay. UniGameBench links task requirements to interaction evidence, enabling fine-grained assessment of generated games throughout gameplay."
+  },
+  {
+    "id": "arxiv:2612.10314",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Certificate Transparency for ML Benchmarks",
+    "authors": [
+      "Tianyi Shan",
+      "Deepak Sirone Jegan",
+      "Kristen Vaccaro",
+      "Earlence Fernandes"
+    ],
+    "url": "https://arxiv.org/abs/2612.10314",
+    "abstract": "AI model benchmarking and the leaderboards built from it are how regulators, customers, and the public learn the performance and the safety of a model. Ideally, the process of benchmarking should avoid contamination (keep the benchmark out of the model's training data), ensure the benchmark ran as described, record every benchmark tested, and allow the public to confirm all scores (without relying on the evaluator's word). Current practice does not achieve all four properties at once. We design and implement BenchCT using confidential VMs to enable all four properties. Our work introduces the concept of a model authority, similar to a certificate authority. The model authority's goal is to evaluate models against benchmarks and produce a publicly verifiable certificate of the model's performance, without violating the confidentiality of the model weights or of the benchmark. BenchCT goes a step further than traditional certification authorities and provides accountability for the model authority itself, which is required to pre-register every analysis before benchmarking begins. In addition, every certificate it issues enters an append-only log, to enable the public to detect cherry-picking as well as other benchmark gaming practices. We evaluate BenchCT on Qwen2.5-7B, Llama-3.1-8B, and Mistral-7B over MMLU, HumanEval, and SWE-bench Lite. We ran each evaluation on the same hardware inside and outside the confidential VM. The runtime overhead is 7.9-32.1%, most likely due to our CPU-only inference. We observed no change in benchmarking scores."
+  },
+  {
+    "id": "arxiv:2612.10245",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "CodeRouteBench: A Quality-Constrained Benchmark for Cost-Optimal Model Routing in Coding Assistants",
+    "authors": [
+      "Ziheng Zou",
+      "Yijian Zhang",
+      "Li Yiyuan",
+      "Bingwei Chen",
+      "Haohuan Fu"
+    ],
+    "url": "https://arxiv.org/abs/2612.10245",
+    "abstract": "Coding assistants increasingly route requests among large language models (LLMs) with different capabilities and inference costs, but existing code benchmarks primarily evaluate models rather than the per-request routing decisions required in deployment. We introduce CodeRouteBench, a benchmark for selecting the lowest-cost model whose response is judged substitutable for that of a strong reference model. The benchmark contains 2,000 semantics-preserving, anonymized enterprise coding requests, each paired with responses from one reference and five candidate models. To evaluate heterogeneous, open-ended requests, we automatically induce 14 task categories and category-specific rubrics, and validate the resulting acceptability judgments against human annotations, obtaining 91.7% agreement and a Cohen's kappa of 0.807. Across 13 routing strategies, at least one lower-cost candidate is acceptable for 89.2% of requests under our reference-quality criterion, but request-only routing remains difficult. At a 10% violation budget, the strongest learned router saves 46% of reference-model cost and reaches AIQ 0.878 (the normalized area under the cost-quality frontier), against 96.99% for an oracle permitted the same violation budget; a zero-violation oracle saves 82.24% at AIQ 0.9716. Structured task descriptors match or slightly exceed text embeddings: on this benchmark, richer request representations add no routing signal beyond a few structured fields. Code is available at https://github.com/sangfor-ai-infra-research/CodeRouteBench."
+  },
+  {
+    "id": "arxiv:2612.10183",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Evaluating Physics Evolution Ability of World Models: Benchmark, Criteria, and Rectification",
+    "authors": [
+      "Liming Wan",
+      "Lisheng Wen",
+      "Lei Zhang"
+    ],
+    "url": "https://arxiv.org/abs/2612.10183",
+    "abstract": "Recent advances in world models have significantly improved their ability to model physical state evolution. Predictive models forecast future physical states from historical observations, and generative models depict evolving states through video generation conditioned on prompts. However, these models often produce physically implausible results with incoherent object states and unrealistic interaction responses, and existing benchmarks are unable to effectively identify these two failure modes. To mitigate this limitation, we introduce PhyEvo-Bench, a Physical State Evolution Benchmark that evaluates whether object states evolve in a physically plausible way based on the proposed two key criteria: State Persistence (SP) and Interaction Evolution (IE). SP tests whether objects maintain coherent states across representative motion and occlusion scenarios, while IE tests whether object states respond plausibly to interaction conditions. Pilots on 18 predictive and generative models show that physically implausible states occur frequently, especially after occlusion and at the beginning of interaction. We therefore propose History-Guided State Rectification (HSR), a training-free method that leverages reliable early states to guide the rectification of later implausible states. Extensive experiments demonstrate that PhyEvo-Bench and HSR drive advances in modeling physically plausible state evolution, paving the way for more reliable and physically grounded world modeling."
+  },
+  {
+    "id": "arxiv:2612.10144",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "LiveCPR: A Benchmark and a Runtime Verifier for Time-Critical Proactive Mistake Correction",
+    "authors": [
+      "Di Wen",
+      "Jia Fu",
+      "Sike Xiang",
+      "Wenhao Guo",
+      "Junwei Zheng",
+      "Yufan Chen",
+      "Ruiping Liu",
+      "Chengzhi Wu",
+      "Fei Teng",
+      "Ziwen Qu",
+      "Rijun Liao",
+      "Amir Atapour-Abarghouei",
+      "Danda Pani Paudel",
+      "Kailun Yang",
+      "Kunyu Peng"
+    ],
+    "url": "https://arxiv.org/abs/2612.10144",
+    "abstract": "Survival after cardiac arrest depends, in part, on how well cardiopulmonary resuscitation (CPR) is performed, so rescuers are trained by instructors who correct their mistakes on the spot. Video-language models increasingly speak unprompted and could take this role, yet no benchmark measures whether a reminder they give is warranted. We present LiveCPR, a benchmark for proactive mistake correction in CPR, where guidelines specify what is correct, how critical each step is, and how long a deviation remains correctable. It counts a reminder as correct only while the mistake it names is visible, unfixed, and still correctable. We record 12.4 hours of video in hospital courses (84 sessions, 37 rescuers, with live corrections and score sheets) and annotate them under one rubric together with Ego-Exo4D and public videos that include real emergencies. On LiveCPR, twelve multimodal large language models (MLLMs) reach a precision of at most 4.9%, and ten streaming video LLMs detect at most 11% of the mistakes. We further introduce Monitor, a training-free runtime verifier that decides when to speak by verifying the rubric online. It compiles each rubric item into a temporal-logic program with its own timing, runs it online over measured motion and the answers of a frozen MLLM, and names the most critical violation first. Monitor achieves the best precision, recall, and average precision on LiveCPR. It triples the median precision of the MLLMs it queries, doubles their recall on critical mistakes, and raises the precision and recall of all ten streaming models. Timely correction nonetheless remains an open challenge, since seven in ten critical mistakes still go undetected at the median; LiveCPR makes progress measurable. The hospital recordings, all annotations, and code are publicly available at https://github.com/Kratos-Wen/LiveCPR."
+  },
+  {
+    "id": "arxiv:2612.10129",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "DualSize: GPU-Batched Primal-Dual Gate Sizing and Buffering Across All Eight Public ISPD 2026 Benchmarks",
+    "authors": [
+      "Kristoffer Selberg"
+    ],
+    "url": "https://arxiv.org/abs/2612.10129",
+    "abstract": "Post-placement buffering, gate sizing, and threshold-voltage (Vth) assignment remain slow CPU loops in physical synthesis. Across the eight public ISPD 2026 ASAP7 benchmarks (14.6K to 1.38M input instances, with soft blockages and 37 to 220 SRAM macros), OpenROAD Resizer and the top three contest binaries run for 1.59 to 4.44 hours total; single million-gate runs take up to 106 minutes. We present DualSize, a GPU-batched primal-dual Lagrangian relaxation solver paired with SDC-aware buffer insertion and a C++17 site legalizer. By indexing only the 378 unique ASAP7 combinational NLDM templates (28.0 MB in float32) and checkpointing activations past 200K cells, DualSize runs up to 1.51M buffered instances inside one 24 GiB RTX 4090. Every output is checked with unmodified ISPD 2026 OpenROAD global routing and 5/5 formal equivalence scripts. Across all eight public designs, including held-out bsg_chip_v2 (files never fetched before code freeze), DualSize reaches an eight-design mean score of 111.48 in 377.4 s across three RTX 4090 hosts (vs. 111.47 in 15,989.7 s for first-place IRISLab, 104.46 for HLFC, 103.51 for PTSD, and 79.53 for Resizer). Held-out bsg_chip_v2 scores 91.34 in 198.9 s within 22.29 GiB reserved VRAM. On one Ryzen 9 9900X + RTX 4090 host, six-design fresh-process runtime is 79.0 s with a cached PDK (18.7x faster than same-host Resizer, 3.8x vs. CPU DualSize) or 194.2 s from raw Liberty (7.6x faster). Every run passes legality, zero routing overflow, zero fanout violations, Verilog linking, and 5/5 formal checks. Two limits remain: IRISLab holds a pure-quality lead without runtime terms (112.68 vs. 110.81), and bsg_chip_v2 keeps 18.21 pF cap error near its 220 macros. MIT code and verified logs: https://github.com/krisselberg/DualSize."
+  },
+  {
+    "id": "arxiv:2612.10070",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "Mixed Canonical League Play for Skat: A Network-Agnostic Policy Framework with a Search Player as Teacher, Examiner, and Benchmark",
+    "authors": [
+      "Stefan Edelkamp",
+      "Marcel Petráň"
+    ],
+    "url": "https://arxiv.org/abs/2612.10070",
+    "abstract": "We train a neural Skat card-play policy in C++ with proximal policy optimization. In this mixed implementation, a small network handles only card play, while the existing Fox player supplies auction, game selection, and skat putting. Behavioral cloning on 27 million decisions from recorded Fox games provides supervised initialization. League training samples current self-play, Fox, and frozen snapshots, with periodic Fox examinations measuring progress. The environment relabels every suit game as the canonical clubs game and sorts non-trump suits lexicographically. On current runs, the policy surpasses its Fox teacher in internal examinations, outscores the Fox in fixed-deal head-to-head play, and wins the paired aggregate Seeger against full-search Fox, outperforming its behavioral-cloning anchor and on external evaluation meters with Fox as benchmark opponent."
+  },
+  {
+    "id": "arxiv:2612.10029",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "What questions can your data answer? Evidence-Grounded Question-Answer Datasets from Process Records",
+    "authors": [
+      "Ashraf Abdul-Muumin",
+      "Himanshu Tripathi",
+      "Aniruddha Chattopadhyay",
+      "Md Erfan",
+      "Ahmed Ryan",
+      "Yuxin Zi",
+      "Baaba-Yakuub Abdul-Muumin",
+      "Noorbakhsh Amiri Golilarz",
+      "Md Rayhanur Rahman",
+      "Kaushik Roy"
+    ],
+    "url": "https://arxiv.org/abs/2612.10029",
+    "abstract": "Researchers evaluating temporal reasoning in language models build benchmarks from simulations, system logs, and reports - process records, yet often lack clarity on what insights can be derived from such data. Specifically, there is lack of clarity on the types of questions that the underlying records can verify or contain enough context to answer. We introduce TraceForge, a python library and web application for building and auditing verifiable question-answer sets anchored around events in process record data. TraceForge drafts a compact plan for reading a variety of data files. Deterministic code executes the relevant event data extraction while recording exact evidence sources. Rule-based checks then evaluate which of five question types each record supports - Direct, Predictive, Counterfactual, Explanatory, and Clarification. TraceForge routes all the steps through human review stages before finally crafting the question and answer sets. We demonstrate TraceForge on process records from four domains - Cyber threat intelligence reports, Unitree H2 humanoid robot event logs, MuJoCo simulation trajectories, and healthcare records from simulated type 1 diabetes patients. We provide comprehensive domain expert acceptance analysis across acceptance, rejection, evidence validity, and reasons for acceptance or rejection across different model families and experimental settings. We release the code, documentation, question answer sets, and human review results."
+  },
+  {
+    "id": "arxiv:2612.09971",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "RELAY: A Benchmark for Evaluating the Remediation Value of AI-Generated Security Reports",
+    "authors": [
+      "Sihab Howlader",
+      "Md Shohel Arman"
+    ],
+    "url": "https://arxiv.org/abs/2612.09971",
+    "abstract": "AI tools now find security bugs faster than they can be fixed, and the report a finder writes is often the only information the engineer or model repairing the bug receives. Whether such reports actually enable repair is largely unmeasured. We introduce RELAY, a benchmark that scores a security report by its remediation value. A fixed repair model receives the code and the report, never the auditor's reasoning or the reference fix, and its patch is graded by running the real proof-of-concept input against the rebuilt project: a patch counts only if it builds and the exploit no longer fires. A placebo arm separates a report's mere presence from its content, and a positive control shows that the harness registers lift when a report carries the fix. We apply RELAY to 30 OSS-Fuzz memory-safety bugs from ARVO, all single-file C/C++ fixes, with one auditor and two repair models from one model family (gpt-5 and gpt-5-mini). Reports written from source alone add no established lift over no report (gpt-5: 29% to 33%, paired 95% CI [0, +16] points). The sanitizer trace, which carries crash evidence, the auditor never saw, lets gpt-5 repair far more of the same bugs: after matching bugs and correcting for how they were selected, 63% versus 26% (+38 points, 95% CI +12 to +63). For gpt-5-mini the corrected gap (+16, CI -1 to +34) is not established. In 15 of the 30 bugs, the stored report described a different flaw from the one the exploit triggers. RELAY measures what a report carries to a fixer, a quantity that patch grading benchmarks and LLM-judge ratings of report quality do not expose."
+  },
+  {
+    "id": "arxiv:2612.09957",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "Control-centric Representation Learning using Action-free Datasets with Distinct Policies",
+    "authors": [
+      "Max Rudolph",
+      "Rohan Patel",
+      "Alexander Levine",
+      "Peter Stone",
+      "Amy Zhang"
+    ],
+    "url": "https://arxiv.org/abs/2612.09957",
+    "abstract": "Action- and reward-free data are available in settings such as robot manipulation, video game play, and human egocentric recordings. Prior work uses these data to learn visual representations for downstream control with limited action-labeled data. However, time-correlated visual distractions can degrade the representations learned by these methods. Critically, in many common visual control tasks, a naive encoder cannot distinguish noise from controllable features, leading to poor generalization. In this work, we consider action-free trajectories grouped by known data-collection policy within a shared environment. We introduce CARDPol, a representation-learning objective that predicts policy identity from pairs of observations. Under appropriate assumptions, we show that the ground-truth endogenous representation minimizes our objective. Empirically, our proposed loss learns representations that exhibit reduced sensitivity to time-correlated exogenous noise. CARDPol improves distracted LIBERO success by 18.8% percent on average and DMC video-distraction returns by 39.9% over the strongest evaluated baseline in each setting. On human egocentric video from EgoDex, it achieves the lowest mean wrist-position decoding error, with the closest baseline exhibiting 15% worse error. Our results demonstrate that policy identity can provide useful supervision for learning control-relevant representations from high-dimensional observations without action labels."
+  },
+  {
+    "id": "arxiv:2612.09931",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "Multimodal Semantic Fusion Architecture for Bangla Handwritten Character and Digit Recognition: Dataset Benchmarking and Additional OCR Evaluations",
+    "authors": [
+      "Md Monir Ahammod Bin Atique",
+      "Mohsin Hossain",
+      "Abu Omayer"
+    ],
+    "url": "https://arxiv.org/abs/2612.09931",
+    "abstract": "The similarity of letter forms, incomplete strokes, and considerable variations in handwriting among young students still make it difficult to recognize isolated Bangla characters and digits. We explore this problem on a 60-class dataset of 24,420 handwritten images from primary schools in Bangladesh and evaluate nine image-based architectures along with a Multimodal Semantic Fusion Network (MSFN). The visual branch uses VGG16 features, while the semantic branch creates class representations with multilingual BERT. We describe the feature projection and two fusion formulations considered in the study. In the primary-school dataset, a custom deep convolutional neural network achieved a test accuracy of 94.26%. In the MSFN experiment, the test accuracy achieved was 99.61%. We further analyze four Bangla OCR evaluations with 60, 46, 50, and 49 classes and report the test accuracies as 94.92%, 97.44%, 98.25%, and 100.00%, respectively. Class-wise results, agreement measures, and experimental figures demonstrate important differences between datasets not captured by accuracy alone. The results allow for detailed benchmark reporting and motivate controlled experiments for visual-semantic fusion and generalization to unseen writers."
+  },
+  {
+    "id": "arxiv:2612.09904",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "SiliconEye: A Multi-modal Understanding Benchmark for Hardware Design",
+    "authors": [
+      "Sriram Ranga",
+      "Mehmet Anil Korkmaz",
+      "Aneesh Bendale",
+      "Pranav Lakshminarayan",
+      "Anupam Chattopadhyay",
+      "Debjyoti Bhattacharjee"
+    ],
+    "url": "https://arxiv.org/abs/2612.09904",
+    "abstract": "Today's multi-modal models are increasingly used for assistance on a variety of hardware digital design tasks, yet they are measured almost exclusively on text-only benchmarks. Modern hardware implementation is difficult to interpret from code alone because its behavior spans modules and clock cycles. Block diagrams, waveforms, and state-transition graphs reveal complementary structural, temporal, and control-flow information. Current multi-modal hardware benchmarks inadequately measure models' ability to interpret figures from complex real-world design artifacts, particularly research papers. In this work, we address this gap by introducing SiliconEye, a multi-modal understanding benchmark. SiliconEye offers a training dataset sourced from around 80k Verilog-primary GitHub repositories, consisting of more than 6000 relevant visual hardware design related images, tagged with relevant metadata, specification documents and research papers. Each sample in the dataset is triangulated by the design image, paper text and the reference RTL. From these, we manually curate 100 objectively gradable MCQ, numerical and Y/N type questions spanning block diagrams, FSMs, waveforms and other common hardware design related images. We compare various models under different conditions and observe that the accuracy ranges from 55% for a small open source model with thinking disabled to 90% for a frontier thinking-enabled model. On heavily degraded images, models still often answer correctly, suggesting they can guess despite limited visual evidence."
+  },
+  {
+    "id": "arxiv:2612.09873",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "FAIR-SAR-2M: A Measured-Generated Full-Aspect SAR Dataset for Automatic Target Recognition",
+    "authors": [
+      "Yingyan Hou",
+      "Yuhong Huang",
+      "Zhenghao Lu",
+      "Chao Ren",
+      "Wanxuan Lu",
+      "Yixiao Wang",
+      "Fangjie Tan",
+      "Zihan Wei",
+      "Hongfeng Yu",
+      "Youming Wu",
+      "Bin Han",
+      "Xian Sun"
+    ],
+    "url": "https://arxiv.org/abs/2612.09873",
+    "abstract": "Automatic target recognition (ATR) from synthetic aperture radar (SAR) is challenged by aspect-dependent scattering and incomplete angular coverage in measured datasets. Existing generative models can supplement missing observations, but semantic and angular conditions alone provide limited target-specific scattering information. We construct FAIR-SAR-2M, a measured-generated SAR target dataset with more than two million images from 23 unique target categories and full 360-degree integer-angle coverage. We further propose SAR Physical Diffusion Transformer (SPhy-DiT), which integrates structured semantic and observation conditions with measured SAR evidence. Its Adaptive Weighted Angle Encoder (AWAE) provides scattering-informed angular modulation, Physical Constraint Module (PCM) regularizes local scattering statistics, and Source-Disjoint Adaptive Exemplar Conditioning (SDAEC) introduces source-controlled measured evidence. Across five evaluation domains, SPhy-DiT reduces FID by 56.85% on average relative to the second-best method. Generated-data augmentation improves all 72 classification configurations, while full-aspect augmentation increases the six-detector mean mAP@50 by approximately 45.2% over narrow-angle measured-only training. These results demonstrate the value of scattering-conditioned generation and dense angular coverage for SAR ATR. The dataset is publicly available at https://huggingface.co/datasets/SolrenLenira/FAIR_SAR_2M/."
+  },
+  {
+    "id": "arxiv:2612.09861",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "On Data Sets for Machine-Learned Energy Functions",
+    "authors": [
+      "Valerii Andreichev",
+      "Sena Aydin",
+      "Kham Lek Chaton",
+      "Mitradip Das",
+      "Anisha Gupta",
+      "Raidel Martin-Barrios",
+      "Cangtao Yin",
+      "Markus Meuwly"
+    ],
+    "url": "https://arxiv.org/abs/2612.09861",
+    "abstract": "Quantum chemical data sets are an essential ingredient for conceiving machine- learned energy functions. Their quality, composition, and configurational coverage are crucial to the reliability and transferability of the resulting models. This work ex- amines how data-set design influences the accuracy, transferability, and stability of machine-learned energy functions through representative examples involving conforma- tional sampling, reactive potential energy surfaces, condensed-phase simulations, and extensions across chemical space. The examples illustrate how missing configurational regions, inappropriate allocation of training structures, inconsistent reference energies, and insufficient treatment of long-range or many-body interactions can lead to models that perform well on conventional test sets yet fail in molecular simulations. Conversely, chemically informed sampling, targeted refinement, and judicious selection of electronic- structure methods can improve predictive reliability without requiring exhaustive data generation. These considerations highlight the importance of designing and validating quantum-chemical data sets according to the intended application, rather than exclu- sively relying on data-set size or conventional error metrics alone."
+  },
+  {
+    "id": "arxiv:2612.09668",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "HalluSination: A Multi-Task, Multi-Domain Sinhala Hallucination Benchmark",
+    "authors": [
+      "Madhushankha de Silva",
+      "Akindu Himan",
+      "Dineth Randula",
+      "Dilanka Heshan",
+      "Thimira Sahan",
+      "Nishan Kavinda",
+      "Nevidu Jayatilleke",
+      "Dasuni Rathnayaka",
+      "Nisansa de Silva"
+    ],
+    "url": "https://arxiv.org/abs/2612.09668",
+    "abstract": "Hallucination in large language models (LLMs) is a critical challenge, particularly for low-resource languages where fluent outputs may lack supporting evidence. Although hallucination has been extensively studied in high-resource settings, Sinhala lacks a dedicated benchmark study. We introduce HalluSination, the first benchmark for hallucination in Sinhala. We evaluated 14 LLMs and three conventional machine translation systems (Google Translate, NLLB, and MADLAD-400) on approximately 600 source-grounded examples across machine translation and question answering, spanning news, legal, and cultural domains. Native speakers manually annotated all 9,000+ model outputs using a task-specific hallucination taxonomy. The results reveal substantial hallucination across all models, with pronounced variation by task and domain. In question answering, human-judged faithfulness ranges from 38.7% to 97.0%, and correct refusal ranges from 2.6% to 100%; in machine translation, faithfulness ranges from 0.7% to 92.5%, and hallucination ranges from 0.0% to 28.4%. This work provides the first systematic characterization of hallucination patterns in Sinhala NLP."
+  },
+  {
+    "id": "arxiv:2612.09646",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "FAINT: A Factor-Controlled Video Generator and Dataset for Infrared Small-Target Detection",
+    "authors": [
+      "Hrishikesh Singh",
+      "Aarti Sharma",
+      "Millie Pant"
+    ],
+    "url": "https://arxiv.org/abs/2612.09646",
+    "abstract": "Understanding why an infrared small-target detector fails requires separating the effects of target contrast, size, motion, background and sensor noise. These conditions vary together in existing benchmarks, and most are absent from their annotations. We introduce FAINT, a configurable generator of infrared small-target video with sub-pixel target states, multiple mask conventions and per-frame records of the generation settings and measured output. It combines pixel-integrated target models with target-cleaned real backgrounds and solves target amplitude for a requested local contrast. The model is calibrated to apparent signatures in the available 8-bit imagery. Across the tested sensor-noise sweeps, median realised contrast remains within 2% of the request. Comparisons with real data assess contrast, peak signal-to-noise ratio and area separately for point and resolved targets. Five reproducible corpora provide 465,474 frames for evaluation and training. Using these data, we find that changing the mask convention alone causes 94.5% of predictions that exactly match one rule to fall below intersection-over-union 0.5 under another. Three-seed DNANet experiments also show that the preferred synthetic training distribution depends on the real test set. Restricting FAINT to bright targets raises mean recall on IRSTD-1k and NUAA-SIRST, while the full range performs better on point-dominated IRDST-real. Pre-training improves low-label NUAA-SIRST scores and reduces IRSTD-1k recall and mIoU. For temporal detection, training the public 40-frame DeepPro-Plus on FAINT improves zero-shot TSIRMT detection probability from 0.655 to 0.832 and reduces false-alarm pixels by 21.9 times relative to NUDT-MIRSDT training. These experiments show how controlled generation can help interpret annotation effects and training-data choices in IRST evaluation."
+  },
+  {
+    "id": "arxiv:2612.09629",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "A Simulation-Driven Attention U-Net Framework for Spatiotemporal Breast Tumor Growth Prediction Using CBIS-DDSM Dataset",
+    "authors": [
+      "Sobia Dastgeer",
+      "Askold Vilkha",
+      "Povilas Treigys",
+      "Elías Carú Acevedo",
+      "Judit Muñoz-Matute",
+      "Maciej Paszyński"
+    ],
+    "url": "https://arxiv.org/abs/2612.09629",
+    "abstract": "Breast cancer (BC) remains one of the leading causes of cancer-related mortality among women. Breast tumors that grow quickly are more likely to metastasize to other organs of the body, highlighting the urgent need for precise tumor growth prediction to enable earlier diagnosis and timely intervention. Predicting tumor growth dynamics can improve the chances of detecting this spread before it progresses. This study investigates breast tumor growth through computational modeling based on the Fisher--KPP reaction diffusion (R-D) equation, parameterized by the tumor cell proliferation rate ($ρ$) and the diffusion coefficient ($D$). We propose a simulation-driven deep learning framework in which the Fisher-KPP reaction diffusion equation is used to generate the breast tumor concentration maps and then these maps are used to train and evaluate a modified Attention U-Net for predicting spatiotemporal breast tumor growth based on specified model parameters and temporal information. We also employed layer class activation mapping (LayerCAM) to visualize the decision making process of the proposed deep learning model, identifying the specific image regions that contributed most to its predictions. A comparative analysis between these LayerCAM derived regions and the ground truth confirmed that the model attends to relevant areas, providing interpretable evidence to support clinical decision making process. The findings indicate that precise modeling of tumor dynamics enhances the prediction of tumor progression and therapeutic response, advancing personalized treatment approaches and improving clinical outcomes."
+  },
+  {
+    "id": "arxiv:2612.09562",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "Uncertainty Is Not Always the Value of Computation: A Two-Stage Evidence Allocation Benchmark",
+    "authors": [
+      "David Yang",
+      "Lucas Tierney",
+      "Nathan Madden",
+      "Peng Yun",
+      "James Wilson"
+    ],
+    "url": "https://arxiv.org/abs/2612.09562",
+    "abstract": "Adaptive inference seeks to allocate additional computation to cases that benefit from it. Predictive uncertainty is an attractive prioritization signal, but uncertainty alone does not characterize the expected benefit of additional evidence. We study this distinction in a two-stage binary Gaussian decision model with an optional observation and a fixed batch acquisition budget. The conditional expected reduction in classification error has a closed form, allowing entropy ranking to be compared against random allocation, nominal value-of-information ranking, and an oracle quality-aware ranking. Across 20 independent seeds of 10,000 synthetic cases, entropy and value ranking agree when optional evidence quality is homogeneous. With heterogeneous quality and a 25% budget, nominal value ranking reduces observed error from 13.85% for entropy to 12.27%. Under reversed quality, nominal ranking instead increases error to 18.04%, versus 13.85% for entropy and 12.21% for the oracle. The experiment isolates a conditional information-acquisition mechanism motivated by adaptive medical reasoning. It does not evaluate language models, token consumption, diagnostic decisions, or clinical safety. The findings clarify when uncertainty is an adequate allocation signal and when estimating the quality of further computation is consequential."
+  },
+  {
+    "id": "arxiv:2612.09556",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "When Does Task Alignment Survive Distribution Shift? A Controlled Low-Rank Feature Synthesis Benchmark",
+    "authors": [
+      "David Yang",
+      "Lucas Tierney",
+      "Nathan Madden",
+      "Peng Yun",
+      "James Wilson"
+    ],
+    "url": "https://arxiv.org/abs/2612.09556",
+    "abstract": "Auxiliary prediction tasks can support feature synthesis, but their usefulness may depend on representation capacity and the reliability of paired supervision. Motivated by generation-aligned understanding in multimodal medical synthesis, we isolate these factors in an eight-dimensional linear Gaussian benchmark with four content factors and four nuisance factors. A frozen rank-constrained encoder is estimated from auxiliary supervision and a linear decoder is subsequently fitted on a disjoint, small labelled set. Across 20 independent seeds, clean content-aligned supervision at rank four yields target RMSE 0.2938 under the training correlation and 0.4088 under reversed content-nuisance correlation, compared with 0.5443 and 1.1361 for nuisance supervision. Replacing 90% of auxiliary content labels with randomly reassigned rows increases the reversed-correlation error to 0.7045. The advantage is not universal: at rank two a direct target-trained representation outperforms aligned supervision, while at full rank the methods yield nearly identical errors. These results illustrate the interaction of objective alignment, pairing quality, and capacity in a transparent feature-level experiment, rather than establish a medical image generation system or a new learning architecture."
+  },
+  {
+    "id": "arxiv:2612.09508",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "UAVLM: A Large-Scale Rule-Augmented UAV Vision-Language Dataset and Edge-Deployable Model Family",
+    "authors": [
+      "Ahmed Elhagry",
+      "Salwa K. Al Khatib",
+      "Abdalla Swikir"
+    ],
+    "url": "https://arxiv.org/abs/2612.09508",
+    "abstract": "Reliable UAV vision-language systems must ground small objects, obey machine-checkable output grammars, and run within on-board compute limits. We present UAVLM, a rule-augmented dataset and edge-deployable model family that harmonizes VisDrone, UAVDT, and UA-DETRAC into 189K conversations and 1.1M QA turns across six grounded tasks. Deterministic geometry, ontology, and policy checks constrain model-generated supervision so that every released reference is machine-verified, while symmetric cross-model judging, calibration and agreement diagnostics, a twelve-model compact-judge stress test, and a stratified human audit expose failures a single aggregate score would hide. On a held-out, image-disjoint split, rule augmentation yields double-digit gains in both mean judge score and structural pass and cuts judge-parser failures roughly fourfold in both judge directions, leaving residual error perceptual rather than syntactic. Fine-tuning three sub-5B backbones into the UAVLM-Edge family adds a further $\\sim$20 points over their zero-shot checkpoints, and quantized deployment on a 16GB Jetson Xavier NX shows no variant dominating quality, latency, and memory at once. UAVLM gives a reproducible path from auditable dataset construction to measured on-board UAV VLM deployment."
+  },
+  {
+    "id": "arxiv:2612.09501",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "MESSY DATETIMES: A Benchmark for Real-World Datetime Normalization",
+    "authors": [
+      "Edward Gaere",
+      "Florian von Wangenheim"
+    ],
+    "url": "https://arxiv.org/abs/2612.09501",
+    "abstract": "We introduce MESSY DATETIMES, a benchmark for evaluating datetime normalization on real-world datetimes in the context of ETL. Unlike datasets that present datetimes in a few standard forms, rewrite dates into other forms, or generate datetimes synthetically, MESSY DATETIMES comprises verbatim values as published on the web, in over 13k distinct patterns, with month and weekday names in many languages and scripts, day-first and month-first orders, 12-hour clocks, time zones, and values that do not hold a complete date. The benchmark is derived from the 136.8 billion records of the 2024-12 Web Data Commons corpus and contains 2.5 million distinct non-canonical datetime values in three quality tiers. In an ETL pipeline, a record whose datetime is not parsed correctly either fails to load with an exception, requiring manual intervention, or, worse, loads silently with a NULL or with a wrong datetime. The benchmark has two tasks: parsing, converting a value that holds a complete date to ISO 8601, and abstention, declining a value that is not a complete date. The evaluation covers 171 configurations of rule-based parsers and language models. No rule-based configuration achieves more than 91.4% accuracy over both tasks. The best language model, a proprietary one, reaches 99.3%, but requires external API calls and incurs latency and cost; the best local model reaches 97.9%. Silent errors are common: 16 of the 27 rule-based configurations return a wrong or made-up datetime for more than 5% of the records. The results show three options for practitioners: enable the strict setting of a rule-based parser, which removes most of its silent errors; place a strict rule-based parser in front of a language model; and, for single-format columns, use a parser written by a language model per column. The second and third recover most of the accuracy gap at a fraction of the latency."
+  },
+  {
+    "id": "arxiv:2612.09436",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "NanoFold: Designing Reproducible Protein Structure Benchmarks through Principled Sampling",
+    "authors": [
+      "Chris Hayduk",
+      "Krithik Ramesh"
+    ],
+    "url": "https://arxiv.org/abs/2612.09436",
+    "abstract": "Protein structure prediction has advanced rapidly, supported by a flourishing ecosystem of open-source AlphaFold (AF)-style systems. Isolating which architectural and training choices drive these gains, however, remains difficult. Production-scale training is computationally prohibitive and not reproducible outside well-resourced labs, and the public training corpora carry structural biases that compound in parameter- and compute-constrained regimes. To address these gaps, we introduce NanoFold, a compact, fixed-data benchmark for AF-style training studies, paired with a training codebase designed for controlled head-to-head comparison. NanoFold defines three tracks with held-out test labels, each targeting a distinct question: a limited track for sample efficiency, a research large track for whether early gains persist under additional optimization, and an unlimited track for best achievable performance under the fixed data budget. The train, validation, and test partition keeps MMseqs2 sequence clusters and PDB entries disjoint across splits to prevent leakage, and stratifies on structural metadata to keep distributions comparable, yielding 10,000 training, 1,000 public-validation, and 1,000 sealed-hidden chains. We verify the construction along multiple axes, including structural feature distributions, sequence-family coverage, and protein foundation model embeddings, alongside a randomization study over 1,000 alternative valid splits. Using NanoFold, we run experiments across training regimes and model scales up to 94M-parameter AF2-style and 368M-parameter AF3-style architectures, and find that the benchmark is learnable but unsaturated, scales predictably with budget, and separates training primitives. NanoFold makes architectural and training research in protein structure prediction more transparent, comparable, and reproducible at a compute-accessible scale."
+  },
+  {
+    "id": "arxiv:2612.09283",
+    "source": "arXiv",
+    "date": "2026-12-06",
+    "title": "Where Is the Bird? A Benchmark for Camouflaged Bird Detection in Ecological Conservation",
+    "authors": [
+      "Henry O. Velesaca",
+      "Luigi Miranda",
+      "Angel D. Sappa"
+    ],
+    "url": "https://arxiv.org/abs/2612.09283",
+    "abstract": "Camouflaged Object Detection (COD) aims to segment objects that blend into their surroundings. Birdfocused benchmarks complement general-purpose COD datasets by enabling a closer examination of segmentation errors in structures such as tails, legs, and beaks. We introduce Camo-Birds, a benchmark for camouflaged bird detection derived from the Caltech-UCSD Birds-200-2011 (CUB-200-2011) dataset. Images are selected automatically using the perceptually validated camouflage score proposed by Lamdouar et al. This score combines reconstruction fidelity, which assesses how well the bird can be reconstructed from its surrounding background, with boundary visibility, which assesses how detectable its contour is. Applying a combined-score threshold of 0.75 yields 1,062 images with pixel-level masks. We evaluate fourteen segmentation methods using seven standard metrics to characterise their performance on this bird-focused benchmark. Camo-Birds is publicly available on GitHub: https://cod-espol.github.io/Camo-Birds/."
+  },
+  {
+    "id": "arxiv:2612.09233",
+    "source": "arXiv",
+    "date": "2026-12-05",
+    "title": "ClimaSignal: A Multi-Platform Corpus and Multi-Task Framework for Climate and Extreme-Event Discourse",
+    "authors": [
+      "Pouya Shaeri",
+      "Yasaman Mohammadpour",
+      "Ariane Middel"
+    ],
+    "url": "https://arxiv.org/abs/2612.09233",
+    "abstract": "Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain their apparent performance. We introduce ClimaSignal, a multi-task transformer framework that jointly models sentiment, emotion, misinformation, and stance using a shared ClimateBERT encoder with PCGrad gradient surgery. We first integrate six public benchmark sources into a unified 189,821-record corpus and obtain a mean macro-F1 of 0.783, including 0.961 for stance and 0.841 for misinformation. We then construct a contemporary multi-platform corpus containing 108,579 raw social-media posts from X/Twitter, Mastodon, and Bluesky (30,000/34,683/43,896), organized around five named 2026 extreme events and a general-discourse pool, together with an independent 8,957-document web/news retrieval corpus. After cleaning, deduplication, and temporal alignment, 62,592 contemporary posts are integrated with the static corpus, yielding a 252,413-record extended corpus. The static-only model drops to 0.214 mean macro-F1 on contemporary 2026 data and exhibits majority-class prediction collapse, including negative Cohen's kappa on two tasks. Incorporating the contemporary multi-platform data raises mean macro-F1 on the 2026 evaluation subset to 0.724 while preserving performance on the original static benchmarks (0.779 vs. 0.783). These results show that robust extreme-event discourse analysis is not only a modeling problem but also a data-centric Big Data problem involving multi-source acquisition, heterogeneous schema integration, evolving distributions, and annotation veracity."
+  },
+  {
+    "id": "arxiv:2612.09226",
+    "source": "arXiv",
+    "date": "2026-12-05",
+    "title": "Imperio Argentina no es un nombre de PER. An analysis of spans in Spanish NER datasets",
+    "authors": [
+      "Elena Alvarez-Mellado"
+    ],
+    "url": "https://arxiv.org/abs/2612.09226",
+    "abstract": "Named entity recognition (NER) systems are usually compared by a single F1 score on a fixed test set. That score says little about what the test set asks of a system: how many test spans were already seen in training, whether they carry consistent labels, and whether new spans resemble training spans. We profile the spans of five Spanish NER datasets (CoNLL-2002, CAPITEL, MultiCoNER I, WikiANN and PharmaCoNER) along these dimensions, using a package that we release and that works on any BIO-encoded dataset. In the two newswire datasets (CAPITEL and CoNLL-2002), about two thirds of the test spans occur in training, almost always with their own label; most spans are single, title-cased tokens; and the two datasets have almost the same profile. These results highlight that Spanish lacks a benchmark for NER that explores adversarial cases and that covers harder examples systematically so that the generalization capacity of models can be truly assessed."
+  },
+  {
+    "id": "arxiv:2612.09207",
+    "source": "arXiv",
+    "date": "2026-12-05",
+    "title": "MERLIN: A Benchmark for Adversarial Decision-Making under Imperfect Information",
+    "authors": [
+      "Felix Rydell",
+      "Mika Cohen"
+    ],
+    "url": "https://arxiv.org/abs/2612.09207",
+    "abstract": "In this initial report, we introduce MERLIN, a reinforcement learning benchmark based on an adversarial, asymmetric, imperfect-information Anti-Submarine Warfare (ASW) wargame created by the British military. We describe the game and our implementation. Moreover, we train two baseline reinforcement learning agents using a PPO method and an Ataraxos-inspired method. We present and discuss the baseline results. The MERLIN environment and training code are available at https://github.com/FelixRydell/MERLIN"
+  },
+  {
+    "id": "arxiv:2612.08839",
+    "source": "arXiv",
+    "date": "2026-12-05",
+    "title": "FACET: An Efficient Toolkit for Robotics Dataset Filtering and Multimodal Annotation",
+    "authors": [
+      "Yu Liu",
+      "Feng Jiang",
+      "Zhengbang Zhu",
+      "Yufei Xue",
+      "Yiming Sun",
+      "Yue Xin",
+      "Yang Tang",
+      "Zhe Cao",
+      "Zizun Li",
+      "Yingxian Xu",
+      "Tao Lu",
+      "Haoyu Guo",
+      "Weinan Zhang",
+      "Ming Zhou"
+    ],
+    "url": "https://arxiv.org/abs/2612.08839",
+    "abstract": "Large, diverse datasets are central to developing general-purpose robot models. However, data aggregated from multiple sources often contain redundant, anomalous, or inconsistent segments, and different learning objectives require supervision that raw observations and actions do not provide. Workflows that couple cleaning with dataset rebuilding, or lack unified source alignment, make prior results hard to reuse and combine. We introduce FACET, a composable toolkit that decouples filtering and multimodal annotation into two independently configurable pipelines operating on unchanged source recordings. Anchoring outputs to original source coordinates lets filtering results and annotations be updated, reused, and composed into logical training views without recomputing unaffected artifacts. FACET provides ten filtering methods and ten annotation products, with layered declarative configurations and isolated model runtimes for easy extension. On 6,400 ABC-130K episodes, two-level parallel filtering achieves a $16.8\\times$ speedup over a single process, excluding preparation, queueing, and uploads. On an AgiBotWorld subset, the fastest CLIP configuration achieves a $3.43\\times$ speedup over its one-in-flight reference. In a single-seed RoboTwin study with identical evaluation scenes across variants, four dense geometry and motion recipes have higher observed success rates than the baseline in both settings."
+  },
+  {
+    "id": "arxiv:2612.08813",
+    "source": "arXiv",
+    "date": "2026-12-05",
+    "title": "Instance hardness and hardware readiness for quantum optimization in breast-cancer screening: a pre-specified benchmark at operations and per-exam scale",
+    "authors": [
+      "Achraf Toufah",
+      "Rana Saad",
+      "Moulay Youssef El Hafidi"
+    ],
+    "url": "https://arxiv.org/abs/2612.08813",
+    "abstract": "Quantum optimization is a promising direction for healthcare operations, and identifying the instances that are hard for state-of-the-art classical solvers is the first step towards targeting it. We present a pre-specified benchmark of quantum-optimization candidates at the two scales of a breast-cancer screening service: national screening operations and the per-exam imaging pipeline. Twelve operations candidates were enumerated; five were benchmarked on seeded synthetic instances calibrated to published Saudi screening statistics, and seven were assessed analytically. A pre-specified rule classified a candidate as classically certified when a classical solver proved an optimality gap of at most 1.0% within the operational time limit on every realistic instance. CP-SAT proved optimality at national scale for radiologist rostering (3,864 binary variables, 0.28-0.41 s), double-reading assignment and matched-cohort selection, and reached a worst proven gap of 0.16% for screening-site location, so four of five candidates were classically certified. Mobile-unit routing remains open: LKH-3 and OR-Tools routes agree to within about 2%, but the best valid lower bounds leave gaps of 72.7-96.8% at cluster and national scale. National instances exceed the larger current annealer clique-embedding ceiling by factors of 21.5 to 20,881. At the per-exam scale, cross-view lesion correspondence posed as a QUBO went beyond a linear assignment in 7 of 200 patient-sides (6 of 151 on a held-out cohort), three solvers returned identical matches, and the highest-confidence pairing had the highest dual-view ground-truth overlap in both analysis runs. We release the generators, formulations and embedding measurements as a readiness benchmark for future hardware and for tighter routing bounds."
+  },
+  {
+    "id": "arxiv:2612.08791",
+    "source": "arXiv",
+    "date": "2026-12-05",
+    "title": "Beyond Missing Modalities: A Dynamic Target-Evidence Degradation Benchmark and Observability-Tempered State Innovation Diffusion for RGB-T Tracking",
+    "authors": [
+      "Shenghui Huang",
+      "Juanfeng Yang",
+      "Yuqi Wang",
+      "Lingwei Dang",
+      "Shuai Tang",
+      "Qingxin Xiao",
+      "Longkun Zou",
+      "Ke Chen",
+      "Qingyao Wu"
+    ],
+    "url": "https://arxiv.org/abs/2612.08791",
+    "abstract": "RGB-thermal tracking benefits from complementary cross-modal cues, whereas recent modality-missing methods primarily address complete modality absence. In practice, however, modality availability does not guarantee usable target evidence, which may be degraded, stale, misleading, or effectively absent. We term this failure mode dynamic target-evidence degradation and introduce RGBT-TED, a benchmark that systematically varies affected modalities, degradation severity, and temporal lifecycle while preserving the original target trajectories and annotations. We cast tracking as partially observable state estimation and propose Observability-Tempered State Innovation Diffusion (OTSID). OTSID estimates token-wise observability from modality availability, repetition-based temporal validity, target relevance, and relative response reliability. It then selects the highest-observability tokens across modalities to derive an evidence representation and a scalar observation strength. Rather than diffusing the absolute state, OTSID diffuses the innovation relative to a temporal prediction and uses the estimated strength to temper the observation-conditioned correction. Experiments across Standard, graded degradation, hard modality missingness, and degradation lifecycles validate the proposed benchmark and framework."
+  },
+  {
+    "id": "arxiv:2612.08613",
+    "source": "arXiv",
+    "date": "2026-12-05",
+    "title": "Parallel Ledgers and Damaged Signs in a Digital Khipu Corpus: Detecting Inter-Museum Paired Khipus and Dark-Dye Breakage Bias Across 711 Records",
+    "authors": [
+      "Maria Contreras"
+    ],
+    "url": "https://arxiv.org/abs/2612.08613",
+    "abstract": "Inka knotted-cord records (khipus) are studied as accounting devices and as a candidate non-alphabetic notation. Corpus-based work depends on finding parallel passages across separate physical objects and on understanding how material damage turns signs into missing or misleading entries in digital transcriptions. This exploratory study (v1.0.9) uses the Open Khipu Repository (OKR v2.1.0; 619 specimens) and the Khipu Field Guide (KFG; 711 cord-level workbooks). First, an order-invariant, unrestricted-lag Smith-Waterman sweep over 405 eligible khipus (9,114 candidate pairs), calibrated against 1,000 structured column-and-block null corpora, returns 18 hits in 12 families (P(n_hits >= 18) <= 0.001; expected FDR about 5.6%). It recovers a published Lima-Goteborg pair and flags two candidate families not marked as duplicates: a three-piece Berlin set (KH0192 / KH0470 / KH0469; SW = 226 and 99), in which both smaller cotton khipus insert 21/21 unknotted dark-brown divider cords, and a Paris-Lima pair (KH0097 / KH0586; SW = 431; 92.1% exact agreement among cords intact in both). Second, across 36,992 level-1 pendants, khipu fixed effects with cluster-robust errors show a +24.35 percentage-point breakage excess on dark-brown cords (wild cluster bootstrap p <= 0.0005; khipu-FE logit OR = 6.16). The excess survives deduplication and leave-one-out checks, is concentrated in cotton, and is inconclusive in camelid fiber. Apparent zero-value enrichment in dark cords falls to +2.45 pp (p = 0.076) among intact cords, and subsidiary attachment height shows no breakage protection. The pattern is consistent with iron-mordant dye hydrolysis, and broken dark cords should be treated as missing tokens rather than intentional zeros. Code and data are archived on GitHub and Zenodo."
+  },
+  {
+    "id": "arxiv:2612.08592",
+    "source": "arXiv",
+    "date": "2026-12-05",
+    "title": "Evaluating Permission Control in LLM Agents: Definitions, Benchmarks, Measurement Validity, and Metrics",
+    "authors": [
+      "Yang Luo",
+      "Wu Xin",
+      "Yahui Zhao",
+      "Zhangti Li",
+      "Jing Fan",
+      "Rui Yang",
+      "Zhonghai Wu"
+    ],
+    "url": "https://arxiv.org/abs/2612.08592",
+    "abstract": "LLM agents invoke tools and external services on behalf of users, and permission control has become a central problem in agent security. Existing permission evaluations each define their own threat models, authorization scopes, and metrics, so their results cannot be compared across works. This paper systematizes 18 representative works, 11 of them peer-reviewed, uses four sets (granted, authorized, needed, and exercised) to give unified definitions of least privilege, overreach, over-grant, and over-use, and identifies three classes of validity problems: scope disclosure, behavior-only measurement, and observation granularity. We then propose a five-dimensional evaluation framework covering privilege minimality, overreach rate, the security-utility trade-off, robustness, and human approval effectiveness, and a cross-benchmark comparison finds that no single work achieves complete measurement. We also propose a reference evaluation protocol, PermProbe. Simulations show that pre-registered visibility stratification can detect a concentrated disclosure gap at current benchmark scales, while run-level tests on repeated runs can inflate the Type I error rate to as much as four times the nominal level. Finally, we give ten recommendations for evaluation design and several open problems."
+  },
+  {
+    "id": "arxiv:2612.08586",
+    "source": "arXiv",
+    "date": "2026-12-05",
+    "title": "matplotgym: A Benchmark for Reproducing Published Scientific Figures from Their Underlying Data",
+    "authors": [
+      "Anu Vellore",
+      "Samsara Durvasula",
+      "Vamsi Varanasi"
+    ],
+    "url": "https://arxiv.org/abs/2612.08586",
+    "abstract": "Language models show increasing capability for scientific reasoning yet struggle to turn results into publication-quality figures. Doing so requires deciding which data to show, how to aggregate them, and how to structure comparisons to clearly communicate a scientific claim. We introduce matplotgym, a benchmark of 668 figure-reproduction tasks drawn from 265 published papers across 11 scientific fields, each built from a paper whose authors released both data and the plotting code for the paper's published figures. Given raw data and a claim from the paper, a model must decide how best to visualize the data to support that claim, then write and run the plotting code in a sandboxed environment. We score each figure from 0 to 100 on how well it reproduces the published figure's analytical and visual decisions, using six weighted, deterministic checks with no model in the scoring path. We describe the full curation pipeline, which filters over 70,000 candidate papers through license, execution and quality gates that confirm every task is solvable, free of answer leakage and able to separate strong attempts from weak ones. We also detail how each figure's rubric is derived from the decisions its authors made, and how a subset of tasks and the rubric weights were reviewed with the papers' original authors. Across nine frontier and open-weight models, the strongest, GPT-6 Astra, achieves a mean score of 58.0 out of 100, and no model reliably reproduces more than 5.1% of tasks. Choosing the wrong data accounts for 43% of lost score, more than any other cause. These results suggest that even when given a conclusion, frontier models struggle to understand scientific data well enough to represent it."
+  },
+  {
+    "id": "arxiv:2612.08583",
+    "source": "arXiv",
+    "date": "2026-12-05",
+    "title": "Who Moved the Robot? Humanoid Datasets Remember Their Operators",
+    "authors": [
+      "Sihat Afnan",
+      "Unnat Jain",
+      "Habiba Farrukh"
+    ],
+    "url": "https://arxiv.org/abs/2612.08583",
+    "abstract": "Human-to-humanoid motion retargeting is the central operation in teleoperation data collection: it projects operator demonstrations onto a shared robot skeleton, discarding body-shape parameters, to produce training data for whole-body controllers and foundation models. We report a surprising property of this transform: operator movement dynamics survive retargeting. On BONES-SEED (522 operators, 142K sequences), retargeted Unitree G1 trajectories support gender classification at 96.0% and operator re-identification at 97.2% Top-1; on operators never seen during training, gender holds at 83.4% and age, height, and weight regress with median absolute error of 2.1 yr, 3.9 cm, and 5.3 kg. We introduce UNVEIL, a spatiotemporal graph convolutional network to measure and interpret this leakage. The leakage is rooted in operator-specific motion dynamics, including joint velocities and ranges of motion, and persists across activities and retargeting implementations. We take initial steps toward mitigating this leakage through anonymization and examine its implications for data sharing and operator-invariant policy learning. Project website: https://unveil-humanoid-operators.github.io/."
+  },
+  {
+    "id": "arxiv:2612.08574",
+    "source": "arXiv",
+    "date": "2026-12-05",
+    "title": "Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV",
+    "authors": [
+      "Wenli Nong",
+      "Mingkang Zhou",
+      "Wenzhuo Zhou",
+      "Yixin Zhang",
+      "Lei Wang",
+      "Tianyu Wang",
+      "Yue Yao"
+    ],
+    "url": "https://arxiv.org/abs/2612.08574",
+    "abstract": "World models are becoming important for UAV embodied intelligence, as they enable agents to anticipate future environmental states before taking actions. However, many existing UAV world models still formulate world prediction primarily as 2D video generation, which overlooks the inherently 3D nature of UAV motion. Unlike ground agents, UAVs move freely in 3D space, and their future prediction should therefore capture 3D dynamic airspace, particularly changes in altitude along the vertical axis. Thus, in this paper, we present UAVX, a platform collecting large-scale data of dynamic 3D airspace for UAV world modeling. Specifically, we formulate future airspace prediction as 4D semantic occupancy generation, where the 3D occupancy and semantic state of the environment are predicted over time. We simulate UAV motion with 6-DoF control in large-scale 3D environments. As UAVX moves along 6-DoF trajectories, our system continuously records UAV observations together with the corresponding 4D semantic occupancy evolution, forming a large-scale benchmark for learning and evaluating future airspace prediction. Experimentally, we benchmark six representative methods on UAVX. The results show that existing methods generally struggle with 4D semantic occupancy generation under complex 6-DoF UAV motion, with temporal consistency remaining a major challenge. Even the best-performing method, GenieDrive, achieves only 65.31% on the temporal consistency metric. Meanwhile, our benchmark shows that methods that explicitly model the temporal evolution of UAV motion tend to achieve better performance, suggesting that motion-aware temporal modeling is a promising direction for future UAV world models. The project page is available at https://zlsbksdxl.github.io/UAVX-page/."
+  },
+  {
+    "id": "arxiv:2612.08502",
+    "source": "arXiv",
+    "date": "2026-12-05",
+    "title": "What LLM Agreement Can and Cannot Do for Grammatical Error Correction: Corpus Construction and Reference-Based Evaluation",
+    "authors": [
+      "Mengyang Qiu",
+      "Yuchen Li",
+      "Yang Gu",
+      "Zihao Huang",
+      "Jungyeul Park"
+    ],
+    "url": "https://arxiv.org/abs/2612.08502",
+    "abstract": "Multiple large language models (LLMs) can now correct the same learner text at little cost. When they agree, how useful is that agreement for building grammatical error correction corpora and the references used to evaluate systems? We argue that agreement should be recorded as evidence, not used as a verdict. Each edit is stored with the models that proposed it. Edits that most models share form the correction target, and edits they dispute stay open. We examine this framework at the two ends of reference availability, with Chinese learner sentences that have about ten human corrections each (YACLC) and French texts by Swedish schoolchildren that have none (WIF). Agreement carries real information. The more models propose an edit, the more annotators make it, and a model agrees with an annotator about as well as another annotator does. Without references, agreed edits correct over 90% of documented learner forms, and the corrections chosen by agreement clear 87% of the problems flagged by a rule-based checker. Agreement also has a clear limit. Models agree with each other far more than annotators do, they rarely propose the less common corrections that annotators make, and model-written references favor model corrections, even when a different model wrote them. LLM agreement can build and document correction targets, but human references remain necessary for the range of valid corrections."
+  },
+  {
+    "id": "arxiv:2612.08494",
+    "source": "arXiv",
+    "date": "2026-12-05",
+    "title": "Small Lifters Suffice: Virtual Cameras and Online Learning for Cross-Dataset 3D Human Pose Lifting",
+    "authors": [
+      "Guanhua Zhu",
+      "Dan Yan",
+      "Yinong Chen",
+      "Jian Tao",
+      "Xudong Zhang",
+      "Wei Yin",
+      "Chenxi Yuan"
+    ],
+    "url": "https://arxiv.org/abs/2612.08494",
+    "abstract": "3D human pose lifting is close to saturated on Human3.6M, yet models that score well in-domain lose much of their accuracy on a new dataset, and many of them have millions of parameters and use future frames, which rules out on-device, real-time use. We study what actually matters once the camera, subjects and motions change. Across a 4x4 cross-dataset matrix (Human3.6M, MPI-INF-3DHP, 3DPW and an occupational lifting dataset), we find that (1) model size is not the bottleneck: shrinking GraphMLP 16x and VideoPose3D 39x changes cross-dataset error by only +2.1 and -1.1 mm, while making each online update 10-37x cheaper; and (2) what matters is the training data and learning from the deployed stream. Training with randomly sampled virtual cameras, 2D noise and bone-length augmentation lowers cross-dataset error by 28-69 mm for all six public lifters we retrain. After deployment, label-free online learning from reprojection, bone-length and calibration-free cross-view consistency, with a shared adaptable skeleton adjacency and parameters carried across videos, lowers it by a further 11-52 mm for every lifter we adapt when synchronized views are available, without any 3D label, and brings the mean error of knee, hip, elbow and shoulder angles down to 4-9 degrees. Small lifters adapt in 5-51 ms per frame on a single CPU thread, and with one camera, virtual views recover part of the multi-view gain. Building on the most accurate lifter, GraphMLP, we add a short history and a velocity head for short-horizon forecasting; this 0.63M causal variant attains the lowest cross-dataset error among the models we retrain (85.5 mm), and sharing one block across its passes keeps this accuracy with 0.23M parameters. Code will be made publicly available."
+  },
+  {
+    "id": "arxiv:2612.08483",
+    "source": "arXiv",
+    "date": "2026-12-05",
+    "title": "DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym",
+    "authors": [
+      "Bhavani Kalisetty",
+      "Arjun Chintapalli"
+    ],
+    "url": "https://arxiv.org/abs/2612.08483",
+    "abstract": "Single-workflow browser benchmarks are saturating: top closed agents exceed 90% success on our prior 113-task suite (Simulations), yet fail on real office work combining conflicting policies, linked spreadsheet repair, collateral safety, and finite step budgets. We introduce DeepWork, a 306-task live headless-Chrome benchmark and copy-on-write forkable RL gym spanning ten coupled enterprise apps, six verticals, four difficulty tiers (L1-L4), and five isolated splits. Episodes run strictly through browser and file UIs with zero backend SQL, zero LLM judges, and signed SHA-256 receipts. On a 13-model Frontier Latin Square (156 runs) at maximum reasoning effort, strict Pass@1 falls monotonically across six labs from 94.4% (L1) to 83.3% (L2), 44.4% (L3), and 0.0% (L4), spanning 75.0% to 25.0% over a 112x cost spread (0/39 on Tier 4). For single-GPU browser RL, we pair >15x faster prefix-cached vLLM rollouts and pure-Triton Gated DeltaNet kernels with strictly on-policy updates inside a <3% rank-8 LoRA trust region and stratified Pareto sentinels. Trained strictly on TRAIN, Qwen3.5-9B reaches 24/24 safety, beats 44x larger Qwen 3.5 397B on Frontier L2 at 19x lower cost, cuts training loops 6.1x (66.7% dev pass@4, $0.082/pass), and reaches 0.767 zero-shot L3 Tier-1. Finally, a four-bucket trajectory audit separates model errors from app friction and truncation: authentic SaaS/Excel fixes cut frozen 9B eval loops 3.0x without relaxing verifiers, while raising frozen Qwen 3.8 27B's thinking cap (1,536 to 3,072 tokens) removes 95/100 truncation failures and lifts Pass@1 from 25.0% to 65.2% (15/23, p=0.0019), leaving Hardened Tier 4 (58.8% of the catalog) at 0.0%."
+  },
+  {
+    "id": "arxiv:2612.08448",
+    "source": "arXiv",
+    "date": "2026-12-05",
+    "title": "Accuracy on imbalanced whole-slide image benchmarks overstates the diagnostic ability of pathology vision-language models",
+    "authors": [
+      "Myeongkyun Kang",
+      "Beidi Zhao",
+      "Gexin Huang",
+      "Jun Ma",
+      "Ali Bashashati",
+      "Zu-hua Gao",
+      "Xiaoxiao Li"
+    ],
+    "url": "https://arxiv.org/abs/2612.08448",
+    "abstract": "Multiple-choice visual question answering benchmarks, such as SlideBench-VQA, have become the standard for evaluating pathology vision-language models (VLMs) on whole-slide images (WSIs), with at least 18 studies reporting accuracy on these tasks between 2025 and 2026. However, many tasks in these benchmarks are severely class-imbalanced. Therefore, comparing models by raw accuracy alone cannot reliably separate true diagnostic capability from majority-class bias. We re-evaluate three WSI-based VLMs on breast, lung, and endometrial cancer tasks, benchmarking accuracy and balanced accuracy against the majority-class and random-guess baselines, respectively. The results reveal that high accuracy often reflects majority-class predictions, model rankings can reverse between metrics, and balanced accuracy gains over random guessing remain marginal in most tasks. Strikingly, on the three-class breast tumor type task, one VLM predicted the majority class for every slide, achieving 90.5% accuracy despite a balanced accuracy of 33.3%, equal to random guessing. Because relying on misleading benchmarks risks mistaking statistical shortcuts for clinical readiness, moving beyond an illusion of progress requires adopting imbalance-aware metrics (such as balanced accuracy) to ensure pathology VLMs reflect genuine diagnostic utility."
   },
   {
     "id": "preprints:10.20944/preprints202612.0522",
@@ -33,7 +1108,7 @@
       "Farhana Zahra"
     ],
     "url": "https://doi.org/10.20944/preprints202612.0485.v1",
-    "abstract": "Research on testing and debugging quantum programs needs programs whose correct behaviour is known, together with faulty versions that tests can be measured against. Existing quantum bug benchmarks are mostly limited to one framework, and existing circuit benchmarks come without tests or faults. We present QL ADDER, a dataset of 126 quantum programs organised in ten levels, from single-qubit basics to error correction, quantum-information tools and program testing. Every program is implemented in Qiskit, PennyLane and Cirq (378 implementations), is paired with a buggy variant that contains one realistic seeded bug in each framework, and comes with a test suite that checks the correct versions against an independent reference and confirms that every buggy version is caught. In total the dataset contains 7837 passing tests. Each program also records structural metrics and has a README describing its output, bug and testing lesson. Twenty-five programs were additionally run on IBM Quantum hardware (ibm_kingston and ibm_marrakesh); their raw counts are stored and checked by tests. An evaluation of six generic test oracles shows that 56% of the seeded bugs leave the program’s default circuit unchanged and that even a full state comparison misses 15% of the remaining ones, while the program-specific tests catch all of them. QL ADDER supports research on quantum software testing, fault localisation, cross-framework comparison and code metrics, and it can also be used as teaching material. The dataset is openly available under MIT (code) and CC BY 4.0 (text and data) licences.",
+    "abstract": "Research on testing and debugging quantum programs needs programs whose correct behaviour is known, together with faulty versions that tests can be measured against. Existing quantum bug benchmarks are mostly limited to one framework, and existing circuit benchmarks come without tests or faults. We present QLadder, a dataset of 126 quantum programs organised in ten levels, from single-qubit basics to error correction, quantum-information tools and program testing. Every program is implemented in Qiskit, PennyLane and Cirq (378 implementations), is paired with a buggy variant that contains one realistic seeded bug in each framework, and comes with a test suite that checks the correct versions against an independent reference and confirms that every buggy version is caught. In total the dataset contains 7837 passing tests. Each program also records structural metrics and has a README describing its output, bug and testing lesson. Twenty-five programs were additionally run on IBM Quantum hardware (ibm_kingston and ibm_marrakesh); their raw counts are stored and checked by tests. An evaluation of six generic test oracles shows that 56% of the seeded bugs leave the program’s default circuit unchanged and that even a full state comparison misses 15% of the remaining ones, while the program-specific tests catch all of them. QLadder supports research on quantum software testing, fault localisation, cross-framework comparison and code metrics, and it can also be used as teaching material. The dataset is openly available under MIT (code) and CC BY 4.0 (text and data) licences.",
     "version": 1
   },
   {
@@ -52,6 +1127,33 @@
     "url": "https://doi.org/10.20944/preprints202612.0465.v1",
     "abstract": "Background: Countermovement jump (CMJ) and 10–5 repeated jump (10–5 RJ) testing on force plates supports physical fitness profiling and neuromuscular monitoring in youth team sports, yet age-specific reference benchmarks are unavailable for male youth Gaelic football. This study established such benchmarks. Methods: In a cross-sectional design, 89 male academy players (under-14 [U14], n=37; U15, n=32; U16, n=20) completed three CMJ trials and a 10–5 RJ on dual force plates (1000 Hz) in a single session. Of 23 candidate metrics, those whose intraclass correlation coefficient (ICC(3,1)) had a lower 95% confidence-interval bound ≥0.75 were retained; Z-anchored parametric bands were derived for U14 and U15 and empirical percentiles for U16. Bayesian one-way ANOVAs and standardized differences (δ) examined age-group effects. Results: Twenty metrics were retained (four performance outcomes, 16 secondary). Robust age-group effects emerged for 18 of 20 metrics; for the four performance outcomes evidence was strong to extreme (Bayes factor, BF₁₀ = 14.7–2969.4). The largest differences were U14–U16 (|δ| = 0.89–1.28), with the U14–U15 step (0.47–0.73) exceeding U15–U16 (0.31–0.48). Conclusions: These reference values enable age-appropriate physical fitness assessment and neuromuscular monitoring in male youth Gaelic football academy players and suggest the U14 category may warrant particular attention regarding structured neuromuscular preparation.",
     "version": 1
+  },
+  {
+    "id": "arxiv:2612.08272",
+    "source": "arXiv",
+    "date": "2026-12-04",
+    "title": "Corpora Generation for Urdu Grammatical Error Correction",
+    "authors": [
+      "Syed Ahad",
+      "Burhanuddin Ezzi",
+      "Arsalan Hussain",
+      "Sandesh Kumar",
+      "Abdul Samad"
+    ],
+    "url": "https://arxiv.org/abs/2612.08272",
+    "abstract": "Grammatical Error Correction (GEC) for Urdu remains an under-researched area due to the lack of annotated datasets. This paper addresses the challenge of generating a robust corpus for fine-tuning deep learning models aimed at Urdu GEC. We propose a method for synthesizing a large dataset by collecting errors from the Urdu WikiEdits history, learning from them, and inserting similar errors in grammatically correct sentences to generate incorrect sentences with grammatical errors, hence creating a pair of grammatically correct and incorrect sentences. We introduce UrduGEC-Synthetic, a synthetically generated dataset produced through this pipeline (https://huggingface.co/datasets/Kagura-Ahad-123/UrduGEC-Synthetic). Furthermore, we introduce UrduGEC-Gold, a Gold Dataset by extracting errors from exam copies of students (https://huggingface.co/datasets/Kagura-Ahad-123/UrduGEC-Gold). Finally, we also fine-tuned various models on UrduGEC-Synthetic and evaluated them against UrduGEC-Gold to show the quality of synthetic data generation."
+  },
+  {
+    "id": "arxiv:2612.08264",
+    "source": "arXiv",
+    "date": "2026-12-04",
+    "title": "Evaluating language agents on exact restatements of structural optimization benchmarks",
+    "authors": [
+      "Shaoliang Yang",
+      "Jun Wang"
+    ],
+    "url": "https://arxiv.org/abs/2612.08264",
+    "abstract": "A language agent can report plausible compliance for a design that puts material in the wrong place. We asked whether success on a named benchmark carries over when its statement changes. We tested five models with a supplied solver library on 13 structural optimization benchmarks. The restatements changed coordinates, units or array order and omitted the benchmark names while keeping the mechanics fixed. We checked returned designs in the requested order and compared each successful finite-element evaluation with a separate reference solve. All five models received \"no drop detected at this size\" in the original study, where 288 of 301 included sessions passed, and in the registered replication. The smallest drop the original tests could declare ranged from 27 to 44 percentage points. Assuming independent sessions, upper limits on drops in the replication's session pass rates ranged from 4.6 to 18.0 percentage points. A registered control without the library detected no drop for the four models with enough data. Monitoring left session isolation unverified. Extreme assumptions about excluded sessions could change claude-sonnet-5-5's replication verdict. Its original verdict could change only if grades from additional sessions later found to have written outside their folders were also treated as unknown. Only scripted submissions of the canonical design without conversion to the requested layout produced a detectable drop. Eleven of the 13 original failures were reported as \"solved\", so returned designs need independent grading in the requested order."
   },
   {
     "id": "arxiv:2612.07863",
@@ -478,6 +1580,32 @@
     "url": "https://doi.org/10.20944/preprints202612.0341.v1",
     "abstract": "Determining fundamental stellar parameters — such as stellar mass (M), age (t), effective temperature (Teff), surface gravity (log g), bolometric luminosity (log10 L/L⊙), and stellar radius (R∗) — is essential for constraining star formation histories, initial mass function (IMF) variations, and disk accretion physics across open clusters. In this work, we present an empirical benchmark comparing 2D Bayesian Isochrone Fitting (IsocFit) incorporating Salpeter/Kroupa IMF priors, semi-empirical Machine Learning Mass–Magnitude Relationships (MMR), and spectroscopic Pre-Main-Sequence (PMS) activity classifications for five open clusters spanning evolutionary stages from ∼ 1 to ∼ 150 Myr: Orion Nebula Cluster (ONC, ∼ 1 Myr), Upper Scorpius (∼ 5–11 Myr), h Persei / NGC 869 (∼ 13 Myr), Pleiades (∼ 112 Myr), and NGC 2516 (∼ 150 Myr). Methodological validation against eclipsing binary control stars demonstrates that k-NN regressors trained on stellar evolutionary tracks reproduce empirical masses with 3.8% median residual uncertainty (R2 = 0.96), exhibiting uniform residual variance across the tested mass regime. For young PMS clusters (t ≲ 10 Myr), 2D Bayesian isochrone likelihood estimation accurately captures age dispersion and individual 1-σ posterior uncertainties, whereas k-NN ML models using Gaia DR3 G/V magnitudes minimize extinction and bolometric correction sensitivity. Conversely, for clusters near or beyond Zero-Age Main Sequence (ZAMS) convergence (t ≳ 100 Myr), k-NN regressors resolve track-folding degeneracies, yielding superior agreement with reference catalogues (R2 ≈ 0.96–0.99). Finally, incorporating spectroscopic Equivalent Widths (Hα, Li I, TiO) establishes a robust classification boundary distinguishing Classical T Tauri Stars (EW(Hα) ≥ 10 Å) from Weak-lined T Tauri and field stars. All algorithms are implemented in the open-source software SPECTRA (v1.2.0).",
     "version": 1
+  },
+  {
+    "id": "arxiv:2612.10556",
+    "source": "arXiv",
+    "date": "2026-12-03",
+    "title": "MovingShip:An event-level underwater acoustic dataset of vessel passages with linked trajectories",
+    "authors": [
+      "Chen Ling",
+      "Shuqing Ma",
+      "Qiang Lan",
+      "Lilun Zhang",
+      "Qi Zhang"
+    ],
+    "url": "https://arxiv.org/abs/2612.10556",
+    "abstract": "Vessels are a major source of anthropogenic underwater sound, yet few event-level datasets provide continuous acoustic recordings of vessel passages with corresponding vessel tracks. MovingShip combines long-term underwater acoustic recordings from two fixed Ocean Networks Canada hydrophone sites in the Strait of Georgia, Canada, with concurrent Automatic Identification System (AIS) records. Dataset construction involved AIS track reconstruction, closest point of approach (CPA) estimation, concurrent audio extraction, and quality control of track continuity, acoustic event boundaries, and interference from nearby vessels. The dataset comprises 8,759 events from 2,240 unique vessels across 19 identified vessel types, totaling approximately 2,023 h of audio (statistics are preliminary pending completion of quality control). Each event includes a lossless FLAC audio recording, a reconstructed continuous vessel track, event metadata, source data provenance, and a quicklook. By capturing acoustic variations throughout vessel approach, CPA, and departure, MovingShip supports the analysis of received acoustic signals in relation to vessel motion, passive acoustic vessel detection and classification, and the development and evaluation of machine learning methods."
+  },
+  {
+    "id": "arxiv:2612.08162",
+    "source": "arXiv",
+    "date": "2026-12-03",
+    "title": "PHYBORA: A Physics-Derived Benchmark Generator for Optimization Regime Analysis",
+    "authors": [
+      "Rohit Salgotra"
+    ],
+    "url": "https://arxiv.org/abs/2612.08162",
+    "abstract": "Benchmark generators are essential for evaluating optimization algorithms, yet relating landscape characteristics to interpretable problem mechanisms and search behavior remains challenging. This paper introduces PHYBORA, a configurable physics-derived benchmark generator for continuous black-box optimization, comprising five energy families: elastic networks, sextic multiwell potentials, pinned lattices, disordered fields, and Landau-type transitions. The generator provides interpretable physical controls, known global optima, and smooth, volume-preserving transformations that preserve critical-point structure and uniform-sampling fitness distributions. We establish these mathematical properties and empirically investigate landscape diversity, optimizer behavior, and representation robustness. The generated problems exhibit contrasting difficulty regimes and algorithm-dependent responses across dimensions, evaluation budgets, and target precisions. Comparisons with BBOB, GNBG, and MA-BBOB reveal substantial overlap in optimizer-response patterns. PHYBORA complements established benchmarks by providing physically interpretable landscapes and mathematically controlled representations for investigating optimization behavior."
   },
   {
     "id": "arxiv:2612.06609",
@@ -1462,6 +2590,39 @@
     "version": 1
   },
   {
+    "id": "arxiv:2612.08145",
+    "source": "arXiv",
+    "date": "2026-12-01",
+    "title": "Dianjin-DocBench: A Full-Spectrum Benchmark for Financial Document OCR",
+    "authors": [
+      "Wen Bo",
+      "Qian Chen",
+      "Yimin Tian",
+      "Xianyin Zhang",
+      "Guoqing Wang",
+      "Lifan Guo",
+      "Chi Zhang"
+    ],
+    "url": "https://arxiv.org/abs/2612.08145",
+    "abstract": "Financial document parsing must preserve both the content of individual pages and the continuity of information fragmented by layout and pagination. We introduce Dianjin-DocBench, a benchmark covering 712 documents and 1,033 pages across 16 financial and finance-related categories in Chinese and English. Its manual annotation workflow separates layout analysis, content recognition, and truncated-content linking, producing page-level ground truth with unmerged regions and document-level ground truth with explicit relations and correctly consolidated text and tables. The evaluation protocol covers text, formula, table, and image parsing, alongside separate same-page and cross-page continuation tasks. We propose a new image evaluation metric that measures overlap between unions of predicted and annotated regions, accommodating differences in region granularity while penalizing both missed visual content and excess predicted area. We evaluate pipeline-based specialized VLMs, end-to-end specialized VLMs, and general VLMs under this unified protocol. By separating recognition, visual preservation, and continuation, Dianjin-DocBench provides a focused evaluation of the information retained in parsed financial documents. We will publicly release the evaluation code and benchmark dataset."
+  },
+  {
+    "id": "arxiv:2612.08144",
+    "source": "arXiv",
+    "date": "2026-12-01",
+    "title": "ETV-bench: A Controlled Benchmark for Visual-Encoding Verification in Charts",
+    "authors": [
+      "Ruohan Qiu",
+      "Dingkang Yang",
+      "Xiaoguang Zhu",
+      "Yang Liu",
+      "Wei Zhou",
+      "Jun Liu"
+    ],
+    "url": "https://arxiv.org/abs/2612.08144",
+    "abstract": "Vision-language models (VLMs) perform strongly on chart question answering and information extraction, yet existing benchmarks focus on final answers and cannot distinguish reliance on printed labels from genuine geometric visual-encoding reading. We observe that VLMs struggle with visual-encoding errors where printed labels conflict with graphical marks. To investigate this, we introduce ETV-bench, a controlled benchmark disentangling expected values (E), printed labels (T), and visually encoded values (V). The synthetic split comprises 576 base cases and 2,304 chart images across 12 subtypes of length, position, and angle encodings, complemented by a real-world extension of 90 chart cases and 360 images across four controlled states. Evaluating eight VLMs reveals a substantial gap between label-error and visual-encoding-error detection: conflicting printed labels bias geometric reading toward textual values, and this bias is associated with missed encoding errors. Five specialized Chart-to-Table models and Bar-JEPA exhibit contrasting preferences for printed labels versus geometric values under controlled conflicts. Providing each model with its own geometric estimates from label-masked charts as explicit evidence substantially improves error detection, underscoring the importance of decoupling geometric reading and verification. Finally, evaluating five VLMs on real-world charts confirms that the S2-S3 detection asymmetry persists in real-world settings. Dataset and code: https://github.com/kklaire34/ETV-Bench."
+  },
+  {
     "id": "arxiv:2612.02900",
     "source": "arXiv",
     "date": "2026-12-01",
@@ -2131,6 +3292,20 @@
     "version": 1
   },
   {
+    "id": "arxiv:2612.11123",
+    "source": "arXiv",
+    "date": "2026-11-30",
+    "title": "GeoWeave: Aligned Cross-View Benchmark and Method for 3D City Scene Generation",
+    "authors": [
+      "Xinyu Wang",
+      "Muhammad Ibrahim",
+      "Atif Mansoor",
+      "Ajmal Mian"
+    ],
+    "url": "https://arxiv.org/abs/2612.11123",
+    "abstract": "Surveying every street for 3D city reconstruction is time-consuming and often impractical, leaving gaps in city surveys and driving datasets. We introduce GeoWeave, an aligned benchmark and method for completing these gaps from sparse street-level RGB images and LiDAR point clouds, together with overhead RGB, available elevation data and map semantics. GeoWeave-Bench provides more than 420,000 frame entries in 3,734 candidate gap windows from four driving datasets, linking ground observations to overhead layers in a common geographic coordinate system. To account for residual misregistration, GeoWeave-MF retains alternative alignments and models the registration error shared by observations from each source. Within each alignment hypothesis, Schur-complement marginalisation discounts structural constraints that can be explained by source registration errors. The remaining structural information defines the coordinates used for both flow training and sampling. We use joint Gaussian and layered-road decoding to produce one persistent 3D scene across overlapping tiles. We evaluate rendering fidelity against real reference frames and spatial placement through retrieval-based localisation. Experiments on TruckDrive, ZOD, and Waymo datasets show that GeoWeave-MF achieves the best PSNR and the lowest localization error. In zero-shot setting on nuScenes dataset, it achieves a midpoint retrieval error reduction of 22.4% compared to VACE-14B. We will release the benchmark, including registration transforms, gap definitions, splits and evaluation code."
+  },
+  {
     "id": "arxiv:2612.04395",
     "source": "arXiv",
     "date": "2026-11-30",
@@ -2559,7 +3734,7 @@
       "Asela Ratnayake"
     ],
     "url": "https://arxiv.org/abs/2611.41034",
-    "abstract": "Two clean and jerk lifts can take the same time even when an athlete spends longer recovering from the clean in one lift and stabilising the bar overhead in the other. MM-CleanJerk captures this variation across 246 lifts performed in 54 sets by 19 athletes during coached training in Sri Lanka. Participants ranged from novices to national competitors. We recorded acceleration and angular velocity at 100 Hz using 26 inertial measurement units on the limbs and spine. Front and side videos recorded at 30 frames per second were synchronised with the sensor signals and are available for 28 sets. The median absolute residual lag after synchronisation was 31.2 ms. Three annotators independently marked 12 events defining 11 phases in each lift. Across all events, the median standard deviation of their timestamps was 69.4 ms. The release includes individual annotations, consensus markers and barbell loads, allowing researchers to compare phase timing across repeated lifts and evaluate methods for detecting transitions from wearable sensors."
+    "abstract": "The Olympic clean and jerk is a fast, explosive compound lift requiring coordinated whole-body motion under load, yet public wearable datasets rarely capture loaded weightlifting in real gyms or represent athletes from the Global South. We present MM-CleanJerk, a synchronised multimodal dataset of 246 clean and jerk lifts across 54 sets performed by 19 athletes ranging from novices to national competitors in Sri Lanka with barbell loads 15-40~kg. Multimodal data include whole-body triaxial acceleration and angular velocity recorded at 100~Hz from 26 inertial measurement units (IMUs) placed on the limbs and spine, and frontal and sagittal videos recorded at 30 fps, which were synchronised offline with the movement-energy cross-correlation for better usability. The median absolute residual lag was 31.2~ms. The release includes both camera views for 28 of the 54 sets. Using this aligned timeline, three independent raters annotated 12 standardised boundaries defining 11 phases per lift. Released with individual and consensus labels, MM-CleanJerk provides an interpretable, research-ready dataset that supports biomechanics and temporal action segmentation."
   },
   {
     "id": "arxiv:2611.40969",
@@ -2762,6 +3937,23 @@
     ],
     "url": "https://arxiv.org/abs/2611.40424",
     "abstract": "As embodied agents take on customer-facing roles in retail, food service, and reception, evaluating how reliably they interact in shared physical environments becomes a practical requirement for real-world applications. The evidence needed to interpret a request is distributed across people, speech, objects, and actions, and changes as the interaction unfolds. The agent's own actions shape how people respond, while local rules and social boundaries constrain how it can achieve a goal. Evaluating these systems therefore requires evidence about both how an interaction unfolds and what it accomplishes. We introduce PhysiOmniDuplex-Bench, a benchmark built around interaction challenges observed in current applications or anticipated in future service scenarios, organized into four task categories: omnimodal perception, proactive service, full-duplex interaction, and task-oriented interaction. The final evaluation dataset comprises 1,507 interaction sessions, drawn from robot sessions collected with full participant consent, de-identified robot deployment recordings, recordings derived from a public dataset, actor-enacted recordings based on actual user requests, and model-generated audiovisual material. We compare five real-time multimodal services using controlled audiovisual replay and task-specific protocols, scoring their observable responses. A responsive closed-loop protocol is also specified for settings in which people and task state change after the system acts. Scoring additionally assesses whether an agent can adapt the requested means and still achieve a permissible goal under contextual constraints. The evaluation reveals complementary strengths in perception, turn timing, and task follow-through, but across the evaluated capabilities, no tested configuration performed consistently well throughout complex service interactions."
+  },
+  {
+    "id": "arxiv:2612.08124",
+    "source": "arXiv",
+    "date": "2026-11-29",
+    "title": "WWD-Bench: A Road-Image Benchmark for Wrong-Way Vehicle Grounding with Cue-Grounded Reasoning",
+    "authors": [
+      "Haoyue Zhang",
+      "Da Yan",
+      "Tianshi Che",
+      "Tonghui Li",
+      "Yang Zhou",
+      "Saugat Adhikari",
+      "Qing Chang"
+    ],
+    "url": "https://arxiv.org/abs/2612.08124",
+    "abstract": "Wrong-way driving (WWD) causes hundreds of deaths each year in the United States. Detecting WWD from an image requires reasoning from road cues (e.g., signs, dividers, pavement markings) to a lane's permitted direction and comparing it with vehicle orientation. We introduce WWD-Bench, a 581-image benchmark combining collected scenes with synthetic WWD examples to address data scarcity. It contains 434 wrong-way vehicle boxes and 1,413 regions of diverse road cues. Each image has two alternative explanation targets: a detailed five-step trace from visual cues to the WWD judgment, or a concise paragraph. We establish a reasoning-capable vision-language model (VLM) baseline by adapting Qwen3-VL-32B-Thinking. Its image-level presence head predicts whether an image contains a WWD vehicle and conditions the decoder's generation of explanations and boxes. As auxiliary training aids, training also uses cue-annotated inputs (withheld at test time) and a geometry loss for box coordinates. With concise explanations, the baseline achieves 83.6% mean test F1 at IoU 0.75. Ablations show that removing presence conditioning lowers mean F1 by 10 percentage points and increases false alarms, while removing the cues from training lowers mean F1 by approximately 5 points. WWD-Bench provides a benchmark and strong VLM baseline for future research on cue-based WWD grounding."
   },
   {
     "id": "arxiv:2612.04382",
@@ -2993,6 +4185,18 @@
     ],
     "url": "https://arxiv.org/abs/2611.39203",
     "abstract": "Time-series foundation models and large language models (LLMs) are increasingly proposed for machine fault diagnosis, but most reported gains come from evaluations in which training and test windows share recordings and operating conditions. We present a leakage-safe benchmark for broken-rotor-bar diagnosis from stator current (motor current signature analysis, MCSA) on a public laboratory dataset (five severities, eight load levels, ten repetitions), in which every recording is assigned to a single split and generalization to unseen loads is tested explicitly. We compare a compact 1D CNN, the MOMENT foundation model (frozen and LoRA-adapted), an LLM fed with textual signal descriptors, and a learned bridge that maps MOMENT tokens into a small LLM (Qwen3-0.6B) answering typed multiple-choice questions. Within the training loads, nearly all methods classify every test recording correctly. Under load interpolation, the frozen foundation model is the bottleneck: the bridge on frozen MOMENT reaches 0.62 recording-level accuracy on the number of broken bars, whereas adapting MOMENT with LoRA raises the bridge to 0.82, statistically indistinguishable from the CNN (0.82; paired bootstrap difference +0.01, 95% CI [-0.04, 0.06]), at about 500 times the inference latency and with slightly worse calibration. Extrapolating from high to low load fails for every method (0.22-0.40). A spectral analysis links this failure to physical observability: the lower sideband at (1-2s)f separates healthy and four-bar rotors by 17 dB at 4 N m but only 2.4 dB at 0.5 N m, where it lies 0.5 Hz from the fundamental. We also specify a complete evaluation protocol for this question, including the experiments still in progress (leave-one-load-out, a slip-aligned classical MCSA baseline, a bridge-versus-rules ablation, paraphrase consistency and per-load calibration), and mark which results are already available."
+  },
+  {
+    "id": "arxiv:2612.08120",
+    "source": "arXiv",
+    "date": "2026-11-28",
+    "title": "Can Multimodal LLMs Predict Rapid Intensification? A Leakage-Controlled Zero-Shot Benchmark for Tropical Cyclones",
+    "authors": [
+      "Sukhada Ghewari",
+      "Harshal Tupsamudre"
+    ],
+    "url": "https://arxiv.org/abs/2612.08120",
+    "abstract": "Rapid intensification (RI), defined as an increase of at least 30 knots (kt) in the maximum sustained wind of a tropical cyclone between time t and time t+24 h, remains a major challenge for intensity forecasting and can leave coastal communities with little time to prepare. We investigate whether general-purpose multimodal large language models (LLMs) can predict RI without task-specific training and whether satellite imagery improves their predictions. We evaluate six commercial LLMs (GPT-5 mini, GPT-5.4 mini, GPT-5.6 Luna, GPT-6 Luna, Claude Haiku 5.5, and Claude Sonnet 5.5) on a zero-shot benchmark of 2,485 six-hourly forecast cases from 140 storms during the 2016-2025 seasons. The benchmark combines data from three sources: IBTrACS best tracks, ERA5-derived environmental predictors, and GridSat-B1 infrared satellite imagery. We compare two input configurations: a sequence of past storm observations, each represented by 16 tabular features, and the same storm history augmented with storm-centered infrared images from up to the eight most recent observations. To reduce the risk of models exploiting storm identity as a shortcut, we remove storm names, dates, latitude, and longitude. All six models achieve PR-AUCs of 0.22-0.34, approximately two to three times the chance level of 0.11. Claude Sonnet 5.5 performs best, achieving a PR-AUC of 0.344 and a Brier skill score of 0.156. Adding satellite imagery provides no clear improvement in predictive performance. However, an XGBoost model trained on storm data from 1980-2015 outperforms the best LLM, achieving a PR-AUC of 0.439 and a Brier skill score of 0.209, despite using only the 16 tabular features at the forecast time rather than the LLMs' full storm histories. These findings establish an initial benchmark for zero-shot LLM-based RI prediction and motivate further exploration of more advanced models and prompting strategies."
   },
   {
     "id": "arxiv:2611.39113",
@@ -4064,14 +5268,14 @@
     "id": "arxiv:2611.35334",
     "source": "arXiv",
     "date": "2026-11-25",
-    "title": "A Simulated LiDAR-Inertial Odometry Benchmark with Exact Trajectory and Map Ground Truth",
+    "title": "MVSim-SLAM-Bench: A Simulated LiDAR, Visual and Inertial Benchmark with Exact Trajectory and Map Ground Truth",
     "authors": [
       "Ana Gómez-Espinosa",
       "José Luis Torres-Moreno",
       "José Luis Blanco-Claraco"
     ],
     "url": "https://arxiv.org/abs/2611.35334",
-    "abstract": "Real-world benchmarks for LiDAR-inertial odometry (LIO) measure estimators against a reference that is itself an estimate (GNSS/INS, motion capture or a laser scan). At centimeter level, discrepancies cannot be confidently attributed to the method, the reference or the sensor model. We present MVSim-LIO, a simulated LIO benchmark whose ground truth is exact by construction: the trajectory is the simulator's input, and the map is the geometry the sensors observe. Fifteen worlds, from streets and a tunnel to a forest and multi-level buildings, are traversed by 30 six-degrees-of-freedom trajectories (20.1 km) of five carriers (car, ground robot, legged robot, quadruped and hand-held rig). A ray-traced spinning LiDAR with per-point timestamps and semantic labels, and a motion-consistent 200 Hz IMU, are rendered in paired variants sharing the motion and random draws: global or rolling shutter, three LiDAR models, and three noise levels, up to a realistic error model (range noise, beam footprint, mixed returns, dropouts and per-ring calibration errors) with most parameter ranges from real LiDARs. We evaluate eight LiDAR-only and LIO configurations with trajectory and map metrics. Over Gaussian range noise, the realistic error model raises the APE of three methods by about a third and of the others by at most 16%, and changes the ranking little; de-skewing absorbs most of the rolling shutter; and most failures occur in two degenerate scenes, an open field and a tunnel. The data may also serve learning-based methods needing exact ground truth with realistic sensor errors. Data and tools are released at https://github.com/MOLAorg/mvsim_lio_benchmark"
+    "abstract": "Real-world benchmarks for LiDAR-inertial odometry (LIO) score estimators against a reference that is itself an estimate, so centimeter-level discrepancies cannot be attributed to the method, reference or sensor model. We present MVSim-SLAM-Bench, a simulated benchmark whose ground truth is exact by construction: the trajectory is the simulator's input, and the map the geometry the sensors observe. Fifteen indoor and outdoor worlds are traversed by 30 trajectories (20.1 km) of five carriers. A ray-traced spinning LiDAR with per-point timestamps and semantic labels, and a motion-consistent 200 Hz IMU, come in paired variants sharing the motion and random draws: global or rolling shutter, three LiDAR models, and three noise levels, up to a realistic error model (range noise, beam footprint, mixed returns, dropouts, calibration errors) with parameter ranges mostly from real LiDARs. A stereo pair, a fisheye camera, and RTK and single-point GNSS receivers whose quality follows the visible sky are added with identical LiDAR and IMU data. We evaluate eight LiDAR-only and LIO, five visual-inertial (VIO) and two LiDAR-visual-inertial (LVIO) configurations. Over Gaussian range noise, the realistic error model raises the APE of three LIO methods by about a third and changes the ranking little; de-skewing absorbs most of the rolling shutter; and most LIO failures occur in an open field and a tunnel, where, unlike indoors, they depend on the random draw, and where the best stereo VIO, otherwise several times less accurate, outperforms it. LVIO recovers the slow tunnel run, not the open field. Data and tools: https://github.com/MOLAorg/mvsim_lio_benchmark"
   },
   {
     "id": "arxiv:2611.35303",
@@ -4271,14 +5475,14 @@
     "id": "arxiv:2611.34683",
     "source": "arXiv",
     "date": "2026-11-25",
-    "title": "Experimental Quantum Hardware Benchmarks of Flat Non-Clifford Hypergraph States, Antipodal Obstructions, and Nonlocal Games on IBM Heron r2",
+    "title": "Zero-SWAP Compilation, Cross-Platform Fidelity Benchmarks, and Verification Audits for Non-Clifford Hypergraph and Contextuality Circuits",
     "authors": [
       "Filipe Martins Vono",
       "Valéria Gonzaga Santos",
       "André Oliveira Naufel de Toledo"
     ],
     "url": "https://arxiv.org/abs/2611.34683",
-    "abstract": "Real-hardware demonstrations of quantum contextuality have reached high precision on superconducting processors, exemplified by Google Quantum AI's Mermin-Peres magic square and stabilizer games on Willow (Science, 2026). Extending such benchmarks beyond the Clifford regime requires non-Clifford hypergraph states |ψ_f> = 2^{-n/2} \\sum_x (-1)^{f(x)} |x> governed by discrete algebraic invariants. Building on our Lean 4-verified framework of Modular Walsh Rigidity and Antipodal Obstructions, we present an experimental study on two 156-qubit IBM Heron r2 processors (ibm_fez, ibm_kingston) across 3 to 50 qubits and 11 auditable jobs (2.13 RUs total). First, we verify antipodal obstructions and mod-17 Walsh rigidity for degree-3/4 states (n=6,8,10), observing 5.4x-11.6x X-basis flatness separation between bent states, obstructed controls, and a degree-4 mod-3 fooler (W = +-1 mod 3), plus n=7 nonlinearity extraction (54.83 vs. 56.00). Second, barrier-protected Loschmidt echoes confirm non-Clifford coherence up to genuinely entangled 16-qubit degree-4 states (1,488x above random on ibm_fez; 17,296x on ibm_kingston for 2x8q, a 2.87x cross-chip gain) and locate a Heavy-Hex depth-513 coherence cliff. Third, calibration-aware layout raises the raw Mermin-Peres win rate on ibm_fez to 96.85 +- 0.09% raw (+87.4 sigma above 88.89% classical; 1.45 pp below Willow's 98.30% raw), while a tensored SPAM diagnostic reaches 98.35%. Uniformly random even-weight GHZ parity games beat the classical bound up to n=30 (89.44% [+79.4 sigma] at 6q to 59.46 +- 0.54% [+17.4 sigma] at 30q). Finally, 3-qubit CCZ rotated Mermin-3 (83.95 +- 0.29%, +31.2 sigma) and Hardy/Guhne-Cabello (77.15 +- 0.33%, +6.5 sigma) games strictly violate the exhaustive 75.00% LHV ceiling, and degree-3/4 antipodal parity witnesses achieve up to +45.87 pp (n=12) and +35.79 pp joint advantage on connected 16-qubit degree-4 states."
+    "abstract": "We report 20 auditable hardware jobs across two 156-qubit IBM Heron r2 superconducting processors (ibm_fez, ibm_kingston; 17 jobs, 3.21 Resource Units) and a 36-qubit all-to-all trapped-ion processor (IonQ Forte Enterprise; 3 jobs), combining compilation-fidelity benchmarks for non-Clifford hypergraph and contextuality circuits with explicit tightness audits of NISQ diagnostics. Our sharpest controlled experiment compares two complete compilations of an overlapping triple-controlled-Z (3xCCCZ) 16-qubit mirror circuit inside the same ibm_fez job: replacing default routing (222 CZ gates, depth 515) with a calibration-selected 23-qubit zero-SWAP ancilla+RCCX synthesis (110 CZ gates, depth 119; reconstructed FakeFez forward circuit on the live physical layout verified at statevector fidelity 1.0) increases raw mirror return by +16.67 percentage points (4/4,096 to 687/4,096, or 0.10% to 16.77%, and 22.98% post-selected on ancilla return; 14.45% unconditional joint yield). For X-basis flatness tests (n=6--10), bent hypergraph states match uniform shot noise while non-flat controls achieve descriptive TVD nonuniformity ratios R=0.57--0.90. On the Mermin--Peres magic square, raw win rates reach 96.85 +/- 0.09% on ibm_fez (92.11 +/- 0.14% on ibm_kingston) and 97.29 +/- 0.45% cluster-robust SE on IonQ Forte Enterprise across three parallel 12-qubit jobs (where fixed column-to-block assignment yields a 100% block-dependent classical ceiling). We further audit GHZ parity circuits (n=6--30; 30-qubit XY4 harmonic V=0.1561 +/- 0.0110), 3-qubit CCZ Mermin/Hardy games (83.95%, 77.15%), 16-generator checks (84.39%, with a half-separable counterexample), and Bell magic W_2 against exact factorized Holder bounds (<0.6655 bits at n=4, <1.1960 at n=6)."
   },
   {
     "id": "arxiv:2611.34649",
@@ -4358,7 +5562,7 @@
       "Fuzhen Zhuang"
     ],
     "url": "https://arxiv.org/abs/2611.34400",
-    "abstract": "Large language model (LLM) agents are evolving from passive chatbots into autonomous systems that operate continuously in dynamic environments. Such agents need not only solve current tasks but also learn from past interactions to improve future performance. However, existing streaming benchmarks often rely on short task sequences or largely independent tasks, providing limited evidence of whether agents can effectively reuse experience when later tasks depend on earlier outcomes. To address this gap, we introduce \\textbf{EvoLink-Bench}, a benchmark for evaluating self-evolving agents in long-horizon, interdependent task streams. It covers daily office work, multi-turn dialogue, and AutoResearch-style workflows, with persistent workspaces and dependencies across tasks. The benchmark includes two complementary levels: \\textbf{L1}, which evaluates the acquisition and revision of language-expressible knowledge, and \\textbf{L2}, which assesses the development of task-level capabilities through execution and feedback. Its evaluation further distinguishes within-task recovery, persistent-state updates, and experience reuse in later tasks. We evaluate five agent frameworks across three backbone configurations under three persistence conditions, covering 19,635 scored task slots from selected evaluation cohorts. Results show that no framework consistently performs best across both levels, retries recover only a limited proportion of failed tasks, and persistent-state updates do not necessarily improve subsequent performance. Furthermore, the effects of evolution differ between knowledge- and capability-level tasks, suggesting that these two forms of evolution require different learning mechanisms. Performance gains also vary across domains and task streams, with improvements on some tasks not necessarily extending to others."
+    "abstract": "Large language model (LLM) agents are shifting from stateless chatbots to autonomous systems that operate continuously in dynamic environments. In continual service, agents must solve immediate requests while learning from past interactions to improve future performance. However, existing streaming benchmarks rely largely on short or independent task sequences, offering limited evidence of whether agents can reuse experience when later tasks build on earlier decisions and outputs. To fill this gap, we present \\textbf{EvoLink-Bench}, a benchmark for evaluating self-evolving agents in long-horizon, interdependent task streams spanning office workflows, multi-turn service dialogue, software and data engineering, and automated machine learning research. EvoLink-Bench organizes evaluation into two complementary levels: \\textbf{L1}, which tests the acquisition, retention, and revision of language-expressible knowledge, and \\textbf{L2}, which tests the development of reusable task-solving capabilities through execution and feedback. Its protocol further separates within-turn recovery, persistent state updates, and downstream experience reuse. Evaluating five agent frameworks across three backbone models and three persistence conditions (19,635 scored task turns in total), we find that no single framework leads across both levels, within-turn retries recover only a modest fraction of failures, and frequent persistent-state updates do not guarantee downstream gains. Moreover, improvements in factual retention rarely translate into stronger procedural capabilities, and evolution benefits vary substantially across domains and stream schedules. These results show that recording experience is distinct from using it effectively, underscoring the need for diagnostic evaluation in continual agent deployment."
   },
   {
     "id": "arxiv:2611.34359",
@@ -4407,6 +5611,18 @@
     ],
     "url": "https://arxiv.org/abs/2611.34240",
     "abstract": "Satellite time series capture how land surfaces change over time. Pixel-wise temporal foundation models read a year of satellite observations per pixel, yet public benchmarks lack a temporal axis or subsample it to a few dates. We introduce Analemma, a temporal benchmark of six datasets that carry every 10 and 20 m Sentinel-2 band and a time series spanning a growing season, completed where their releases omit geometry, dates, or cloud masks. One frozen-encoder protocol evaluates all models across label ratios and three seeds, with two baselines without pretraining. The TESSERA model ranks first overall. A from-scratch model on monthly composites outranks every foundation model except OlmoEarth v1.3-Base, suggesting that temporal input explains most of the performance. Three evaluation choices left unstated by the source publications each shift TESSERA v1 by 7.6 to 18.6 mIoU, against top-two gaps of 0.6 to 2.8. Data, harness and leaderboard will be publicly released soon."
+  },
+  {
+    "id": "arxiv:2611.34104",
+    "source": "arXiv",
+    "date": "2026-11-25",
+    "title": "Forecasting Against a Published Ceiling: Quota-Anchored Targets, Censored Benchmarks, and Out-of-Time Evaluation of University Intake",
+    "authors": [
+      "Dat Tat Mai",
+      "James Jin Kang"
+    ],
+    "url": "https://arxiv.org/abs/2611.34104",
+    "abstract": "Every spring, universities in centralized admission systems publish program quotas that planners adopt as enrollment forecasts. Because over-admission is fined while empty seats are not, a quota acts both as an insider's judgmental forecast and as an upper cap on intake. In Vietnam's 2024 disclosures, 62.8% of continuing programs report intake matching their quota exactly, yet the worst 5% generate half of total quota error through unfilled \"phantom quotas.\" Using an audited 2022-2026 panel of 26,895 program-year records from 309 universities, we test whether machine learning ensembles and censored econometric models built on public disclosures improve on published quotas across 5,385 continuing 2024 programs and 3,348 matched 2025 programs strictly out of time. Target parameterization outweighs algorithm choice: modeling the log fill ratio instead of log growth cuts 2024 mean absolute error by 21.5%, whereas unanchored growth ensembles lose to the quota in both years. Against the quota itself, operational gains are small: 2024 hurdle stacking saves roughly one student per program, a fragile edge relying heavily on 71 campuses with 100% reported exact fills; excluding them puts continuous stacking ahead of hurdle stacking while both beat the quota. Under Vietnam's 2025 reform, reported exact filling drops to 10.4%, anchored models tie the quota, a rescaled quota ties every model under 3:1 asymmetric loss, and 90% conformal coverage falls from 89% to 75%. Conditional on the 257 reporting universities, calibrated and mean-type 2026 totals agree near 629,000 students, while summing median-type forecasts overstates intake by nearly 6%."
   },
   {
     "id": "arxiv:2611.34098",
