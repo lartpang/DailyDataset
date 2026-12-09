@@ -1,5 +1,29 @@
 [
   {
+    "id": "preprints:10.20944/preprints202612.0960",
+    "source": "Preprints.org",
+    "date": "2026-12-09",
+    "title": "SyCAN: An Annotated Symptom Corpus Built from Symptom2Disease, Tested on Patient Posts and Linked to the Human Phenotype Ontology",
+    "authors": [
+      "Shireesh Reddy Pyreddy"
+    ],
+    "url": "https://doi.org/10.20944/preprints202612.0960.v1",
+    "abstract": "Tools that read symptom descriptions need each symptom, its context, and its place in a standard vocabulary. We present SyCAN, a deduplicated and fully annotated version of Symptom2Disease with 1,153 descriptions and 9,723 entities of 11 types, split so that near-duplicate groups stay in one partition. spaCy trained from scratch, ModernBERT-base, and a fine-tuned Gemma 3 270M reached in-domain F1 scores of 0.938, 0.947, and 0.949 (0.941 counting unlocatable spans as errors), with no significant difference. On mentions not seen in training, the pretrained models reached a recall of 0.679 and 0.667, against 0.457 for spaCy. Applied without further training to 1,250 real patient posts (CADEC), the three systems found most annotated reactions and symptoms (lenient recall 0.799–0.894), but fewer than half of their predictions overlapped an annotated span, and exact F1 was only 0.321–0.382; most false positives were narrative or non-symptom health terms. A match of the SyCAN training symptom strings outperformed every trained model on lenient F1 (0.713 against at most 0.607) and was about equal to the pretrained models on exact F1. Finally, we link the symptom wordings to the Human Phenotype Ontology (HPO): exact and stemmed matching on HPO labels and layperson synonyms links 44.3% of symptom mentions, and semantic matching raises this to 68.5%, leaving mostly vague single words such as \"uncomfortable\" and \"swollen\" unlinked. Templated descriptions teach models what symptoms look like, but not what is not a symptom in real patient writing. The corpus and guideline are publicly available.",
+    "version": 1
+  },
+  {
+    "id": "preprints:10.20944/preprints202612.0953",
+    "source": "Preprints.org",
+    "date": "2026-12-09",
+    "title": "Self-Certifying Hybrid Optimization for Industrial Operations: A Bibliometric Map of Seven Mathematical Identities and Combinatorial Search, and Learned Dual Bounds Tested on Public Benchmarks",
+    "authors": [
+      "Luis Rojas-Valdivia"
+    ],
+    "url": "https://doi.org/10.20944/preprints202612.0953.v1",
+    "abstract": "Industrial operations combine discrete decisions with nonlinear physics and need, with every decision, a statement of how far it lies from the optimum. We map 310 documents (2010–2026, all DOIs resolved) on seven mathematical identities used in optimization (Karush–Kuhn–Tucker conditions, Sherman–Morrison–Woodbury, Moreau decomposition, Fenchel–Rockafellar duality, Bellman, Bregman divergences and trust-region Taylor models) and on combinatorial search. Only 9 titles declare a certificate or global optimality; none of the 78 learned-optimization documents declares a certificate or a convergence guarantee, and the 8 mining documents use metaheuristics or no declared structure. We propose PALQ-C, a framework that couples a proximal augmented Lagrangian engine with limited-memory quasi-Newton steps, a convex relaxation per branch-and- bound node and learned dual proxies, and prove that its lower bound stays valid for any trained model and any inexact inner solve, provided no nonconvex leaf is closed with a local solution; a one- binary counterexample shows the bound fails otherwise. Three experiments on public benchmarks, with every metric recomputed by independent code (58 of 58 checks passed), test the layers. On PGLib-OPF dispatch, proxies trained without solver labels gave valid bounds on all test instances; a perceptron learned congestion prices and reached mean gaps of 0.91 % and 0.20 % on the 30- and 118-bus cases, against 28.2 % and 0.68 % for the best solver-free constant price, while a graph network did not improve on that price. On AC-OPF the engine reproduced the PGLib optima within 0.043 % on three cases, and a second-order cone certificate flagged a feasible local solution 10.9 % above the optimum on the fourth. On 56 JSPLIB job-shop instances, learned dispatching cut the mean gap of the best rule from 21.7 % to 10.9 %, and a bound computed in 0.07 ms certified three schedules as optimal. We close with a falsifiable protocol for a concentrator plant.",
+    "version": 1
+  },
+  {
     "id": "preprints:10.20944/preprints202612.0778",
     "source": "Preprints.org",
     "date": "2026-12-08",
@@ -26,6 +50,288 @@
     "version": 1
   },
   {
+    "id": "arxiv:2612.13455",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes",
+    "authors": [
+      "Kei Katsumata",
+      "Hina Kogure",
+      "Komei Sugiura",
+      "Taiki Miyanishi"
+    ],
+    "url": "https://arxiv.org/abs/2612.13455",
+    "abstract": "We introduce ALiBi-Bench to evaluate an underexplored capability in video understanding: composing spatial and temporal evidence to retrieve all qualifying activity occurrences in city-scale videos. We formalize this task as compositional geo-temporal grounding, which requires resolving spatial references, reasoning over related events and states to determine which occurrences qualify, and retrieving all activity occurrences that satisfy these conditions. Given a video, a map, and a query, a model returns every time interval in which the queried activity satisfies the specified conditions. ALiBi-Bench comprises 3,509 queries over 457 city-scale videos totaling 69.0 hours, and 79.7\\% of the queries require reasoning about the road network or across different locations. To better distinguish the capabilities of current multimodal large language models (MLLMs) and expose their limitations, we propose failure-driven iterative refinement for meta-harness-based query generation (FiRM). FiRM grounds queries in a 4D scene graph and a map and refines reusable generation procedures through evidence checks and solver failures, which yields harder queries with fewer invalid cases. Even the two strongest MLLMs, Claude Fable 5.2 and GPT-6 Astra, return all qualifying intervals with temporal IoU of at least 0.5 and no extra intervals for only 48.2\\% and 40.2\\% of queries, respectively, compared with 89.0\\% for human annotators. Our analysis shows that accuracy falls when a query relates different locations, and the drop is largest when a temporal selection depends on this geographic reference. Models also locate a referred activity far more often than they select the occurrences that satisfy an event-defined window, and accuracy further decreases with more reasoning steps. These findings indicate that current MLLMs struggle to compose geographic and temporal evidence."
+  },
+  {
+    "id": "arxiv:2612.13268",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "MSAF-NeXt: A Unified Multi-Scale Feature Fusion Framework for Facial Emotion Recognition Across Benchmark and Autism-Related Datasets",
+    "authors": [
+      "Zineb Bougriche",
+      "Amine Bohi",
+      "Michał Tomaszewski"
+    ],
+    "url": "https://arxiv.org/abs/2612.13268",
+    "abstract": "Facial Emotion Recognition (FER) is fundamental in computer vision, with applications in human-computer interaction, healthcare, and assistive technologies. Despite significant progress, FER remains challenging due to pose, illumination, occlusions, and subtle expression dynamics. In this paper, we propose MSAF-NeXt, a unified framework that integrates spatial alignment, hierarchical feature fusion, and lightweight attention within a ConvNeXt backbone to improve robustness in facial emotion recognition. Specifically, it combines a Spatial Transformer Network (STN) for facial alignment, an Efficient Channel Attention (ECA) module for feature refinement, and a Multi-Scale Attention Fusion (MSAF) strategy to fuse complementary semantic representations from multiple feature scales. Evaluated on FER2013 and through transfer learning on FERAC, a challenging autism-related FER dataset with limited, noisy, and highly imbalanced data, MSAF-NeXt achieves competitive benchmark performance and consistently improves after transfer learning, demonstrating robustness and adaptability across both standard and domain-specific scenarios."
+  },
+  {
+    "id": "arxiv:2612.13256",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "A Randomized Framework for Validating Benchmark Contamination Claims",
+    "authors": [
+      "Amine Lbath",
+      "Massih-Reza Amini"
+    ],
+    "url": "https://arxiv.org/abs/2612.13256",
+    "abstract": "Benchmark questions can appear in a model's training data without affecting its evaluation performance. A model may see an item during training and not retain it. It may retain the item and still solve it by reasoning, giving the answer it would have given without exposure. Or it may rely on what it retained, which inflates its score. Contamination audits detect that an item was seen or retained and often conclude that the score is inflated. Yet this conclusion depends on how the same model would have scored without the item, which cannot be measured on a released model. We introduce TRACE (Target-Randomized Assessment of Contamination Effects), a method for estimating the effect of benchmark exposure directly. TRACE trains two copies of a model under the same recipe and assigns each benchmark item at random to one of them. Each item is therefore seen by one copy and withheld from the other. Comparing the two copies on the same item measures what the model retains of it and how much its accuracy changes. We evaluate TRACE across five pretrained models from four families and two benchmarks. In every model that keeps its held-out accuracy after training, exposure increases preference for the exposed solutions, showing that the model retains the items it was trained on. At high exposure, the models use what they retain, and exposure accounts for up to 18 points of their accuracy on the exposed items. At low exposure, retention remains measurable while accuracy shows no measurable change. These results suggest that detecting contamination is not sufficient to conclude that a benchmark score is inflated."
+  },
+  {
+    "id": "arxiv:2612.13190",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "Unlocking Global Latent Workspaces at Scale for Naturalistic Multimodal Datasets",
+    "authors": [
+      "Roland Bertin-Johannet",
+      "Rufin VanRullen"
+    ],
+    "url": "https://arxiv.org/abs/2612.13190",
+    "abstract": "Global Latent Workspace (GLW) architectures are multimodal systems that connect pretrained specialist representations through a shared latent space. Previous work has demonstrated extensive robustness to input corruption and transfer of learned capabilities, but their performance on large-scale naturalistic multimodal datasets remains insufficiently characterized. Here, we evaluate GLW at ImageNet-scale, with five heterogeneous frozen specialists across vision, language and symbolic modalities. Our benchmark covers ImageNet classification, spatially controlled class-conditioned image generation, text-to-image generation, and image captioning. To assess whether jointly learning multiple translation directions compromises performance, we compare the GLW with dedicated unidirectional baselines. GLW outperforms selected baselines in spatial control and text-to-image generation, and remains competitive with an architecture-matched ImageNet classifier and a dedicated captioning baseline. We then compare GLW with other recent shared-latent approaches, finding that GLW achieves the best results in image classification, text-to-image generation, and spatially controlled image generation, while remaining competitive in image captioning. A similar qualitative outcome is obtained on an independently established image-text-audio benchmark. Thus, we show that GLW can connect several frozen specialists across multiple modalities, and provide competitive multimodal representations on ImageNet-scale naturalistic datasets."
+  },
+  {
+    "id": "arxiv:2612.13187",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "A dataset of phishing and legitimate emails with human classification judgments and psychometric profiles",
+    "authors": [
+      "Giuseppe Desolda",
+      "Andrea Esposito",
+      "Francesco Greco",
+      "Cesare Tucci"
+    ],
+    "url": "https://arxiv.org/abs/2612.13187",
+    "abstract": "This Data Descriptor documents a dataset that links simulated email messages, individual psychometric characteristics relevant to phishing susceptibility (i.e., personality traits, emotional intelligence traits, susceptibility to persuasion dimensions), and their phishing-recognition responses. In particular, this corpus contains 36 English-language emails, evenly split between phishing and legitimate messages, covering six communication topics, and three intended difficulty levels. The 143-column email matrix comprises eight experimental metadata fields (including the HTML content), four stimulus-design descriptors, 81 deterministic characteristics, 27 content and presentation cues directly coded during corpus preparation, and 23 contextual semantic descriptors for which three LLM readings per email are documented. Inter-annotator reliability is assessed separately for the 23 semantic descriptors using two recorded reviewer-rating series and their adjudicated consensus values. An online study recruited 543 participants, of whom 541 were retained after data cleaning. Participants completed demographic and psychometric questionnaires and were each shown 12 emails to classify, with a confidence rating for every judgment. The resulting 6,479 participant-email observations (one record per participantemail pair) are linked to email ground-truth labels and participant profiles through unique identifiers. The linked records support secondary analyses of classification judgments, confidence, and their associations with participant characteristics and message properties; they do not contain observed or stated clicking behavior."
+  },
+  {
+    "id": "arxiv:2612.13166",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "Composition-coded two-line detection at 1310 and 1550 nm: design theory, benchmarks and the conditions for a thin-film TlBi(S$_{1-x}$Se$_x$)$_2$ pixel pair",
+    "authors": [
+      "Mohammad Hossein Amirkhani",
+      "Zahra Raeisdanaei",
+      "Amirhossein Ahmadkhan Kordbacheh"
+    ],
+    "url": "https://arxiv.org/abs/2612.13166",
+    "abstract": "Separating the powers of two known lines with two broadband pixels requires pixels whose responses differ in shape. We show that for any two-pixel response matrix the condition number obeys $κ_2\\geq\\coth(|Δ|/4)$, where $Δ$ is the difference between the pixels' log responsivity ratios, and that in bare thin films $Δ$ is set by material dispersion rather than interference. A composition-tunable interband band in TlBi(S$_{1-x}$Se$_x$)$_2$, which moves from 1407 nm at $x=0$ to about 1548 nm for $x\\geq0.45$, gives $|Δ|$ up to 1.23, against at most 0.27 for two pixels of one composition. With at most 100 nm of absorber per pixel, the best pair reaches a worst-case minimum singular value of 0.147 A W$^{-1}$: four times the best single-composition pair and eight to ten times a Ge/InGaAs pair. The advantage persists to a 1 $μ$m budget; a tensile Ge-on-Si/InGaAs pair overtakes it only at 3 $μ$m, and a resonant cavity removes the need for two compositions. Drift-diffusion simulations of a 100 nm TlBiS$_2$ / 43 nm $x=0.50$ pair give $κ_2=3.79$ and a 95th-percentile power error of 2.13% [2.05, 2.22], against 7.47% for one composition. Coupling optics and electronics with realistic doping, readout, temperature and source drift sets the conditions for a working device: optical constants measured before the compositions are fixed, net doping below $10^{17}$ cm$^{-3}$, wider gaps in both films, temperature within $\\pm$5 K of calibration, and calibration with the actual sources. With gaps of 0.25 and 0.35 eV the pair reaches $2$-$4\\times10^{9}$ Jones and 0.3% error at 10 kHz."
+  },
+  {
+    "id": "arxiv:2612.13165",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "MICS-Bench: A Benchmark of Foundation Models for Medical In-Context Segmentation",
+    "authors": [
+      "Huamin Wang",
+      "Rongzhao Zhang",
+      "Jie Xu",
+      "Hanyu Jiang",
+      "Wenjun Liao",
+      "Shichuan Zhang",
+      "Shaoting Zhang",
+      "Guotai Wang"
+    ],
+    "url": "https://arxiv.org/abs/2612.13165",
+    "abstract": "In-Context Learning (ICL) enables foundation models to adapt to new tasks without parameter updates, yet their capability for medical image segmentation remains underexplored. This work presents MICS-Bench, a comprehensive benchmark and systematic analysis of foundation models for training-free medical in-context segmentation. Using a unified prototype-based support-query framework with frozen visual encoders, we evaluate 19 general-domain, medical-specific, and multimodal models across nine imaging modalities with 38 targets. Experimental results show that ICL ability varies substantially across target structures and model families, with SAM3 achieving the overall best performance, and its in-context segmentation outperforms text-prompted segmentation models in dealing with unseen classes. In addition, medical-specific foundation models had an advantage on some radiological modalities, but did not provide universal advantages over general-domain models. We also found that support-side perturbations could induce large performance changes, indicating that the robustness of foundation models in medical ICL should be improved.The promising results and performance variance in our benchmark helps a better understanding of current capabilities, limitations, and potential future directions in developing and leveraging foundation models for training-free medical in-context segmentation. Source code will be released at https://github.com/hilab-git/MICS-Bench"
+  },
+  {
+    "id": "arxiv:2612.13125",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "Scaling Genomic Language Modeling with Unified Corpus and Evaluation in Bacteria",
+    "authors": [
+      "Maciej Wiatrak",
+      "Samuel Horsfield",
+      "Aaron Weimann",
+      "Ramon Viñas Torné",
+      "Maria Ntemourtsidou",
+      "David Abelson",
+      "Roman Mikhaylenko",
+      "Adam Dinan",
+      "John Lees",
+      "Maria Brbić",
+      "R. Andres Floto"
+    ],
+    "url": "https://arxiv.org/abs/2612.13125",
+    "abstract": "Progress in genomic language modeling depends on pretraining resources that are both diverse and comprehensive, as well as benchmarks that evaluate models across biological scales from genes to whole genomes. This need is especially acute in bacteria, which are extremely abundant, diverse, and central to human health, ecology, and biotechnology. Yet resources for large-scale pretraining and evaluation in bacterial genomics remain limited, with existing frameworks focusing largely on eukaryotic settings. Here, we introduce \\textbf{BacCorpus}, a genome-level resource for training genomic LMs comprising 20B proteins, including 4.6B unique sequences, from 6.2M genomes spanning more than $150,000$ species, and \\textbf{BacBench}, a comprehensive benchmark spanning 10 datasets and 5 tasks across gene-, system-, and genome-level tasks. We evaluate a diverse suite of genomic LMs on BacBench and additionally develop BacLM, a 350M-parameter model trained jointly on protein sequences and intergenic DNA to further investigate how bacterial genomes are best represented. Across tasks, we find that performance depends strongly on biological scale: methods leveraging protein sequence are competitive on gene-level prediction, whereas models that incorporate wider genomic context excel at problems which involve complex multi-gene interactions. Together, BacCorpus and BacBench provide a practical foundation for training and evaluating robust, genome-aware genomic language models in bacteria at an unprecedented scale."
+  },
+  {
+    "id": "arxiv:2612.12947",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "Probabilistic imaginary-time evolution as a sampler for sample-based quantum diagonalization: an equal-shot and gate-cost benchmark",
+    "authors": [
+      "Sumit Tapas Chongder"
+    ],
+    "url": "https://arxiv.org/abs/2612.12947",
+    "abstract": "Sample-based quantum diagonalization (SQD) diagonalizes a Hamiltonian in the subspace spanned by sampled electronic configurations, so its cost depends on how the sampled state distributes its weight. We test whether probabilistic imaginary-time evolution (PITE), whose first-order step with ancilla post-selection is a cosine filter of the Hamiltonian, is a better source of samples than a coupled-cluster-initialized local unitary cluster Jastrow (LUCJ) circuit or sample-based Krylov diagonalization (SKQD). Samplers are compared at equal numbers of circuit executions, rejected PITE shots included, on Fermi-Hubbard rings (20 and 28 qubits), N2 and H2O active spaces (24 qubits) and an N2 active space with 32 qubits, with settings chosen on separate sample sets, bootstrap confidence intervals and a decision rule fixed before the main runs. PITE needs fewer executions than LUCJ to reach 1.6 mHa for stretched N2 (ratio 4.25, 95% CI 3.47-5.57) and, marginally, for H2O at equilibrium (1.53, CI 1.32-1.82); in an N2 bond scan the ratio is 0.35 at 1.10 Angstrom and 1.5-11.3 from 1.30 to 2.40 Angstrom. SKQD needs fewer executions than PITE on every system. The number of distinct configurations a sampler finds is predicted to within 1.3% (median) by its string distribution, and LUCJ circuits with large ground-state overlap stall at 15-44 mHa even after $10^6$ executions. Counting two-qubit gates on a heavy-hex device model reverses the comparison with LUCJ: with lower-bound circuits, PITE needs 10-68 times more executions x gates on the molecules. On two IBM Heron processors (12-qubit Hubbard ring) the PITE ancilla accepted about half of the shots but did not flag particle-number errors, and PITE samples gave the largest errors."
+  },
+  {
+    "id": "arxiv:2612.12931",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "flowlint: Auditing network intrusion detection datasets from the feature table alone",
+    "authors": [
+      "Pekka Pietikäinen"
+    ],
+    "url": "https://arxiv.org/abs/2612.12931",
+    "abstract": "Intrusion detection research relies on a few public flow datasets, most produced by some version of CICFlowMeter. The extractor, its version and settings are rarely stated, yet each version's faults change what the columns mean, and users usually have only the released feature table. If a fault's rows follow the labels, a classifier can learn how the traffic was captured and extracted instead of the attack. I present flowlint, a linter that tells from the feature table alone which extractor family produced a dataset, which capture and extractor faults affected how many rows, and how the file was handled afterwards, such as a spreadsheet re-save. On synthetic flows with one known fault each, eight extractor builds gave the predicted verdicts in all 112 cells. On CIC-IDS2017, flowlint's count of split-off connection endings is within 0.02% of the rows a published re-extraction removed. In a registered analysis of seven public datasets, rows from extractor faults follow the labels in 15 of 17 dataset-flag pairs. In the corrected CIC-IDS2017, packets longer than an Ethernet frame appear in 99.98% of the DoS Hulk and DDoS rows and 12.5% of the benign ones, so one column nearly separates those attacks by capture setup. Public NTLFlowLyzer code, with one line re-enabled, reproduces BCCC-CIC-IDS2017's 2.4 million rows, its doubled web-attack connections included. The checks tell dataset users what to fix or drop, and give authors a reason to publish the extractor, its version and settings."
+  },
+  {
+    "id": "arxiv:2612.12857",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "Beyond Identifiability: A Multidimensional Dataset for Human-Perceived Privacy Sensitivity in Social Media Images",
+    "authors": [
+      "Heeju Jeong",
+      "Hyeongjin Ahn",
+      "Eunil Park"
+    ],
+    "url": "https://arxiv.org/abs/2612.12857",
+    "abstract": "As artificial intelligence-oriented systems are increasingly used for privacy risk assessment and content moderation, a key challenge is whether they capture human-perceived privacy sensitivity beyond the visible identifiers. Existing privacy-aware approaches often focus on identifiability (e.g., faces or personal identifiers) while overlooking how location and behavioral context shape privacy judgments. To address this gap, we construct KoPSI (Korean Privacy Sensitivity Images), a dataset of 4,999 Korean social media images annotated for three ordinal dimensions (identifiability, location, and activity), along with information type labels and sharing allowance judgments. Our analysis shows that activity sensitivity has the strongest association with annotators' sharing allowance judgments, and that the three dimensions exhibit distinct distributional patterns that cannot be reduced to identifiability alone. We then evaluate whether vision-language, self-supervised, and scene-specialized models capture these dimensions under frozen-representation and fine-tuning settings. Identifiability is consistently predictable, but location sensitivity remains difficult across models and training conditions, revealing a gap between the visual cues captured by current models and the contextual privacy judgments made by annotators. These results suggest that privacy-aware AI systems should incorporate socially grounded contexts beyond visible identifiers."
+  },
+  {
+    "id": "arxiv:2612.12808",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "vEM-Bench: An End-to-End Agent Benchmark for Cellular Ultrastructure Analysis from Voxels to Conclusions",
+    "authors": [
+      "Jinyue Guo",
+      "Yanchao Zhang",
+      "Hao Zhai",
+      "Juntao Deng",
+      "Zicheng Zhang",
+      "Hua Han",
+      "Chunfeng Song",
+      "Chi Zhang"
+    ],
+    "url": "https://arxiv.org/abs/2612.12808",
+    "abstract": "Volume electron microscopy (vEM) enables large-scale three-dimensional imaging of cells and tissues at nanometer resolution, yet extracting biological insight still requires expert workflows that connect reconstruction, measurement, and analysis. Existing benchmarks mainly use metrics such as Dice or variation of information to score isolated reconstruction models, but rarely assess the measurements and analytical conclusions supported by their outputs. Such evaluations cannot readily identify where a workflow fails or whether its outputs support the intended scientific analysis, limiting their value for assessing and improving agents. To address this gap, we introduce vEM-Bench, a benchmark with 235 tasks from 16 data sources spanning five structural categories, including neurons, mitochondria, and synapses. Given a structured query, volumetric data, and metadata, an agent must autonomously reconstruct structures, compute measurements, and produce evidence-supported findings. A multidimensional evidence-chain protocol evaluates reconstruction, measurement fidelity, evidence judgment, and operational reliability through ten capability axes. Across 12 configurations covering six model families and seven harnesses, we find shortcomings in operational reliability and scientific validity, with particularly weak three-dimensional reconstruction of synapses. Compared with human expert workflows, agents still need to improve task planning, tool selection, and data processing tailored to the analysis goals. https://github.com/fenglingbai/vEM-Bench."
+  },
+  {
+    "id": "arxiv:2612.12757",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "Can LLM Interviewers Hear What Is Not Said: A Benchmark and Human Interview Corpus for Deep Listening",
+    "authors": [
+      "Guangyu Cao",
+      "Zhiyuan Huang",
+      "Xian Gao",
+      "Zhiyue Xu",
+      "Ke Wang",
+      "Houxing Ren",
+      "Shuaibing Wan",
+      "Shijie Wang",
+      "Mingjie Zhan",
+      "Xuyao Zhang"
+    ],
+    "url": "https://arxiv.org/abs/2612.12757",
+    "abstract": "In interview scenarios, sensitive or guarded information is rarely elicited by a single question. Instead, it requires tracking the respondent's perspective, following implications, noticing contradictions, and deciding when to probe, wait, or redirect. Existing evaluations of LLMs as interviewers primarily measure the quality of individual questions, topic coverage, or task completion, without isolating whether an interaction surfaces deeper, implicit, or guarded information. To address this limitation, we introduce DeepListenBench, an interactive benchmark for deep listening in LLM interviewers. Built from real interview transcripts, DeepListenBench spans five interview formats, three disclosure tiers, and source-grounded questions that assess factual recall, contradiction detection, behavioral pattern recognition, subtext understanding, and memory-fact elicitation. We also conduct independent human audits to validate the reliability of the automatic scoring. Furthermore, we curate more than 73,000 quality-filtered human interviewer turns and evaluate their utility through standard full-parameter SFT of 4B and 8B models. The results show that this dataset effectively improves models' deep interviewing and deep listening capabilities. Under a fixed evaluation pipeline, the resulting 8B model achieves an overall score of 0.4121, representing relative gains of 41.9% over its base model and 13.0% over GPT-5.5. Together, the benchmark and corpus provide controlled resources for evaluating and im- proving deep listening in LLM interviewers. We will publicly release DeepListenBench."
+  },
+  {
+    "id": "arxiv:2612.12714",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "Journey Dataset: Connecting Scenes and Motion Along a 400km Walk",
+    "authors": [
+      "Nedko Savov",
+      "Sombit Dey",
+      "Lorenzo Venturoli",
+      "Danda Pani Paudel",
+      "Xi Wang",
+      "Luc Van Gool"
+    ],
+    "url": "https://arxiv.org/abs/2612.12714",
+    "abstract": "Understanding and modeling the real world from the perspective of a moving observer is a key aspect of spatial intelligence. These capabilities enable intelligent systems to locate themselves, navigate their surroundings, and predict the consequences of actions. Three dataset properties are particularly important in this setting: diversity in scenes and motion supports generalization, scale in spatial and temporal coverage supports learning and testing over extended environments and trajectories, and spatiotemporal alignment connects the observer's view and motion to the surrounding scene. Yet, existing datasets remain limited in meeting all three requirements together. Addressing these requirements calls for capturing diverse motion and surroundings over hundreds of kilometers and many hours. We take on this challenge with motion-rich on-foot exploration in varied urban and natural environments beyond roads. We design a low-cost, lightweight rig and collect Journey, to our knowledge the first large-scale pedestrian dataset pairing egocentric video with synchronously captured $360^\\circ$ panoramas. Journey contains 103 hours of video, 37K high-resolution panoramas and 430 km of GPS track along a single diverse route, on and off roads. We further design a processing pipeline to align the sensor streams through dedicated temporal synchronization and spatial registration. We demonstrate Journey in three applications. In world models, Journey enables video generation in real places on long unseen trajectories. SLAM evaluations assess long-horizon and terrain-dependent performance. Geolocalization evaluations expose road and urban biases, which training on Journey reduces. We will release anonymized data and code at https://www.journey.insait.ai."
+  },
+  {
+    "id": "arxiv:2612.12374",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation",
+    "authors": [
+      "Hao Zhou",
+      "Quanjun Zhang",
+      "Jingzhou Chen",
+      "Weifeng Sun",
+      "Liang Xiao"
+    ],
+    "url": "https://arxiv.org/abs/2612.12374",
+    "abstract": "Large language models (LLMs) have made substantial progress in general code generation, yet their code-generation capabilities in scientific domains, particularly on real-world geospatial tasks, remain insufficiently evaluated. To address this gap, we introduce GeoCodeBench, a real-world benchmark for geospatial code generation. It comprises 178 end-to-end tasks reconstructed from real open-source projects and covers four core categories of geospatial applications. Each task provides a natural-language specification, real geospatial input data, and a reproducible Docker environment, together with a dedicated evaluator for validating the results. Models must generate code that completes the full processing workflow and produces the required geospatial data products. We evaluate 11 state-of-the-art LLMs and two agent frameworks. Even the best-performing model-agent configuration achieves a correctness pass rate below 58%, revealing clear limitations of current code-generation systems on real-world geospatial tasks. GeoCodeBench provides a reproducible testbed for identifying these capability boundaries, and we hope it will advance the development of LLMs and agents for scientific code generation, particularly in the geospatial domain."
+  },
+  {
+    "id": "arxiv:2612.12318",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification",
+    "authors": [
+      "Siddharth Sachdeva",
+      "Sidharth Tadeparti",
+      "Hugo Ingelsson",
+      "Isabel Lopez",
+      "Aaditya Nalawade",
+      "Aadesh Salecha",
+      "Chandrashekhar Biradar",
+      "David B Lobell"
+    ],
+    "url": "https://arxiv.org/abs/2612.12318",
+    "abstract": "Accurate tree species maps are needed for measuring and advancing carbon, biodiversity, and food-security outcomes in agroforestry, but labeled species data do not exist at scale. Data are particularly sparse in tropical countries, such as India, which have the greatest potential for agroforestry expansion. We develop a framework to scale groundtruth data to build tree species maps using a cross-view geo-localization pipeline called NUTMGS. This pipeline identifies trees in high-resolution satellite imagery and links detected georeferenced tree bounding boxes to street-view images using GPS metadata and ray tracing, linking each individual tree across five co-registered sensor modalities. Applying NUTMGS yields Agroforestree, a training and evaluation dataset spanning three tasks --- individual tree detection from satellite, species identification from street-view imagery, and species identification from remote sensing --- which together provide a framework for scaling data to map individual tree species using globally available data. To our knowledge, Agroforestree is the first expert-labeled individual-tree dataset to align each tree across five co-registered sensor modalities. It contains 353,644 expert-labeled tree crowns across 20 Indian states and 23,156 expert species-labeled trees in Rajasthan and Karnataka. We report species identification for each modality and find that tree species classification using street-view imagery achieves high accuracy across species, and that multi-spectral medium-resolution remote sensing pixel timeseries yield more accurate species classification than high-resolution satellite imagery. We evaluated various foundation models on our three tasks including BIOCLIP, DINOv3, and AlphaEarth and find that only BIOCLIP-2 substantially improves accuracy over supervised baselines."
+  },
+  {
+    "id": "arxiv:2612.12317",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "Calibrated uncertainty for AI agents on a re-implemented qubit system-identification benchmark: a conformal study",
+    "authors": [
+      "Vishwaksena V. Dingari",
+      "Nagendar Gouru",
+      "Sai Praveen Chettupalli",
+      "Narahara Chari Dingari"
+    ],
+    "url": "https://arxiv.org/abs/2612.12317",
+    "abstract": "Agents that fit models to simulated quantum experiments give error bars that miss far more often than claimed, and the standard conformal fix restores the average while hiding large gaps between groups. We show this on QLB-mini, a single-qubit system-identification task in the style of Quantum Lab Bench. It is our own re-implementation, not the original benchmark. An agent sees noisy counts and predicts outcome probabilities, each with a 90% interval, at 12 held-out settings. Its own intervals cover 0.569 of the true values in-distribution and 0.163 on a harder card family. Split conformal calibration brings the average to 0.894, but coverage is 1.000 on one card family and 0.756 on another, and only 0.529 and 0.732 under two of our four shifts. Learned local scales and conformalized quantile regression give narrower intervals, then lose coverage under shift. Among the methods we tested, only labelled data from the shifted condition, used for matched recalibration or adaptive conformal inference, brings coverage back near 0.90, and it costs width. Language-model agents fare worse: with a prompt that does not name the hidden effects, their own intervals cover 0.28 to 0.71, and after calibration the intervals are almost as wide as a constant predictor's. Benchmarks for agents should report coverage by subgroup and under shift."
+  },
+  {
+    "id": "arxiv:2612.12308",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "Benchmarks as Measurement Instruments: Quantifying Signal and Noise for More Efficient AI Evaluations Under Distribution Shift",
+    "authors": [
+      "Michael Hardy",
+      "Anka Reuel",
+      "Jodi M. Casabianca",
+      "Hansol Lee",
+      "Benjamin Domingue",
+      "Sanmi Koyejo",
+      "Mykel Kochenderfer"
+    ],
+    "url": "https://arxiv.org/abs/2612.12308",
+    "abstract": "AI evaluations increasingly inform model comparisons, deployment decisions, and governance, yet their scores are often interpreted without establishing how reliably they support those conclusions. We formulate evaluation reliability as a measurement problem and use Generalizability Theory to decompose variation into model signal and measurement error. We provide tooling to distinguish reliability for model comparisons from dependability of absolute performance on new, similar tasks, allowing practitioners to assess whether an evaluation can support an intended conclusion, how many tasks are needed, and whether additional effort should go toward more tasks, repeated runs, improved judging, or other evaluation conditions. Across 127 benchmarks, we find that reliability varies substantially with evaluation design and model population. In particular, reliability frequently declines as models improve and top-performing systems become more similar: among benchmarks with sufficient models, only 44% achieve $G\\geq0.9$ for comparisons among the top ten models. We also show that reliable aggregate rankings can provide much weaker evidence about performance over small numbers of future, similar tasks. Finally, we derive a signal-informed item selector for the many-item, few-model regime common in AI evaluation. When selecting only 10% of benchmark items using weaker models and applying them to stronger ones, it improves relative reliability over random selection in 46 of 51 settings, showing how evaluation cost can be reduced while preserving more reliable model comparisons."
+  },
+  {
+    "id": "arxiv:2612.12233",
+    "source": "arXiv",
+    "date": "2026-12-08",
+    "title": "Stress-Testing Plato's Key Across Training Corpora",
+    "authors": [
+      "Maxwell Fung",
+      "Arman Omidvar"
+    ],
+    "url": "https://arxiv.org/abs/2612.12233",
+    "abstract": "The Plato's Key finding supports the Platonic Representation Hypothesis by showing that factual representations can be transferred between language models with a single affine transformation, indicating that different language models converge on similar structures to represent concepts. A counterhypothesis is that this apparent convergence is primarily an artifact of overlapping or structurally similar pretraining data used on architecturally similar models. We test this by transferring embeddings between monolingual models primarily trained on completely different languages. We compare four LLMs models in total, three English (HPLT English, GPT-Neo and Phi-2) and HPLT Korean. On 1,200 subject-disjoint factual swaps, transfer between HPLT English to HPLT Korean reaches 37.9% and 34.6% in the reverse direction, outperforming the respective random chance baseline of 4.7% and 2.9%. This shows that LLMs can learn similar, transferable factual representations even when training sources completely differ in content and structure. However, transfer between two English-trained models still achieved higher accuracy than cross-language transfer. Relative to English-to-English transfer between HPLT English and Phi-2, transfer accuracy was 16.0 percentage points lower when HPLT Korean was paired with HPLT English and 17.8 percentage points lower when it was paired with Phi-2. A linear centered kernel alignment (CKA) analysis also showed that the English models' internal representations are more similar to one another than to HPLT Korean's. The high representational similarity between the English models, and consistent gaps with the HPLT Korean model could point to higher training data overlap between the English models, or a consistent structural gap between English and Korean."
+  },
+  {
     "id": "preprints:10.20944/preprints202612.0611",
     "source": "Preprints.org",
     "date": "2026-12-07",
@@ -36,6 +342,203 @@
     "url": "https://doi.org/10.20944/preprints202612.0611.v1",
     "abstract": "This study investigates the mechanics, magnitude, and reversal dynamics of short squeezes across equity markets of differing depth, comparing elevated short-position disclosures on the Warsaw Stock Exchange (WSE) with documented US short squeeze benchmarks (2013–2026). Using cleaned trading-session series aligned on Polish Financial Supervision Authority (KNF) and FINRA/SEC disclosures, we apply a Constant Mean Return event study to 9 WSE episodes (SI ≥ 1.5%) and 7 US benchmarks across estimation [−55, −21], event [−10, +10], and post-event [+11, +30] windows. Exact two-sided Mann–Whitney U tests reveal a structural “feasibility gap”: US benchmarks averaged 489.91% peak price growth (median 273.10%) and 185.23% peak cumulative abnormal return (CAR), versus 10.34% (median 3.39%; U = 0.0, p = 0.000175) and 13.98% (p = 0.000350) on the WSE. Despite notable Polish volume spikes (up to 12.52×), within-WSE turnover exhibited zero correlation with price gains (ρ = 0.000). US squeezes also experienced steep post-peak reversals (mean −36.32% vs. −5.30%; p = 0.016434). Robust across regulatory regimes and alternative windows, these findings suggest that securities lending constraints, blue-chip concentration, and absent single-stock options insulate the WSE from US-style speculative spirals.",
     "version": 1
+  },
+  {
+    "id": "arxiv:2612.12206",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Constraining Autoregressive Language Models to Attested Token Transitions with a Corpus-Built Graph",
+    "authors": [
+      "Ping Chen",
+      "Chengtao Lin",
+      "Wei Ding"
+    ],
+    "url": "https://arxiv.org/abs/2612.12206",
+    "abstract": "Finite-corpus language modeling offers an opportunity to make local generation constraints explicit rather than learn them entirely through model parameters. We integrate Token-Merged Graphs (TMGs), deterministic transition memories that merge all occurrences of a token and retain attested directed bigrams, into autoregressive language modeling. The integration combines graph-informed embedding initialization, training-time support masking, and a word-piece trie at evaluation and decoding. The WikiText-103 graph occupies 43.4MB and covers 95.8% of shared test transitions, versus 84.3% for WikiText-2; BookCorpus demonstrates sublinear growth at approximately 1.3B-token construction scale. On PTB, WikiText-2, and WikiText-103, 93--136M-parameter models achieve covered-position constrained perplexities of 14.45, 11.61, and 13.57 with low three-seed variation. Three-seed PTB controls favor graph initialization over random and window-1 word2vec in both constrained settings, with an 8.7--13.9% reduction under TMG-only scoring; the constraint also applies after unmasked training. Our coverage-aware evaluation separates position selection from support renormalization on a fixed checkpoint. The resulting interface provides compact, inspectable corpus-specific local control and an empirical protocol for evaluating support-constrained language models."
+  },
+  {
+    "id": "arxiv:2612.12175",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Lane Detection and Tracking Datasets: Efficient Investigation and New Measurement by a Novel \"Dataset Scenario Detector\" Application",
+    "authors": [
+      "Hossein Maghsoumi",
+      "Nasser Masoumi",
+      "Babak Nadjar Araabi"
+    ],
+    "url": "https://arxiv.org/abs/2612.12175",
+    "abstract": "Autonomous driving research is critically dependent on extensive amounts of real-world data to develop, test, and evaluate systems before deployment in public roadways. At different levels of autonomous driving, one of the most significant and fundamental parts for understanding the environment is the lane detection and tracking system. However, there is no fair comparison between algorithms because of the lack of publicly available datasets, standard evaluation procedures, and uniform metrics in past studies. This paper presents a comprehensive study of publicly available datasets to support the research and development of algorithms in lane detection and tracking systems. Depending on the scenes involved, each lane dataset challenges the accuracy and robustness KPIs of the lane detection algorithms to varying degrees. For the first time, we present a new measurement on the lane datasets that displays the number of challenging scenarios in the KPIs parameters. For this purpose, we designed and implemented the effective \"Dataset Scenario Detector\" application, which allows the analysis of large datasets and has Excel outputs."
+  },
+  {
+    "id": "arxiv:2612.12140",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Defocus-Informed Monocular Metric Depth Estimation with a Large-Scale Light-Field Dataset",
+    "authors": [
+      "Bhuvanesh Murali",
+      "Tianfu Wang",
+      "Haoming Cai",
+      "Adithya Pediredla",
+      "Christopher Metzler"
+    ],
+    "url": "https://arxiv.org/abs/2612.12140",
+    "abstract": "Estimating depth from a single image is a fundamental problem in computer vision. Most modern monocular metric depth estimation methods operate on all-in-focus (AIF) images and rely heavily on semantic cues to infer scene geometry. However, these approaches often fail when semantic information is insufficient to determine the physical size of objects, leading to an inherent depth-scale ambiguity that makes monocular depth estimation from AIF images underdetermined. It is well known that defocus blur encodes metric depth information--this is the key insight behind depth-from-defocus. Despite this, remarkably few monocular depth estimation algorithms are able to effectively exploit defocus information from a single image. We argue that this limitation stems primarily from the difficulty of generating photorealistic defocused training data. Most existing depth estimation models are trained using RGB-D datasets, which lack the information needed to accurately reproduce defocus effects around occlusions, reflections, and other complex optical phenomena. In this work, we develop and train a defocus-aware monocular depth estimation model that leverages defocus cues to recover accurate metric depth. Central to our approach is a large-scale light-field training dataset synthesized from real-world videos, which enables realistic rendering of defocus and improved depth estimation performance."
+  },
+  {
+    "id": "arxiv:2612.12118",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "The MIT AI Systems Dataset: Environmental, Compute, and Workload Traces",
+    "authors": [
+      "Piotr Luszczek",
+      "Daniel J. Burrill",
+      "William Bergeron",
+      "Vijay Gadepally",
+      "Matthew Hubbell",
+      "LaToya Anderson",
+      "William Arcand",
+      "David Bestor",
+      "Alexander Bonn",
+      "Chansup Byun",
+      "Michael Houle",
+      "Michael Jones",
+      "Peter Michaleas",
+      "Julia Mullen",
+      "Andrew Prout",
+      "Albert Reuther",
+      "Antonio Rosa",
+      "Charles Yee",
+      "Jeremy Kepner"
+    ],
+    "url": "https://arxiv.org/abs/2612.12118",
+    "abstract": "Improving AI systems efficiency is a critical need driven by the increasing scale of these investments. Open data sets detailing the operations of AI systems can enable significant innovations in AI system efficiency. To serve this goal, we present an environmental, compute, and workload dataset from a multi-month data collection campaign in a supercomputing facility. The data sources included both system-level software probes and hardware readouts through kernel drivers. We also provide the time series from the facility management units responsible for air cooling and power delivery. The dataset boasts a variety of access methods and sampling rates, and the provided collection of time series was curated over the entire collection period and have been appropriately cross-correlated, synchronized and filtered for accurate temporal alignment and availability of relevant readings. This provides a unique opportunity to look into the details of operations of a contemporary datacenter and it enables reliable downstream analytics of the produced data. Anonymization processes were applied uniformly so as to retain the crucial spatial and temporal information equivalent to the original data thus enabling precise pin-pointing of individual values to the unique hardware piece that produced it regardless of whether they were the compute units such as GPUs or the operation services or the facility equipment. The data usage agreement requires the recipients to agree to not attempt to deanonymize the data."
+  },
+  {
+    "id": "arxiv:2612.12106",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments",
+    "authors": [
+      "Shengding Liu",
+      "Bangguo Yu",
+      "Jie Ma",
+      "Ming Cao",
+      "Yi Zhu",
+      "Qiben Yan"
+    ],
+    "url": "https://arxiv.org/abs/2612.12106",
+    "abstract": "Multi-agent robotic systems offer a promising approach to search and rescue in indoor fires, yet their systematic design and evaluation remain challenging. Real-fire experiments are dangerous, expensive, and difficult to reproduce, while existing embodied navigation benchmarks primarily target single-agent tasks in static, hazard-free environments. To address this gap, we present FireNav, the first physics-grounded benchmark for cooperative multi-agent navigation in dynamic indoor fire environments. Its underlying infrastructure, FireWorld, automatically transforms static 3D scenes into configurable and reproducible fire environments through semantic scenario generation and lightweight physics-inspired hazard propagation, coupling evolving hazards with multimodal sensor observations. Model calibration, physical validation, and decoupled hazard propagation balance physical fidelity and computational efficiency. A category-extensible task construction pipeline enables 1,623 ObjectNav and PersonNav episodes across 36 indoor scenes. FireNav further provides a unified hazard-aware navigation framework integrating multimodal perception, hazard estimation, and risk-aware cooperative planning, with standardized evaluation protocols. Evaluations show that dynamic fire reduces the Success Rate (SR) and Success weighted by Path Length (SPL) of conventional navigation by 39.1% and 31.2%, respectively. Under the same conditions, FireNav improves SR and SPL by 49.5% and 31.6% on average, while reducing Average Hazard Exposure (AHE) and Severe Hazard Exposure Rate (SHER) by 13.2% and 11.2%. Experiments across diverse scenes, fire conditions, and team sizes assess robustness, while deployment on two physical quadruped robots demonstrates the feasibility of cooperative navigation under simulated fire hazards. Dataset, code, and demonstrations are available at https://firenav.github.io/."
+  },
+  {
+    "id": "arxiv:2612.12091",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "BRIDGE: A Bias Register-Integrated Dataset for Generalized Evaluation of LLM Bias Detection",
+    "authors": [
+      "Akash Bonagiri",
+      "Saee Patil",
+      "Vincent Xayasak",
+      "Clara Ogus",
+      "Varsha Sivaprakash",
+      "Angelina Lai",
+      "Shlok Khare",
+      "Setareh Rafatirad",
+      "Houman Homayoun"
+    ],
+    "url": "https://arxiv.org/abs/2612.12091",
+    "abstract": "Large Language Models (LLMs) are increasingly being used to identify discriminatory or harmful language in institutional settings, where text is often formal, legalistic, and policy-oriented. However, existing bias evaluation frameworks for LLMs largely rely on informal, synthetic, crowd-sourced or social-media-style text, creating a structural mismatch between benchmark registers and deployment registers. Across formal and informal registers, we observe a systematic failure mode, which we call the Register Polarity Flip (RPF): eight evaluated LLMs under-detect harmful bias in formal text while over-flagging neutral informal text as harmful, with consistent directionality across models. To study this failure mode, we introduce BRIDGE (Bias Register-Integrated Dataset for Generalized Evaluation), a 19,420-sentence benchmark spanning US institutional text and informal social media text under a unified three-way taxonomy of harmful, harmless, and antibias content assembled from seven open-source corpora spanning 150 years of discourse. We also introduce GRDC, a five-metric diagnostic suite for group-conditional bias evaluation, capturing recall divergence, directional consistency, polarity flips, confusion drift, and capability-conditional drift. The RPF pattern replicates when we measure on an independent external dataset (BABE + Measuring Hate Speech). Because source, era, topic, and genre are correlated in the BRIDGE benchmark, we conduct a bidirectional matched-pair control (Paired Register Effect: PRE) varying the register, which shows that the same register polarity direction persists. These findings show that current bias benchmarks can misrepresent model reliability for formal-text bias detection and motivate register-aware evaluation protocols that report stratified performance across deployment-relevant registers before LLMs are used in institutional auditing workflows."
+  },
+  {
+    "id": "arxiv:2612.12073",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations: A Benchmark Dataset",
+    "authors": [
+      "Hossein Shokouhinejad",
+      "Kwasi Boakye-Boateng",
+      "Franklin Oduro",
+      "Quazi Mahfuza Tasnim Mohona",
+      "Shabnam Saderi Oskouei",
+      "Samaneh Bidabadi",
+      "Mustafa Kamal Taqi",
+      "Ali A. Ghorbani"
+    ],
+    "url": "https://arxiv.org/abs/2612.12073",
+    "abstract": "The increasing adoption of IEC 61850-based digital substations has improved interoperability, automation, and operational efficiency in modern power systems. However, the extensive integration of communication networks and intelligent electronic devices has also expanded the cyberattack surface of critical power infrastructure. Despite significant advances in intrusion detection and cyber-physical security research, the availability of realistic and publicly reproducible datasets remains limited, hindering the development and evaluation of effective cybersecurity solutions. This paper presents a benchmark dataset generated from a laboratory-scale IEC 61850 digital substation testbed that incorporates industry-grade devices across process, bay, and station levels. The testbed includes multi-vendor intelligent electronic devices, process-level sampled value communications, GOOSE-based protection coordination, and MMS-based supervisory control interactions. The dataset captures normal operating conditions, power system fault events, and multiple cyberattack scenarios aligned with the MITRE ATT\\&CK framework for Industrial Control Systems, including False Data Injection, Replay, and Denial-of-Service attacks targeting the SV protocol. More than 10 million labeled SV samples were collected together with synchronized GOOSE and MMS traffic traces. To demonstrate the utility of the dataset, several machine learning and deep learning models, including Naive Bayes, Decision Tree, XGBoost, MLP, and LSTM networks, were evaluated on a six-class classification task. The proposed dataset provides a realistic benchmark for cybersecurity research in IEC 61850 environments and supports the development and evaluation of advanced data-driven protection mechanisms for digital substations."
+  },
+  {
+    "id": "arxiv:2612.11989",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks",
+    "authors": [
+      "Erxin Guo",
+      "Jiaxu Kang",
+      "Yucheng Huang",
+      "Jiangbo Pei",
+      "Feifan Wen",
+      "Senrong Chen",
+      "Maosheng Sun",
+      "Yujie Wei",
+      "Zerong Guan",
+      "Kaiyang Li",
+      "Xuhua Song",
+      "Wenxun Zheng",
+      "Shangchen Zhou",
+      "Guiping Cao",
+      "Weili Guan",
+      "Ruiheng Zhang",
+      "Xiu Su",
+      "Xiaoxiao Long",
+      "Qiang Zhang",
+      "Sicheng Zhao",
+      "Xiaobo Xia",
+      "Jufeng Yang",
+      "Bo Zhao",
+      "Tongliang Liu",
+      "Liang Lin",
+      "Cewu Lu",
+      "Yihong Gong",
+      "Tianmiao Wang",
+      "Shuo Yang"
+    ],
+    "url": "https://arxiv.org/abs/2612.11989",
+    "abstract": "Despite significant advances in humanoid locomotion and manipulation, existing benchmarks primarily evaluate individual skills or their sequential compositions, overlooking the demands of whole-body coordination over long horizons. Hand dexterity and tactile perception, both central to human manipulation, also remain underrepresented. To address this gap, we introduce HumanoidDojo, a comprehensive humanoid loco-manipulation benchmark with tasks designed directly from practical workflows to preserve their inherent dependencies and physical constraints. HumanoidDojo consists of four evaluation settings. HumanoidDojo-Main includes 40 tasks across three difficulty levels in four realistic simulated environments, with diverse challenges in long-horizon execution and whole-body coordination. To broaden the scope of evaluation, HumanoidDojo-Dex introduces four whole-body dexterous manipulation tasks using a 20-DoF hand, while HumanoidDojo-Tac investigates the role of tactile feedback across eight tasks. HumanoidDojo-Real further extends evaluation beyond simulation through four real-world tasks. Beyond overall task success, we provide a fine-grained evaluation protocol with stage-wise assessments of task progress. We systematically benchmark representative VLA, WAM and agentic policies, establishing baselines and characterizing the capabilities and limitations of existing approaches. The datasets and source code are publicly available on the project website."
+  },
+  {
+    "id": "arxiv:2612.11965",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
+    "authors": [
+      "Nathan Sekar",
+      "João Aires de Matos",
+      "Michael Vandi"
+    ],
+    "url": "https://arxiv.org/abs/2612.11965",
+    "abstract": "Mortgage processing agents must gather evidence from many documents, resolve conflicts, apply program rules, and justify a credit decision. Existing evaluations test isolated extraction or question answering, not this workflow. Mortgage-Bench is a synthetic benchmark of 150 cases across FHA, VA, USDA, jumbo, and DSCR loans at three difficulty levels. The agent completes and cites an application, reconciles conflicts, flags risks, assesses readiness, and recommends Approve, Suspend, or Deny. Six weighted components give a score from 0 to 1; a wrong decision caps the score at 0.50, and a case passes at 0.80. With three tries per case and the standard prompt, which states few of the synthetic program thresholds that set the gold decisions and asks agents to prefer Suspend, Claude Sonnet 5.5 and GPT-5.6 Luna passed about 38% of attempts and Gemini 3.8 Flash passed none. A document heuristic with no language model, which applies those thresholds, chose the right decision in 97 of 150 cases, more than any model under that prompt, yet passed none. With the thresholds and decision policy in the prompt, Sonnet 5.5 and Luna passed 74.7% and 70.7% of attempts and chose the right decision in 87-88%, above the heuristic; Gemini 3.8 Flash reached 91% decision accuracy but still passed none. In every run, agents were better at extraction and citation than at readiness. We report pass rate and decision accuracy as the primary metrics."
+  },
+  {
+    "id": "arxiv:2612.11940",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?",
+    "authors": [
+      "Monish Soundar Raj"
+    ],
+    "url": "https://arxiv.org/abs/2612.11940",
+    "abstract": "Temporal video benchmarks are meant to reward models that watch the video. We show that, to a large degree, they reward two statistics of the annotations instead: how long the annotated moments last, and how evenly event boundaries are spaced. A predictor that never reads a frame (returning the whole video, a fixed window, or a regular grid of boundaries) earns 79% of the best published score on the median of nine main grounding benchmarks (47% across all 15 with a published comparison), is at or above most published video LLMs on six of nine, and ties a strong supervised boundary detector on Avg F1. In our own runs, three of eight open video LLMs score below predicting the whole video on ActivityNet Captions, and in an exploratory control two frontier models are only 3 to 4 points above it, although shuffling their frames costs them 12 to 19. The labels also decide which models rank first. Scored against the original labels and the TimeLens re-annotation of the same videos, open video LLMs are ranked partly differently (Kendall's $τ_b$ = 0.50 for 8 models on ActivityNet Captions, 0.16 for 10 on Charades-STA). On ActivityNet, the pre-registered confirmatory benchmark, removing predicted length adds little ($τ_b$ = 0.57): the re-annotation reorders models, and the reordering is not a length artifact. On Charades-STA, a replication, length accounts for most of the difference ($τ_b$ 0.16 to 0.82), and shrinking the original labels to the re-annotated length reproduces the reordering. On QVHighlights the label sets agree more ($τ_b$ = 0.78), but short of the pre-registered margin. We release floorcheck, which reports content-free floors and length-calibrated scores for any prediction file, the per-query predictions of every model we ran, and a reporting checklist."
+  },
+  {
+    "id": "arxiv:2612.11863",
+    "source": "arXiv",
+    "date": "2026-12-07",
+    "title": "Attention Dynamics and Context Spectroscopy Theory for Dataset Characterization with Specialized LLM Probes",
+    "authors": [
+      "Fu Li"
+    ],
+    "url": "https://arxiv.org/abs/2612.11863",
+    "abstract": "We develop Attention Dynamics and Context Spectroscopy (ADCS), a quantitative theoretical framework that establishes contextual relationships among discrete tokens through attention dynamics and represents their evolution in a continuous frequency domain. Using complementary statistical and neural probes, we demonstrate that dataset characteristics can be quantitatively identified through their projections into probe-specific spectral response spaces. This formulation establishes a foundation for interpreting contextual information processing in large language models. We treat attention trajectories as the dynamical objects and construct normalized context line shapes from their accumulated phase response. The theory establishes continuity, order sensitivity, contraction, spectral overlap, mixture geometry, and multi-probe fingerprints. As a first application, four instruments (Bayesian, Pythia, SmolLM2, and SmolVLM) characterize 41 controlled conditions through 164 group spectra. The statistical reference distinguishes context count from statistical separation. On matched records, the probes reveal different spectral relationships among the same groups; controlled contrasts resolve statistical, textual, and visual characteristics. The measurements generalize dataset analysis from nominal diversity to complementary spectral maps. This foundation motivates context-focused LLM training, characteristic model fingerprints, and expert-resolved spectroscopy."
   },
   {
     "id": "arxiv:2612.11702",
@@ -488,7 +991,7 @@
     "id": "arxiv:2612.10335",
     "source": "arXiv",
     "date": "2026-12-07",
-    "title": "A Contact-Force-Informed Benchmark for Manipulation Relationship Detection in Cluttered Tabletop Scenes",
+    "title": "ManipRelaD: A Contact-Force-Informed Benchmark for Manipulation Relationship Detection in Cluttered Tabletop Scenes",
     "authors": [
       "Yucen Peng",
       "Xibo Ke",
@@ -496,7 +999,7 @@
       "Weibang Bai"
     ],
     "url": "https://arxiv.org/abs/2612.10335",
-    "abstract": "Safe object retrieval from dense tabletop clutter requires robots to reason not only about feasible grasps, but also about how removing one object may affect the stability of surrounding objects. Existing manipulation datasets mainly focus on object detection or grasp pose estimation, while providing limited supervision for physics-grounded manipulation relationships in cluttered scenes. Thus, we introduce ManipRelaD, a contact-force-informed benchmark comprising a dataset, a baseline method, and an evaluation protocol for manipulation relationship detection in cluttered tabletop environments. The constructed dataset contains 3,036 cluttered tabletop scenes, each with multi-view RGB-D observations, instance segmentation masks, 6D object poses, and a manipulation relationship graph (MRG) derived from inter-object contact force information in the simulator. The proposed geometry-aware MRG detection baseline method contains two stages. Stage-1 performs RGB-D object detection using DFormerV2-S and Deformable DETR, while Stage-2 uses the predicted bounding boxes to crop object point clouds, encodes them with PointNet++, and detects MRG edges by aggregating multi-level relation features from a geometry-aware Transformer. Based on the adopted evaluation protocol, the proposed baseline method achieves a detection mAP@0.5 of 90.00\\% and an F1 score of 26.37\\%, outperforming all other evaluated methods on these two metrics."
+    "abstract": "Safe object retrieval from dense tabletop clutter requires robots to reason not only about feasible grasps, but also about how removing one object may affect the stability of surrounding objects. Existing manipulation datasets mainly focus on object detection or grasp pose estimation, while providing limited supervision for physics-grounded manipulation relationships in cluttered scenes. Thus, we introduce ManipRelaD, a contact-force-informed benchmark comprising a dataset, a baseline method, and an evaluation protocol for manipulation relationship detection in cluttered tabletop environments. The constructed dataset contains 3,036 cluttered tabletop scenes, each with multi-view RGB-D observations, instance segmentation masks, 6D object poses, and a manipulation relationship graph (MRG) derived from inter-object contact force information in the simulator. The proposed geometry-aware MRG detection baseline method contains two stages. Stage-1 performs RGB-D object detection using DFormerV2-S and Deformable DETR, while Stage-2 uses the predicted bounding boxes to crop object point clouds, encodes them with PointNet++, and detects MRG edges by aggregating multi-level relation features from a geometry-aware Transformer. Based on the adopted evaluation protocol, the proposed baseline method achieves a detection mAP@0.5 of 90.00% and an F1 score of 26.37%, outperforming all other evaluated methods on these two metrics."
   },
   {
     "id": "arxiv:2612.10327",
@@ -1127,6 +1630,24 @@
     "url": "https://doi.org/10.20944/preprints202612.0465.v1",
     "abstract": "Background: Countermovement jump (CMJ) and 10–5 repeated jump (10–5 RJ) testing on force plates supports physical fitness profiling and neuromuscular monitoring in youth team sports, yet age-specific reference benchmarks are unavailable for male youth Gaelic football. This study established such benchmarks. Methods: In a cross-sectional design, 89 male academy players (under-14 [U14], n=37; U15, n=32; U16, n=20) completed three CMJ trials and a 10–5 RJ on dual force plates (1000 Hz) in a single session. Of 23 candidate metrics, those whose intraclass correlation coefficient (ICC(3,1)) had a lower 95% confidence-interval bound ≥0.75 were retained; Z-anchored parametric bands were derived for U14 and U15 and empirical percentiles for U16. Bayesian one-way ANOVAs and standardized differences (δ) examined age-group effects. Results: Twenty metrics were retained (four performance outcomes, 16 secondary). Robust age-group effects emerged for 18 of 20 metrics; for the four performance outcomes evidence was strong to extreme (Bayes factor, BF₁₀ = 14.7–2969.4). The largest differences were U14–U16 (|δ| = 0.89–1.28), with the U14–U15 step (0.47–0.73) exceeding U15–U16 (0.31–0.48). Conclusions: These reference values enable age-appropriate physical fitness assessment and neuromuscular monitoring in male youth Gaelic football academy players and suggest the U14 category may warrant particular attention regarding structured neuromuscular preparation.",
     "version": 1
+  },
+  {
+    "id": "arxiv:2612.11823",
+    "source": "arXiv",
+    "date": "2026-12-04",
+    "title": "BC100-MultiSet: A Dataset and Multi-Task Framework for H&E-based Breast Cancer Biomarker Prediction with Nuclear Maps for Morphological Interpretation",
+    "authors": [
+      "Svetlana Illarionova",
+      "Anastasiia Studenikina",
+      "Sergey Mokhnenko",
+      "Aida Akaeva",
+      "Nadezhda Alsahanova",
+      "Vyacheslav Grinevich",
+      "Rifat Hamoudi",
+      "Maxim Sharaev"
+    ],
+    "url": "https://arxiv.org/abs/2612.11823",
+    "abstract": "ER, PR, HER2, and Ki-67 are routinely assessed in breast cancer diagnosis. AI models can predict their status from H&E sections, but without showing the cellular morphology of the analyzed tissue. We assembled BC100-MultiSet, a single-center dataset of 100 patients that links 199,839 consensus-annotated nuclei in 1,000 H&E regions to six patient-level targets: ER, PR, HER2, Ki-67, nodal status, and luminal versus non-luminal subtype. We developed HoVer-NeXt-BCmtl, a multi-task extension of HoVer-NeXt that uses a shared encoder for patient-level classification, nuclear segmentation, and nuclear typing, with a flat or a structured classification head. Using four-fold patient-level cross-validation, we benchmarked it against 23 classification-only configurations, four segmentation pipelines, and three alternative multi-task models (CellViT++ MTL and BioGuide-equipped NuLite-H and nnU-Net). Multi-task models generated patient-level predictions alongside maps of individual nuclei and their cell types. Across all targets, the mean AUC was 78.0 for the flat HoVer-NeXt-BCmtl, 78.9 for nnU-Net + BioGuide, 75.7 for NuLite-H + BioGuide, 65.8 for CellViT++ MTL and 81.3 for the leading classification-only configuration. Adding classification lowered bPQ in HoVer-NeXt-BCmtl and CellViT++ MTL, but not with BioGuide. Activation maps of the flat HoVer-NeXt-BCmtl head concentrated on cells, whereas BioGuide maps were diffuse and not preferentially aligned with cells. On BC100-MultiSet, which pairs receptor labels with cell-level annotations, HoVer-NeXt-BCmtl predicted ER, PR, HER2, and subtype with AUC within the range of leading classification-only models while generating H&E-based nuclear instance maps of cellular morphology. The maps give pathologists the cellular context of the analyzed tissue."
   },
   {
     "id": "arxiv:2612.08272",
@@ -2969,7 +3490,7 @@
     "id": "arxiv:2612.01540",
     "source": "arXiv",
     "date": "2026-12-01",
-    "title": "MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents",
+    "title": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
     "authors": [
       "Zhaoyang Zhu",
       "Sicong Li",
@@ -2982,7 +3503,7 @@
       "Jinjie Gu"
     ],
     "url": "https://arxiv.org/abs/2612.01540",
-    "abstract": "Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benchmarks suffer from pretraining leakage, while biomedical agent benchmarks largely omit multilingual, repository-level tasks, rigorous tests, and strong sandboxing. We introduce \\textbf{\\bench{}}, comprising \\textbf{81} feature-level biomedical engineering tasks across \\textbf{33} open-source repositories, \\textbf{8} translational domains, and \\textbf{8} languages. To construct it, we develop \\textbf{\\forge{}}, a multi-agent framework that extracts live-repository tasks, stress-tests contract-grounded scientific oracles under formula-free prompts, and evaluates patches in history-stripped, offline containers. Across six frontier reasoning models, top systems (\\texttt{GPT-6.2 Sol} and \\texttt{Claude Fable 5}) reach only \\textbf{49.4\\%} and \\textbf{45.7\\%} accuracy; open-source models trail proprietary ones by \\textbf{3.1$\\times$} while using \\textbf{27$\\times$} more tokens per solve, and \\textbf{33.3\\%} of tasks remain unsolved. Trajectory auditing reveals that \\textbf{86.1\\%} of true failures stem from scientific identification and realization rather than localization---over \\textbf{80\\%} of which pass agents' local tests while violating clinical conventions or repository contracts---and \\textbf{75.1\\%} attempt blocked upstream lookups, underscoring the need for hardened sandbox isolation."
+    "abstract": "Biomedical software can pass its tests and still produce a scientifically invalid result. Existing benchmarks offer limited coverage of this failure mode. Coding tasks drawn from public pull requests may expose solutions during pretraining, while biomedical agent benchmarks rarely test repository-level changes across languages against independent checks of scientific correctness. We introduce MedSWE-Bench, a benchmark of 81 feature-level tasks drawn from 33 open-source repositories across eight biomedical domains and eight programming languages. We construct the tasks with MedCarve, a multi-agent framework that derives tasks from repository source code, omits governing formulas from prompts, and tests whether hidden checks catch plausible scientific errors. Agents work in offline containers with repository history removed. Of the six reasoning models evaluated, GPT-6.2 Sol and Claude Fable 5 achieved the highest solve rates at 49.4% and 45.7%, respectively. All six models failed on 27 of the 81 tasks (33.3%). The two proprietary models averaged 3.1 times the solve rate of the four open-source models, which used 27 times as many prompt tokens per verified solution. Agents attempted to recover reference code in 75.1% of runs. An audit of 359 genuine failures found that 86.1% arose when agents misidentified a scientific requirement or implemented it incorrectly. More than 80% of patches in each of these two categories passed the agents' own tests, showing how a local test can reproduce the same scientific mistake as the code it checks."
   },
   {
     "id": "arxiv:2612.01508",
