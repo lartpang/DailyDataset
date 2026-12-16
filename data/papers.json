@@ -1,5 +1,293 @@
 [
   {
+    "id": "preprints:10.20944/preprints202612.1672",
+    "source": "Preprints.org",
+    "date": "2026-12-16",
+    "title": "Human Action Recognition from Kinect Skeletons Using Hip-Centred Joint Angles and Discrete Hidden Markov Models: Evaluation on the G3D Dataset",
+    "authors": [
+      "kawther Smari"
+    ],
+    "url": "https://doi.org/10.20944/preprints202612.1672.v1",
+    "abstract": "Skeleton coordinates returned by a depth camera change whenever the user turns, so a recogniser trained on one orientation can fail on another. We describe each frame by eight inter-limb angles measured in a coordinate system attached to the pelvis, which makes the description insensitive to the user's heading and to where the user stands. The angle vectors are vector-quantised into six codewords, and each action is modelled by a five-state banded left-to-right discrete hidden Markov model trained with Baum-Welch. On G3D (ten performers, twenty-two actions in seven sequences, three repetitions each), with half of the recordings used for training, the mean recognition rate is 79.46%, and it reaches 86.00% on the fighting sequence. We show which angles separate punches, kicks and the guard, and we identify joint jumps caused by occlusion as the main source of error.",
+    "version": 1
+  },
+  {
+    "id": "preprints:10.20944/preprints202612.1597",
+    "source": "Preprints.org",
+    "date": "2026-12-15",
+    "title": "Microclimatic Monitoring in the Tunka Depression: A Spatiotemporal Dataset and Online Data Portal",
+    "authors": [
+      "Nadezhda Voropay",
+      "Dmitry Golubets",
+      "Oksana Vasilenko",
+      "Anastasiya Manole"
+    ],
+    "url": "https://doi.org/10.20944/preprints202612.1597.v1",
+    "abstract": "High-resolution meteorological data with large spatial and temporal coverage are essential for understanding natural and climatic processes in mountainous regions. However, such datasets often suffer from fragmentation, making it difficult to access tools for their spatial analysis. This paper presents a spatio-temporal meteorological dataset for the Tunka depression, located in the southwestern Baikal region. The dataset includes daily mean air temperatures from August 2009 to July 2025 across 45 observation sites, and reconstructed annual mean air temperature for 1934-2022 across 38 observation sites located at different altitudes ranging from 720 to 2120 m above sea level. An interactive online portal has been developed to facilitate data access and analysis, offering geospatial visualization capabilities, dynamic time series plotting, and flexible tools for downloading data according to user requirements. All data have undergone rigorous quality control and are openly available under a Creative Commons Attribu-tion (CC BY 4.0) license. This resource offers a user-friendly and open environment for exploring meteorological patterns in mountainous region of Eastern Siberia. Users can interact with adjustable spatial visualizations, additional thematic layers, and download observational data from individual sites. This allows researchers to quickly assess microclimatic variability and gather information necessary for further analysis.",
+    "version": 1
+  },
+  {
+    "id": "preprints:10.20944/preprints202612.1571",
+    "source": "Preprints.org",
+    "date": "2026-12-15",
+    "title": "Security and Safety in Multimodal Large Language Models: A Benchmark-Driven Analysis of Attacks, Hallucinations, and Defenses",
+    "authors": [
+      "Subikshaa Ramachandran",
+      "Hisham A. Kholidy"
+    ],
+    "url": "https://doi.org/10.20944/preprints202612.1571.v1",
+    "abstract": "Multimodal Large Language Models (MLLMs) are becoming more widely used in areas like healthcare, cybersecurity, and autonomous systems due to their ability to reason across different types of data, including text and images. This expanded capability also introduces a broader and less well-understood risk surface spanning security, safety, and privacy. This paper surveys and synthesizes recent research on four major vulnerability classes in MLLMs: (i) multimodal jailbreaks and prompt-injection attacks, (ii) hallucinations and robustness failures, (iii) privacy and sensitive-information leakage, and (iv) stealthy backdoors and model-stealing threats. Anchoring the discussion in findings reported by recent benchmarks and evaluations, we summarize how state-of-the-art systems can remain highly vulnerable; for example, studies report high attack success rates under out-of-distribution (JOOD) jail-breaks (e.g., 63% ASR on GPT-4V in Bombs/Explosives and 74% Hacking) and limited hallucination-detection performance (e.g., GPT-4o achieves 40.59% average F1IoU on MHALO, whereas the specialized detector HALODET-4B reaches 53.76%). We then review representative defense directions, including decoding-time controls (e.g., OPERA, IMMUNE), training-time safety alignment with synthetic embeddings (SEA), and suppression or rejection-based strategies, highlighting recurring limitations such as brittleness under distribution shift, incomplete coverage across modalities, and weak generalization across threat types. Overall, we argue for lifecycle-aware threat modeling, benchmark-driven evaluation ecosystems, and continuous deployment-time monitoring to support the secure and responsible use of MLLMs in real-world applications.",
+    "version": 1
+  },
+  {
+    "id": "preprints:10.20944/preprints202612.1550",
+    "source": "Preprints.org",
+    "date": "2026-12-15",
+    "title": "Deep Reinforcement Learning Versus Classical Benchmarks in Cryptocurrency-Inclusive Portfolios: A Systematic Review and Meta-Analysis",
+    "authors": [
+      "I Gede Christian Adiputra",
+      "Brodjol Sutijo Suprih Ulama",
+      "Febriliyan Samopa"
+    ],
+    "url": "https://doi.org/10.20944/preprints202612.1550.v1",
+    "abstract": "Deep reinforcement learning (DRL) is widely used to build portfolio management systems, and most published studies report that DRL agents outperform classical allocation rules in cryptocurrency markets. This systematic review and meta-analysis assess how large and how robust that advantage is. Scopus and Google Scholar were searched in October 2026 for studies in which a DRL agent allocated a portfolio containing at least one cryptocurrency and reported out-of-sample Sharpe ratios for the agent and a non-DRL baseline after transaction costs. Annualised Sharpe-ratio differences with Jobson–Korkie–Memmel variances were pooled using random-effects models stratified by data frequency. Twelve studies (33 test windows) were included. In four hourly or daily studies with USD-denominated returns, DRL agents did not significantly outperform their baselines (difference 0.82; 95% CI −0.75 to 2.38). In eight 30-minute backtests measured in Bitcoin, the advantage was more than ten times larger on any common scale and remained significant against each study's strongest classical baseline. Data frequency, numeraire, test length and algorithm family coincide in this literature. Large reported DRL gains therefore appear confined to short, commission-only backtests measured in Bitcoin. We propose minimum evaluation standards for DRL trading systems.",
+    "version": 1
+  },
+  {
+    "id": "arxiv:2612.25133",
+    "source": "arXiv",
+    "date": "2026-12-15",
+    "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+    "authors": [
+      "Benjamin Huth",
+      "Daniel Murnane"
+    ],
+    "url": "https://arxiv.org/abs/2612.25133",
+    "abstract": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different datasets, particle selections and definitions of a matched track. We compare graph neural network (GNN) and transformer track-finders with the combinatorial Kalman filter (CKF) tracks of the open ColliderML dataset, on simulated top-quark pair events at a pileup of 200, with one common evaluation. We first establish which published models scale to this high-luminosity environment out of the box. To improve performance, we then explore 37 configurations at a pileup of 0, across graph-based models, object condensation, binned track parameters, MaskFormers and others. We select three representative MaskFormers and train them at a pileup of 200. With a matching that requires a track-particle overlap of at least 90%, the most performant of the configurations achieves 93.31% efficiency, compared with 92.73% for the GNN pipeline and 82.92% for the CKF tracks. At high transverse momentum, the CKF tracks are still the most efficient. We release the code, the trained models and the evaluation."
+  },
+  {
+    "id": "arxiv:2612.25039",
+    "source": "arXiv",
+    "date": "2026-12-15",
+    "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+    "authors": [
+      "Andrew Ryan"
+    ],
+    "url": "https://arxiv.org/abs/2612.25039",
+    "abstract": "A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store against the host's transcript. We give both for LCM-X, our Lossless Context Management (LCM) plugin for Hermes Agent, through v0.30.4. We state the retention half of losslessness as an occurrence contract: each occurrence in the host's transcript is stored, a replay creates none, and doubt favours a marked copy; some cases stay open. Against a stub host, its cases reproduced one known shipped loss: a changed reply without timestamp or message id was not stored. In twelve chats on a real gateway, every final-transcript row had a stored match, but retries, undos and outside deliveries often left visible second copies. A storage audit of v0.30.4 and v0.30.3 printed FAIL on 3 and 2 pairs of rows; a later hand check explained all five, and a log check found a distinct stored match for each of the 932 prompts sent per version in 938 calls. LCM-X's leaderboard rows cannot stand in for that audit: these v0.28.0-era rows ran no compaction and no host ingest path, and test full-text plus vector retrieval over raw messages and a 1,200-character prefix of each session, not LCM. Among reproduced scores, they placed second of 13 on LongMemEval (used in development), led OmniMemEval BEAM by 1.08 and 3.57 points whose uncertainty these data cannot estimate, and placed fifth to eighth on three others; with platform-side answering and scoring and a disclosed local embedder, they placed fourth of 20 and 65th of 89 on two AML Cycle 2 boards. Such scores need care: a text matcher found none of one PersonaMem-v2 category's 509 dev gold turns in the delivered context, and only one is verbatim in the ingested 32k histories."
+  },
+  {
+    "id": "arxiv:2612.24993",
+    "source": "arXiv",
+    "date": "2026-12-15",
+    "title": "Can Vision-Language Models Follow the References in Architectural Drawings? A Benchmark of Grounded Links",
+    "authors": [
+      "Kamil Sabbagh",
+      "Anastasia Volkova",
+      "Bayar Pak",
+      "Anastasia Antsiferova",
+      "Arina Chumachenko",
+      "Valentin Khrulkov",
+      "Andrey Kuznetsov"
+    ],
+    "url": "https://arxiv.org/abs/2612.24993",
+    "abstract": "Drawing sets are read by following links: a dimension gives the distance between two elements, a code names a door, a callout bubble opens a detail on another sheet. No drawing benchmark scores such links with boxes at both ends. We present one. Links are derived by rules from source files, on a CAD tier (Chinese metric plans) and a PDF tier (US bid sets), and kept only if they pass an objective test of the printed value, code width or referenced sheet; a synthetic tier adds links known by construction: 46,445 links of five types. We do not aim to beat the frontier model; we measure it against open-weight systems that run on-premise, since many drawings are confidential and some may not leave the premises. Open VLMs prompted zero-shot on the whole image fail (at most 0.04 on CAD links, 0.25 on callouts). On callout sources of PDFs with a text layer, a detector-plus-reader pipeline (0.88) beats GPT-5.5 by 0.44 [0.15, 0.57] and is not separated from GPT-6 Astra given the sheet index (0.93; one run, contamination not excluded). Dimensions stay unsolved: on covered links of 95 drawing-disjoint blocks, geometry reaches 0.34 and Astra given the scale 0.35 when the whole element must be boxed, and Astra leads (0.63 against 0.39) under a post-hoc rule that a box need only centre on the line. The target figure of a cross-sheet reference has no definition in the file, and its ground-truth tier moves Astra's two-call chain from 0.60 to 0.87. The tests check the source end of a link, not its target, so we audited a sample by hand: three annotators mark 0.955 of 290 decided dimension links correct (0.79 counting unsure) and, almost entirely from one annotator, 0.95 of callout sources and 0.85 of figure boxes; CAD tags (0.20) and the synthetic types stay unconfirmed. Links, protocol and systems are released; sheet renders await permission."
+  },
+  {
+    "id": "arxiv:2612.24948",
+    "source": "arXiv",
+    "date": "2026-12-15",
+    "title": "Engineered Physical Memory in Quantum Neuromorphic Hardware: Photonic Quantum Memristors, Non-Markovian Dynamics and an Environmental Time-Series Benchmark",
+    "authors": [
+      "Domenica Dibenedetto",
+      "Salahuddin Nur"
+    ],
+    "url": "https://arxiv.org/abs/2612.24948",
+    "abstract": "Physical memory that is usually treated as an imperfection in quantum devices may be useful for temporal processing. We set out how to test this for quantum neuromorphic hardware built from photonic quantum memristors. In such devices, memory can sit in a classical measurement record, in a retained optical mode coupled to a structured environment, or in both, and these carriers act on timescales that differ by many orders of magnitude. We review the relevant neuron models, open-system theory and photonic experiments, and propose a reference neuron model, a memristive optical mode coupled to a pseudomode, in which each memory mechanism has its own control. Its controls include a fixed-setting Markovian model with matched stationary coherent response and a classical coupled-mode model with the same auxiliary state. Together they support separate tests of three claims: that retained memory helps, that non-Markovian dynamics helps, and that the quantum implementation contributes. For each claim, we specify the hardware route and the inputs and observables that can test it, including two-photon interference with joint-count features as the selected quantum control. We also define a retrospective benchmark on satellite active-fire detections with mechanism-matched classical baselines, and quantitative stage-gates. This roadmap reports no experimental results; it defines experiments designed to test these claims."
+  },
+  {
+    "id": "arxiv:2612.24740",
+    "source": "arXiv",
+    "date": "2026-12-15",
+    "title": "VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images",
+    "authors": [
+      "Ashkan Mirzaei",
+      "Ximing Lu",
+      "Muhammad Khalifa",
+      "Aviral Kumar",
+      "Karan Sapra",
+      "Atefeh Sohrabizadeh",
+      "Yejin Choi",
+      "Jan Kautz",
+      "David Acuna"
+    ],
+    "url": "https://arxiv.org/abs/2612.24740",
+    "abstract": "We experimentally identify a limitation of static visual datasets for training multimodal reasoning models with RLVR: each image stays tied to a fixed question that provides learning signal only for some models, and only until they master it. Yet the same images and their annotations can support questions that recover that signal and increase the complexity of the reasoning task. We argue that visual datasets should be represented as a generative process over images, annotations, and reasoning operations, with questions generated during training at the policy's learning frontier, and during evaluation at increasing difficulty until the model fails. We instantiate this vision in VisualReasoningGym, a framework that repurposes existing datasets into adaptive, verifiable RLVR datasets that connect perception to reasoning. It samples atomic visual tasks per image as individual questions and composes their answers using parametric reasoning programs, ranging from algebraic expressions and recurrences to combinatorials. The model must answer each visual question from the image and carry out the reasoning operation on its own answers to get the final answer. Rollout feedback adjusts compositional difficulty dynamically. We evaluate VisualReasoningGym as (1) a source of on-policy RL training data and (2) a benchmark to measure compositional proficiency. During evaluation, even the best of 7 frontier models completes 8 difficulty levels of our benchmark on only 71.4% of images. During training, continuing RLVR from Qwen3-VL-8B raises held-out accuracy by +17.9 points and pass@5 compositional proficiency from 4.68 to 6.07 of 8 levels (within the range of the frontier models evaluated zero-shot). The gains transfer to 11/14 external benchmarks and to another model family, Nemotron-Omni (+7.6 accuracy points)."
+  },
+  {
+    "id": "arxiv:2612.24500",
+    "source": "arXiv",
+    "date": "2026-12-15",
+    "title": "SynREACH: A Synthetic Dataset and Benchmark for Embodiment-Conditioned Motion-Inducing Contactability",
+    "authors": [
+      "Chiel de Dood",
+      "Albert Gassol Puigjaner",
+      "Kostas Alexis"
+    ],
+    "url": "https://arxiv.org/abs/2612.24500",
+    "abstract": "The regions of an object that a robot can physically interact with in order to induce motion depend on the robot's morphology, kinematics and configuration. However, existing 3D affordance datasets describe object interaction regions without considering embodiment-specific differences. To overcome this limitation, we introduce SynREACH, a synthetic dataset for embodiment-conditioned motion-inducing contactability of objects, generated through large-scale robot-object contact simulations in Isaac Sim and Isaac Lab. SynREACH records interactions between 385 objects and four different robot embodiments: ANYmal-C, Ridgeback-Franka, Unitree H1 and Clearpath Jackal. The dataset associates object surface contacts that induce motion with the robot body parts that generated them, and includes robot and object states to compute the induced object motion. Additionally, we process the raw contact data to provide per-point labels indicating which robot body part can contact them and the resulting object translation and rotation directions. Finally, we introduce a benchmark for predicting these embodiment-conditioned motion-inducing contact maps from object geometry and robot embodiment, comparing multiple architectures and embodiment representations. Across the benchmark, the models achieve up to 0.650 mask Intersection over Union (IoU) and 0.710 body-part classification accuracy, showing that embodiment-conditioned motion-inducing contactability can be learned from synthetic interaction data."
+  },
+  {
+    "id": "arxiv:2612.24352",
+    "source": "arXiv",
+    "date": "2026-12-15",
+    "title": "Modality-View Collaborative Expert Learning for Multi-Modal Aerial Person Re-Identification: A New Benchmark",
+    "authors": [
+      "Fuhu Wu",
+      "Zhixing He",
+      "Xixi Wan",
+      "Zi Wang",
+      "Aihua Zheng",
+      "Dong Geng"
+    ],
+    "url": "https://arxiv.org/abs/2612.24352",
+    "abstract": "Multi-modal aerial person re-identification (ReID) aims to retrieve the same pedestrian across images captured by unmanned aerial vehicles (UAVs) using complementary multi-modal information. Unlike conventional ground multi-modal ReID or single-modal aerial ReID, this task simultaneously faces modality heterogeneity caused by different imaging mechanisms and severe viewpoint variations introduced by dynamic UAV motion. However, existing methods are not designed to handle both challenges jointly. To this end, we propose the Modality-View Collaborative Expert (MVCE) network, a unified framework for multi-modal interaction and aerial viewpoint enhancement. We first design a Modality Mutual Enhancement (MME) block that enhances local fine-grained details and global context across modalities. We then propose a View-Aware Mixture of Experts (VA-MoE) module to model aerial viewpoint variations. VA-MoE applies Feature Rotation Augmentation (FRA) to simulate spatial rotations in the feature space and routes the rotated features to shared and view-specific experts. We also construct MAP1233, a large-scale benchmark dedicated to multi-modal aerial person ReID. It contains 131,628 images in spatially aligned RGB and thermal infrared (TIR) pairs, captured by a UAV with coaxial dual lenses under daytime and nighttime conditions, at different flight altitudes, and from diverse viewpoints. On MAP1233, MVCE achieves 53.1% mAP and 67.0% Rank-1 accuracy, outperforming the best ground multi-modal and UAV single-modal methods by 4.1% and 4.7% mAP, respectively."
+  },
+  {
+    "id": "arxiv:2612.24283",
+    "source": "arXiv",
+    "date": "2026-12-15",
+    "title": "Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems",
+    "authors": [
+      "Wanfang Yang",
+      "Zechen Bai",
+      "Weiming Han",
+      "Zijian Zhang",
+      "Rui Yan",
+      "Fuwei Zhang",
+      "Min Li",
+      "Alex Jinpeng Wang"
+    ],
+    "url": "https://arxiv.org/abs/2612.24283",
+    "abstract": "Intelligent systems that operate in the real world, whether generating future predictions, executing embodied instructions, or interpreting complex visual scenes, share a common prerequisite: the ability to reason about when and why events occur. Despite this shared dependency, multimodal large language models (MLLMs), world models, and vision-language-action systems (VLAs) have historically been evaluated in isolation, with no unified framework for exposing their common limitations in temporal reasoning and event progression understanding. We introduce Orderbench, which identifies temporal ordering as a natural intersection across these model families and enables task-aligned evaluation under a shared event-centric data foundation. Orderbench adapts this foundation to each model family's strengths: frame ranking for MLLMs, task progress estimation for VLAs, and future-frame prediction for world models. The resulting benchmark contains 4,000 event sequences spanning the Daily Life and Robot domains. Extensive experiments show that even advanced models struggle substantially: in the two ordering-based protocols, the best performance remains below 40% accuracy, with gaps of approximately 10-20 percentage points between daily and robotic scenarios. We further investigate training-free contextual and reasoning strategies, together with supervised fine-tuning. The results show that structured context and explicit relational reasoning yield modest gains, while supervised adaptation more clearly improves complete-sequence recovery. We believe Orderbench will support future research on temporally robust and causally aware world models and embodied AI systems."
+  },
+  {
+    "id": "arxiv:2612.24124",
+    "source": "arXiv",
+    "date": "2026-12-15",
+    "title": "OmniMRExam: A Comprehensive Multimodal Benchmark and a Vision-Language Model for Multi-Sequence MRI Understanding",
+    "authors": [
+      "Heming Dong",
+      "Yibing Fu",
+      "Yihao Niu",
+      "Jun Zhao",
+      "Haoyuan Hu",
+      "Hongming Shan",
+      "Wei Ji",
+      "Lai Jiang",
+      "Mai Xu",
+      "Huidong Xie"
+    ],
+    "url": "https://arxiv.org/abs/2612.24124",
+    "abstract": "Magnetic resonance imaging (MRI) relies on multiple sequences that provide complementary information, making their joint interpretation essential for clinical diagnosis. Despite recent advances in medical multimodal large language models (MLLMs), existing approaches and benchmarks predominantly focus on individual 3D volumes or specific anatomical regions, leaving their ability to integrate information across MRI sequences insufficiently evaluated. To address this gap, we introduce OmniMRExam, a large-scale, multicenter MRI benchmark comprising 4,177 examinations, 44,140 3D image volumes, and 8,500 vision-language tasks from over 15 clinical centers, covering 53 anatomical sites across seven body regions. Our systematic evaluation of 25 MLLMs across eight clinical dimensions reveals substantial limitations in quantitative multi-sequence reasoning and susceptibility to hallucinations. Motivated by these findings and the computational challenges of multi-sequence interpretation, we introduce OmniMR, a native 3D MLLM featuring spatially guided visual token merging to efficiently integrate information across MRI sequences. OmniMR outperforms the strongest baseline by 5.85 percentage points in closed-ended visual question answering and achieves the highest scores across all three report generation metrics, while reducing visual tokens per volume by 75%. The code, model, and benchmark will be released on https://github.com/Frankenstein2026/OmniMRExam."
+  },
+  {
+    "id": "arxiv:2612.24081",
+    "source": "arXiv",
+    "date": "2026-12-15",
+    "title": "HAVABench: A Fine-Grained Benchmark for Human-Centric Joint Audio-Video Generation",
+    "authors": [
+      "Zijin Zhou",
+      "Zihan Jin",
+      "Yi Jiang",
+      "Yitian Tu",
+      "Jiadi Su",
+      "Ethan Chern",
+      "Pengfei Liu"
+    ],
+    "url": "https://arxiv.org/abs/2612.24081",
+    "abstract": "Recent advances in joint audio-video generation have enabled models to synthesize compelling human-centric videos with speech, environmental sounds, and synchronized actions. Existing benchmarks have advanced evaluation, but their coverage is often shaped by available automatic metrics. Specialist evaluators provide useful quantitative signals, yet scalar outputs offer limited diagnostic detail, while broad dimensions such as realism or visual quality may not fully distinguish specific generation failures. We introduce HAVABench, a failure-driven, metric-first diagnostic benchmark for human-centric audio-video generation. Human experts first collect recurring failures and organize them into six modality-hierarchical dimensions and 20 fine-grained metrics. For each metric, we define what capability is tested and what evidence should be checked in the generated video. We then design generation prompts, evaluation questions, and evaluator routes from these definitions, producing over 1,300 video cases. Expert-constrained autoresearch refines the prompts and metric-specific questions on development generators without changing the expert-defined metrics. HAVABench also enforces modality-isolated evaluation: audio metrics use audio only, video metrics use muted video, and cross-modal metrics use both. MLLMs provide scores and explanations, while specialist models provide complementary measurements. Experiments across representative generators reveal distinct failure profiles and metric-dependent ranking changes that aggregate scores cannot show."
+  },
+  {
+    "id": "arxiv:2612.24001",
+    "source": "arXiv",
+    "date": "2026-12-15",
+    "title": "HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning",
+    "authors": [
+      "Kan Wei",
+      "Hengyu Lin",
+      "Xukun Zhu",
+      "Jiahui Cui",
+      "Yanru Wang",
+      "Lang Sun",
+      "Luxiao Xu",
+      "Zhan Chen",
+      "Min He",
+      "Yinglu Liu",
+      "Haoran Zhou",
+      "Lei Wang",
+      "Xinyu Zhao",
+      "Jing Yao"
+    ],
+    "url": "https://arxiv.org/abs/2612.24001",
+    "abstract": "Vision-language models (VLMs) are now widely applied in Earth observation, yet their ability to understand photovoltaic (PV) infrastructure and support energy-oriented assessment remains unevaluated, and whether the additional bands of multispectral imagery can be exploited for such understanding is untested. To fill this gap, we introduce HelioBench, a multispectral remote sensing vision-language benchmark for global PV assessment and energy reasoning. HelioBench contains 6,374 Sentinel-2 images, with 26,397 Question Answering (QA) pairs in the Instruct set and 7,138 QA pairs in the Bench set, and has three characteristics: 1) Global and long-term: the imagery spans six continents and covers observations from 2018 to 2026; 2) Type-diverse and multispectral: it covers major PV deployment types using 12-band imagery beyond conventional RGB inputs; and 3) Multi-task: 23 tasks evaluate five capabilities, from scene understanding and spatial grounding to temporal analysis and energy-benefit reasoning. We evaluate 13 general-purpose and remote-sensing VLMs, revealing substantial limitations in quantitative assessment, grounding, energy reasoning, and structured instruction following. Instruction fine-tuning on HelioBench raises Qwen3.5-9B from 23.0% to 50.7% average accuracy and produces more balanced accuracy across PV categories. The task-dependent gains from multispectral fine-tuning highlight the value of HelioBench in making explicit how modern VLMs can better exploit spectral evidence for PV understanding."
+  },
+  {
+    "id": "arxiv:2612.23946",
+    "source": "arXiv",
+    "date": "2026-12-15",
+    "title": "IHCBench: A Benchmark of Immunohistochemistry Reading, Scoring and Panel Reasoning for Generative Vision-Language Models",
+    "authors": [
+      "Wenchuan Zhang",
+      "Chengyang Zhang",
+      "Xiaoyan Wu",
+      "Ting Yin",
+      "Chen Shu",
+      "Jie Chen",
+      "Shuwan Zhang",
+      "Zhang Zhang",
+      "Fengling Li",
+      "Yuhao Yi",
+      "Jiancheng Lv",
+      "Hong Bu"
+    ],
+    "url": "https://arxiv.org/abs/2612.23946",
+    "abstract": "Clinical immunohistochemistry (IHC) reading spans low-level chromogen sensing, mid-level cell and compartment attribution, and high-level rule-based scoring and panel reasoning. Whole-image evaluations of generative vision-language models (VLMs) collapse this into low-level shortcuts: where chromogen volume suffices, none of 20 openly released generative VLMs significantly beats a colour-only probe, and random splits leak patients and genes. We introduce IHCBench, a cell-grounded, workflow-aligned IHC benchmark: 33,173 questions in 38 groups (24,069 images) disentangling mid-level cellular reading (IHCBench-Read: isolated HPA10M split, mIF-restained sections and circled cells), clinical quantification (IHCBench-Score: assessability, declining, three-class cell counts, field ranking and biomarker scoring) and high-level diagnostic reasoning (IHCBench-Know: panel and guideline questions from a pathologist-reviewed 2,418-fact table), plus IHCBench-Hard (2,991 questions). Answers require exact correctness and are anchored to constant and colour baselines. Across 33 accuracy groups, 20 openly released generative VLMs (1.3-13.3B) reach at most 59.4% on any group (median 15.6%), and at least one significantly beats colour in three of 25 groups (median: none). On IHCBench-Hard, four larger openly released generative VLMs (12.0-31.1B) average 23.0-39.5% overall; reasoning lifts one generative VLM's text score from 35.6% to 54.5% but image parts by $\\le$5.8 points. Closed-source generative VLMs score high on text (92.0-100.0%) yet struggle in the visual middle: $\\le$44.0% on paired cell types, $\\le$4.0% on PD-L1 cell counts (human readers: 15.5%), and none beating colour on laboratory tiles. Vision-token probes indicate that stain is encoded visually while language-to-cell readout and counting remain bottlenecks. Data and code: https://github.com/Wenchuan-Zhang/IHCBench"
+  },
+  {
+    "id": "arxiv:2612.23783",
+    "source": "arXiv",
+    "date": "2026-12-15",
+    "title": "FIELD: A Prospective Cross-Sport Benchmark for Language-Model Forecasting and Information Use",
+    "authors": [
+      "Yiran Zhao",
+      "Lu Zhou",
+      "Ruyi Chen",
+      "Chiyu Zhang",
+      "Jiati Tang",
+      "Xiaogang Xu",
+      "Jiafei Wu",
+      "Liming Fang",
+      "Zhe Liu"
+    ],
+    "url": "https://arxiv.org/abs/2612.23783",
+    "abstract": "Forecasting unresolved events requires models to use evolving evidence, express uncertainty, and update beliefs, yet how observable information use and belief updating relate to forecast quality remains unclear. Sports provide a natural testbed for studying these relationships, with scheduled events, verifiable outcomes, and meaningful intermediate states. We introduce FIELD, a dynamic, prospective cross-sport benchmark for early and near-event forecasting of how sporting events unfold and end. FIELD freezes forecasts and observable workflow records before each event, enabling assessment of both predictive quality and information use. We evaluate seven frontier language-model systems on 232 football, basketball, and baseball events. Across sports, forecast performance is strongest for final Outcome, while richer score distributions and trajectories remain harder. We further find that better trajectory forecasts are associated with better outcome forecasts; observable workflow does not reliably track forecast quality; and later forecasts mostly refine probabilities rather than change the leading prediction. A separate STEP study prospectively tests whether these findings can be translated into a structured forecasting procedure, with effects varying substantially across events. A subsequent prospective cohort provides independent evidence for the trajectory--Outcome association and further tests diagnosis-motivated forecasting procedures, illustrating FIELD's role as a continuously usable evaluation and research framework."
+  },
+  {
+    "id": "arxiv:2612.23763",
+    "source": "arXiv",
+    "date": "2026-12-15",
+    "title": "Multimodal tactile dataset of 1,854 garments under motion-controlled robotic sliding",
+    "authors": [
+      "Takekazu Kitagishi",
+      "Michikuni Eguchi",
+      "Yuichi Hiroi",
+      "Takefumi Hiraki"
+    ],
+    "url": "https://arxiv.org/abs/2612.23763",
+    "abstract": "Friction-induced sound and vibration from stroking a garment are closely related to its tactile properties. They depend on the fabric and on the speed, direction and force of the stroke. However, no public dataset records them across diverse commercial garments, which hinders comparison between garments. Here we present the ZOZO Garment Tactile Dataset, a multimodal tactile dataset of 1,854 second-hand commercial garments under motion-controlled robotic sliding. A robot stroked 2,096 garment surfaces under 80 conditions (eight directions, five speeds, two forces), four times each. The dataset contains frictional sound, triaxial acceleration and normal force from 670,720 strokes, with photographs, surface scans and fiber composition. A frictional-sound classifier identified surfaces in held-out repeats with 98.1% accuracy, indicating that recordings are repeatable and distinguish surfaces. Accuracy fell to 49.3-86.2% when both directions along one sliding line were withheld, indicating that recordings depend on sliding direction. The dataset can help develop technologies that analyze and convey tactile properties of clothing, such as remote tactile communication and fabric design."
+  },
+  {
     "id": "arxiv:2612.23670",
     "source": "arXiv",
     "date": "2026-12-15",
@@ -2634,6 +2922,8 @@
       "Chibike Aniagor",
       "Nicholas Bature",
       "Princess Emmanuella Anyanwu",
+      "Oluwadarasimi Oguntuase",
+      "Gerald Nweya",
       "Abiodun Adereni"
     ],
     "url": "https://arxiv.org/abs/2612.14539",
@@ -3357,7 +3647,7 @@
       "Monish Soundar Raj"
     ],
     "url": "https://arxiv.org/abs/2612.11940",
-    "abstract": "Temporal video benchmarks are meant to reward models that watch the video. We show that, to a large degree, they reward two statistics of the annotations instead: how long the annotated moments last, and how evenly event boundaries are spaced. A predictor that never reads a frame (returning the whole video, a fixed window, or a regular grid of boundaries) earns 79% of the best published score on the median of nine main grounding benchmarks (47% across all 15 with a published comparison), is at or above most published video LLMs on six of nine, and ties a strong supervised boundary detector on Avg F1. In our own runs, three of eight open video LLMs score below predicting the whole video on ActivityNet Captions, and in an exploratory control two frontier models are only 3 to 4 points above it, although shuffling their frames costs them 12 to 19. The labels also decide which models rank first. Scored against the original labels and the TimeLens re-annotation of the same videos, open video LLMs are ranked partly differently (Kendall's $τ_b$ = 0.50 for 8 models on ActivityNet Captions, 0.16 for 10 on Charades-STA). On ActivityNet, the pre-registered confirmatory benchmark, removing predicted length adds little ($τ_b$ = 0.57): the re-annotation reorders models, and the reordering is not a length artifact. On Charades-STA, a replication, length accounts for most of the difference ($τ_b$ 0.16 to 0.82), and shrinking the original labels to the re-annotated length reproduces the reordering. On QVHighlights the label sets agree more ($τ_b$ = 0.78), but short of the pre-registered margin. We release floorcheck, which reports content-free floors and length-calibrated scores for any prediction file, the per-query predictions of every model we ran, and a reporting checklist."
+    "abstract": "Temporal video benchmarks, such as moment retrieval, grounded question answering and event boundary detection, are read as measures of how well a model watches the video. We report three findings. First, much of their score is available without watching: returning the whole video, a window fitted on the training labels, a model that reads only the question, or evenly spaced boundaries score from the annotations alone, as blind baselines showed before video LLMs; yet in an LLM-assisted audit with rules fixed in advance, only three of the 47 papers behind today's comparison tables report one. On the median of nine grounding benchmarks such a content-free floor reaches 47% of the best same-split result when neither side uses the benchmark's training annotations and 66% when both may, and on Kinetics-GEBD nine evenly spaced boundaries per clip come within 0.008 F1 of the newest unsupervised method. Second, the evaluation protocol can decide whether a model clears the floor: on ActivityNet Captions three of the eight open video LLMs that pass our parse rule score below the whole-video guess, and changing only the prompt and parser moves one from 9.0 mIoU above it to 1.6 below. Third, in a pre-registered test with ten models (eight on the confirmatory benchmark), re-annotation reorders models on Charades-STA, where it shortened the windows of the sentences it kept, and answer length accounts for it, replicating a pilot. On ActivityNet Captions, the confirmatory benchmark, the shorter moments come from new, finer-grained questions instead; the primary pool reorders, but not once the reproduction check sets two models aside, and the length explanation is not supported. We recommend reporting floor-normalised mIoU with the protocol and label set, and release floorcheck, every model's per-query predictions and a reporting checklist."
   },
   {
     "id": "arxiv:2612.11863",
@@ -3937,7 +4227,7 @@
       "Colin Son"
     ],
     "url": "https://arxiv.org/abs/2612.19135",
-    "abstract": "Surgical knowledge work is visual and sequential. A surgeon reads anatomy from cross-sectional imaging, endoscopy, angiography and operative video; decides whether and how to operate; recognizes what is in the operative field; and manages the course that follows. Benchmarks for medical language and vision-language models test isolated questions, mostly text or single radiology and pathology images, and do not follow a patient through an operation. We introduce SurgBoardBench, 60 surgical cases across 12 specialties, each adapted from a published, consented, open-access case report and presented as four linked stages: diagnosis, operative decision, intraoperative recognition and postoperative management. The 240 stages carry 276 clinical views, including 95 video clips presented as 700 timestamped stills, and are scored against 720 weighted rubric criteria by a blinded grader whose every credited criterion must be supported by a verified quotation from the answer. We evaluated nine multimodal models under byte-identical inputs. Claude Opus 5.5 scored 84.8 (95% CI 81.6-87.7) and was significantly ahead of all other models, followed by Qwen4-Max (79.5), Gemini 4 Carbon (77.4), Kimi K3.1 Pro (75.2) and GPT-6.2 Sol (67.4). Four medical-domain models scored 16.2 to 46.9. The intraoperative stage, built around operative video, was the hardest stage for most models, and misreading of the images or video accounted for 33 of 101 sampled missed criteria on stages with views. Scores did not differ significantly between cases published earlier and those published within months of the models' release. SurgBoardBench measures the visual, procedural reasoning that distinguishes surgery and separates current models clearly."
+    "abstract": "Surgical knowledge work is visual and sequential. A surgeon reads anatomy from cross-sectional imaging, endoscopy, angiography and operative video; decides whether and how to operate; recognizes what is in the operative field; and manages the course that follows. Benchmarks for medical language and vision-language models test isolated questions, mostly text or single radiology and pathology images, and do not follow a patient through an operation. We introduce SurgBoardBench, 60 surgical cases across 12 specialties, each adapted from a published, consented, open-access case report and presented as four linked stages: diagnosis, operative decision, intraoperative recognition and postoperative management. The 240 stages carry 276 clinical views, including 95 video clips presented as 700 timestamped stills, and are scored against 720 weighted rubric criteria by a blinded grader whose every credited criterion must be supported by a verified quotation from the answer. We evaluated eleven multimodal models on identical inputs. The six general-purpose models scored 67.4 to 84.8 and the five medical-domain models 16.2 to 46.9. Claude Opus 5.5 scored 84.8 (95% CI 81.6-87.7), significantly ahead of every other model. GPT-6.3 Astra scored 76.8 (73.0-80.3), a gain of 9.3 points over GPT-6.2 Sol (95% CI 5.2-13.3). MedGemma 2 26B scored 19.3 (16.1-22.4). Intraoperative recognition was the lowest-scoring stage for nine models. Misreading images or video accounted for 42 of 126 sampled missed criteria on stages with views. No model scored significantly higher on the earlier half of the published cases. SurgBoardBench measures how well models use visual evidence to make decisions across the course of a surgical case."
   },
   {
     "id": "arxiv:2612.10129",
