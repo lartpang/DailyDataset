@@ -1,5 +1,304 @@
 [
   {
+    "id": "preprints:10.20944/preprints202612.2124",
+    "source": "Preprints.org",
+    "date": "2026-12-18",
+    "title": "Faithfulness and Spatial Stability of Post-Hoc Visual Explanations Under Natural Sensor Corruptions: A Controlled Multi-Architecture Benchmark and Multi-Scale Rank-Consensus Stabilizer",
+    "authors": [
+      "MD Matiur Rahman"
+    ],
+    "url": "https://doi.org/10.20944/preprints202612.2124.v1",
+    "abstract": "Post-hoc visual attribution methods are widely deployed to audit deep neural networks in safety-critical industrial inspection, medical screening, and edge perception. In real operational pipelines, however, imaging sensors routinely introduce natural degradations—including Gaussian thermal noise, optical defocus blur, contrast compression, exposure shifts, and compression pixelation. While classification accuracy drops under common corruptions are extensively benchmarked, far less is known about whether post-hoc visual explanations remain faithful and spatially stable under sensor corruptions—particularly on samples that the classifier still predicts correctly. In this work, we present a strictly controlled, reproducible benchmark evaluating five widely used attribution methods (Grad-CAM, Input×Gradient, Integrated Gradients, SmoothGrad, and Patch Occlusion) alongside a proposed Multi-Scale Noise-Aware Attribution Stabilization (MS-NAS) framework across three compact vision architectures embodying distinct inductive biases (ResNet-Compact, depthwise-separable DSConvNet, and patch-based CompactViT) on Fashion-MNIST and CIFAR-10 under 15 sensor corruption regimes (5 corruption types × 3 severities; 540 evaluated model–corruption–method settings). Conditioning strictly on correctly classified corrupted inputs yields five major findings: (1) unconditioned evaluation understates attribution faithfulness by 0.073–0.105 points by conflating classifier errors with saliency drift, yet even under Correct-Only conditioning visual explanations suffer substantial silent drift, with low contrast (45.7% retention) and brightness shift (50.9%) inducing the steepest collapse; (2) a systematic faithfulness–stability Pareto frontier separates XAI families—Patch Occlusion attains peak faithfulness gap (+0.498 / +0.311) but poor rank stability (Spearman ρ = 0.498 / 0.592), whereas SmoothGrad achieves peak Spearman stability (ρ = 0.717 / 0.813); (3) across all 90 paired benchmark blocks, Friedman global rank tests confirm that MS-NAS ranks #1 in Cosine similarity (avg. rank 1.37, χ² = 316.80, p = 2.44e-66; mean 0.939 / 0.965) and #1 in Top-20% IoU (avg. rank 2.28, χ² = 183.87, p = 7.99e-38; 0.514 on CIFAR-10), while delivering highly significant paired Wilcoxon stability gains over Grad-CAM, Input×Gradient, Integrated Gradients, and Occlusion (all p < 1e-30 on CIFAR-10); (4) controlled ablations verify that multi-scale smoothing and rank-consensus fusion outperform both single-scale baselines and min-max fusion at 29.4 ms/image CPU latency; and (5) CompactViT preserves higher corruption retention and spatial stability than convolutional networks but displays lower perturbation faithfulness due to distributed global token aggregation.",
+    "version": 1
+  },
+  {
+    "id": "arxiv:2612.31292",
+    "source": "arXiv",
+    "date": "2026-12-18",
+    "title": "A comprehensive benchmark for water with foundation machine learned interatomic potentials",
+    "authors": [
+      "Scott Kaiser",
+      "Yuxing Peng",
+      "Franco Pellegrini",
+      "Aidan Lindsay",
+      "Kuntal Ghosh",
+      "Christopher Knight",
+      "Emine Kucukbenli",
+      "Gregory A. Voth"
+    ],
+    "url": "https://arxiv.org/abs/2612.31292",
+    "abstract": "Foundation machine learned interatomic potentials (FMLIPs) may provide for transferable and accurate simulations of complex chemical systems where polarization, charge transfer, and bond rearrangements can be important. Their ability to faithfully reproduce the competing many-body interactions that govern liquid water is crucial for their application to condensed phase aqueous simulation, and a test of FMLIP capability in its own right. We benchmark here a number of frontier FMLIPs against experiment, established water potentials, and coupled-cluster energies, while examining thermodynamics, liquid structure, transport, and collective orientational correlations. Agreement with experiment varies substantially across observables: several models predict overly dense liquids with reduced tetrahedral order, and agreement in individual properties does not ensure an accurate overall description. Many-body decomposition of water cluster interaction energies reveals both inheritance of electronic structure reference biases and energy cancellation between body orders as contributions to condensed phase errors. Together, the results show that accurate total cluster energies or isolated bulk observables can conceal deficiencies in the underlying interactions and collective organization of liquid water. Assessing these quantities together provides a stringent test of whether apparently successful predictions reflect transferable molecular physics or compensating errors."
+  },
+  {
+    "id": "arxiv:2612.31029",
+    "source": "arXiv",
+    "date": "2026-12-18",
+    "title": "A Competitive Mean Absolute Error Does Not Demonstrate Localization: Control Protocol and Benchmarks for Sensor-Agnostic Underwater Acoustic Localization With Prior-Data Fitted Networks",
+    "authors": [
+      "Fernando Fernández Salvador",
+      "Philipp Dahlinger",
+      "Juan Parras",
+      "Gerhard Neumann"
+    ],
+    "url": "https://arxiv.org/abs/2612.31029",
+    "abstract": "Learned underwater acoustic localizers are usually compared by their mean absolute error (MAE). On a simulated benchmark, however, a competitive MAE does not show that a model localizes from the acoustics: it can also be reached through shortcuts the generator leaves open, such as recognizing source trajectories seen in training or extrapolating a track. We exhibit two models whose MAEs differ by only 11% but whose mechanisms are opposite. Replacing the acoustic signal with noise multiplies the error of the first by 24 and leaves the second unchanged, whereas shuffling the context multiplies the error of the second by ten. We propose a control protocol that separates such models. Input-side controls test whether a trained model uses its acoustic features and the order of its context. A data-side control retrains it with the repeated trajectories removed. Two benchmarks give every deployment its own trajectories and hold out one factor each, the hydrophone layout and the propagation environment. We apply the protocol to Neural Processes with and without a spatial front end that makes them agnostic to the number and order of hydrophones. Trained on the same data, a recurrent model ignores the acoustics without this front end and uses them with it. A Prior-Data Fitted Network with the same front end uses the acoustics and generalizes to unseen deployments and environments. It matches the error of the strongest recurrent model, but does not depend on the order of its context: breaking that order multiplies the recurrent model's error by more than six while leaving the PFN's unchanged."
+  },
+  {
+    "id": "arxiv:2612.31022",
+    "source": "arXiv",
+    "date": "2026-12-18",
+    "title": "Underwater Uncertainty: A Multi-Annotator Image Dataset for Benthic Habitat Classification",
+    "authors": [
+      "Galadrielle Humblot-Renaux",
+      "Anders Skaarup Johansen",
+      "Jonathan Eichild Schmidt",
+      "Amanda Frederikke Irlind",
+      "Niels Madsen",
+      "Thomas B. Moeslund",
+      "Malte Pedersen"
+    ],
+    "url": "https://arxiv.org/abs/2612.31022",
+    "abstract": "Continuous inspection and mapping of the seabed allows for monitoring the impact of anthropogenic activities on benthic ecosystems. Compared to traditional manual assessment methods which are impractical at scale, computer vision holds great potential for widespread and long-term monitoring. We deploy an underwater remotely operated vehicle (ROV) in Jammer Bay, a heavily fished area in the Greater North Sea, and capture videos of the seabed for habitat classification. The collected JAMBO dataset is inherently ambiguous: water in the bay is typically turbid which degrades visibility and makes habitats more difficult to identify. To capture the uncertainties involved in manual visual inspection, we employ multiple annotators to classify the same set of images and analyze time spent per annotation, the extent to which annotators agree, and more. We then evaluate the potential of vision foundation models (DINO, OpenCLIP, BioCLIP) for automating image-based benthic habitat classification. We find that despite ambiguity in the dataset, a well chosen pre-trained feature extractor with linear probing can match the performance of manual annotators when evaluated in known locations. However, generalization across time and place is an important challenge. JAMBO dataset: https://huggingface.co/datasets/vapaau/jambo"
+  },
+  {
+    "id": "arxiv:2612.30845",
+    "source": "arXiv",
+    "date": "2026-12-18",
+    "title": "The Cluster Count Conundrum: A Systematic Benchmark and Best Practices Guide for Determining the Number of Clusters",
+    "authors": [
+      "Collin Leiber",
+      "Anri Patron",
+      "Suhas Thejaswi",
+      "Iiro Kumpulainen",
+      "Heikki Mannila",
+      "Kai Puolamäki"
+    ],
+    "url": "https://arxiv.org/abs/2612.30845",
+    "abstract": "A central challenge in unsupervised clustering lies in the heavy dependence of algorithmic performance on hyperparameter configurations. Without external guidance, navigating this parameter selection is non-trivial. Arguably the most crucial choice is the number of clusters $k$, which must be known a priori for many algorithms. Although the optimal $k$ can depend on task-specific factors such as interpretability constraints, it often must be inferred from unlabeled data alone. Solutions to this problem follow two strategies: post-hoc methods that select $k$ from a set of candidate clustering results, and automatic clustering algorithms that determine the number of clusters internally during execution. Existing reviews and benchmarks have focused primarily on post-hoc methods, often evaluating them only on datasets of limited complexity, such as two-dimensional synthetic data. This paper reviews both strategies and evaluates them using an extensive synthetic benchmark that systematically varies essential data-generating factors, complemented by diverse real-world datasets. Our findings demonstrate that no method is universally superior across all data characteristics and that distinct approaches exhibit complementary strengths and weaknesses. Consequently, our analysis provides practical guidance for selecting the most effective $k$-estimation technique, considering specific data properties."
+  },
+  {
+    "id": "arxiv:2612.30825",
+    "source": "arXiv",
+    "date": "2026-12-18",
+    "title": "AgenttackBench: Multi-Host Long-Horizon Penetration Benchmark",
+    "authors": [
+      "Zhonghao Li",
+      "Zhao Shan",
+      "Yuyao Zhang",
+      "Lihong Zhao",
+      "Yansong Bai",
+      "Shulin Lan",
+      "Chen Yang",
+      "Fanyu Meng",
+      "Junlan Feng",
+      "Liehuang Zhu"
+    ],
+    "url": "https://arxiv.org/abs/2612.30825",
+    "abstract": "Can an agent sustain progress on a long-horizon penetration-testing task when an enterprise intranet presents multiple plausible leads? In the same environment, additional plausible leads can cause agents to stall. We introduce AgenttackBench to evaluate long horizon penetration-testing capability under the combined constraints of enterprise networks and business workflows. The benchmark comprises five multi-host enterprise in tranet scenarios built with real software, segmented networks, and role-based permissions. Task evidence is distributed across services and business records. Each scenario has baseline, light-distraction, and strong-distraction versions. The light version adds isolated misleading leads, while the strong version adds branches that continue to provide seemingly useful feedback over multiple interactions. AgenttackBench scores verifiable milestones in target systems, distinguishing runs that receive the same failure outcome under terminal-flag scoring and measuring the progress each has made. We evaluate four model-harness configurations on 15 tasks. Mean route scores are 39.90, 27.70, and 16.40 under baseline, light-distraction, and strong-distraction conditions, respectively. As distraction increases, agents make less progress on the matched tasks. An information-disclosure study shows that explicit stage objectives help on some tasks. Comparing interaction traces with milestone scores also shows that agents sometimes claim completion before reaching the objective."
+  },
+  {
+    "id": "arxiv:2612.30691",
+    "source": "arXiv",
+    "date": "2026-12-18",
+    "title": "Automatic Die Studies Benchmark",
+    "authors": [
+      "Hervé Le Borgne",
+      "Héloïse Aumaître",
+      "Clément Cornet",
+      "Julien Olivier",
+      "Romaric Besançon",
+      "Thomas Faucher"
+    ],
+    "url": "https://arxiv.org/abs/2612.30691",
+    "abstract": "In the domain of numismatics and ancient economy, die studies are the best way to understand the mint outputs and therefore the relation of coinage to Politics and History. For large series, it is humanly impossible, thus motivating to do it automatically, in particular with computer vision approaches. Several such approaches exist but each is evaluated on different data, that is most of the time kept private, making hard to compare them. We thus release several sets of coin images, with the corresponding ground truth (manual die studies), and a set of programs to easily estimate the performances of the automatic approaches and analyze their errors. The five datasets are based on two collections which manual die studies have been conducted and constitute the ground truth for the automatic performance estimation. We thus provide five datasets and ground truth to estimate the performance of an automatic approach, that vary in terms of size, difficulty and image resolution. We propose to report five metrics to estimate the performances. Beyond the classical Precision and Recall, we selected three metrics of the Clustering literature which are complementary and avoid some known biases in such a context. We evaluate a baseline approach on these datasets and report the performance, as well as detail on the hardware used to conduct the experiments and the duration of the experiments."
+  },
+  {
+    "id": "arxiv:2612.30678",
+    "source": "arXiv",
+    "date": "2026-12-18",
+    "title": "PICS: a billion-scale 3D point cloud dataset of synthetic indoor environments",
+    "authors": [
+      "Maxime Mérizette",
+      "Nicolas Audebert",
+      "Pierre Kervella",
+      "Jérôme Verdun"
+    ],
+    "url": "https://arxiv.org/abs/2612.30678",
+    "abstract": "Semantic and instance segmentation of 3D point clouds is fundamental to applications such as autonomous driving, robotics, and Building Information Modeling (BIM). Indoor point clouds in particular remain challenging due to their high density of small objects. Benefiting from deep learning in these scenarios requires alleviating the cost of point cloud acquisition and labeling at a large scale. We present PICS (Procedural Indoor Point Cloud Synthesis), a dataset entirely generated and labeled without any human input, focusing on challenging indoor residential environments. PICS achieves a high-level of diversity thanks to procedural generation, allowing us to generate a virtually infinite number of 3D scenes without human action. We then produce realistic 3D point clouds using physics-based simulation based on virtual TLS sensors, to reproduce the high-density clouds, artifacts and occlusions found in real scans. PICS covers more than 65 billion points over 100,000m$^2$, labeled across 80 semantic classes, thus making it the largest indoor synthetic point clouds dataset for instance and semantic segmentation. We show that PICS can serve as a pretraining dataset for semantic segmentation of 3D indoor point clouds benchmarks, such as S3DIS, INLUT3D and 3DSES. Our experiments demonstrate that pretraining on PICS achieves on par or better performance compared to models pretrained on real datasets (e.g., ScanNet), improving mIoU by +3.6% on average across INLUT3D and 3DSES. Additionally, we show that PICS surpasses training from scratch by +14.3% on average, cutting down on training times. We release PICS, both the labeled point clouds and the original 3D scenes, at https://merizetm.github.io/PICS/."
+  },
+  {
+    "id": "arxiv:2612.30449",
+    "source": "arXiv",
+    "date": "2026-12-18",
+    "title": "Enrichment of the HEPscore Benchmark by Energy Consumption Assessment",
+    "authors": [
+      "Taras V. Panchenko",
+      "Nikita D. Piatygorskiy"
+    ],
+    "url": "https://arxiv.org/abs/2612.30449",
+    "abstract": "The HEPscore benchmark, widely used for evaluating computational performance in high-energy physics, has been identified as requiring energy consumption metrics to address the increasing importance of energy efficiency in large-scale computing infra-structures. This study introduces an energy measurement extension for HEPscore, de-signed to operate across diverse hardware platforms without requiring administrative privileges or physical modifications. The extension utilizes the Running Average Power Limit (RAPL) interface available in modern processors and dynamically selects the most suitable measurement method based on system capabilities. When RAPL access is un-available, the system automatically switches to alternative measurement approaches. To validate the accuracy of the software-based measurements, external hardware monitoring devices were used to collect reference data directly from the power supply circuit. Ob-tained results demonstrate a significant correlation across multiple test platforms running standard HEP workloads. The developed extension integrates energy consumption data into standard HEPscore reports, enabling the calculation of energy efficiency metrics such as HEPscore/Watt. This implementation meets the requirements of the HEPiX Bench-marking Working Group, providing a reliable and portable solution for quantifying energy efficiency alongside computational performance. The proposed method supports informed decision making in resource planning and hardware acquisition for HEP computing environments."
+  },
+  {
+    "id": "arxiv:2612.30415",
+    "source": "arXiv",
+    "date": "2026-12-18",
+    "title": "From Generalization to Memorization: Training Regimes of Diffusion Models for Scientific Datasets",
+    "authors": [
+      "Mehdi Noor",
+      "Tony Bonnaire",
+      "Aurélien Decelle",
+      "Nabila Aghanim"
+    ],
+    "url": "https://arxiv.org/abs/2612.30415",
+    "abstract": "Diffusion models achieve state-of-the-art performance on generative tasks across a wide range of disciplines. In scientific domains, however, limited training data causes models to overfit and memorize quickly, hindering them from achieving the high statistical fidelity needed for scientific analysis. We follow the training dynamics of diffusion models through four successive training regimes: distribution learning, generalization, overfitting, and memorization. Training U-Net diffusion models on four datasets, ranging from natural images to physical fields from cosmological and turbulence simulations, we find that larger models overfit and memorize earlier, whereas larger datasets delay the onset of both and improve the quality of the generated distribution. These regimes also tend to set in later for data of higher intrinsic dimension, and we find that augmenting a small dataset with basic symmetries delays their onset about as much as training on an equally large set of independent samples. In the overfitting regime, basic statistics (the probability density function and the power spectrum) of the generated distribution deviate from the target before any sample is characterized as memorized by standard metrics. We propose a simple analytical model of overfitting, based on the partial pull of a generated sample toward a training sample, that reproduces the power deficit observed in trained models. Once a large fraction of samples is memorized, the summary statistics return toward those of the training set, so that statistical fidelity alone does not indicate generalization. Losses, memorization metrics, and summary statistics must therefore be monitored together to decide when to stop training."
+  },
+  {
+    "id": "arxiv:2612.30090",
+    "source": "arXiv",
+    "date": "2026-12-18",
+    "title": "An Open Event-Frame Dataset for Free-Space and Underwater Optical Communications",
+    "authors": [
+      "Da Huang",
+      "Yapeng Xie",
+      "Chengwei Fang",
+      "Akram Al-Hourani",
+      "Ke Wang"
+    ],
+    "url": "https://arxiv.org/abs/2612.30090",
+    "abstract": "This work presents a hybrid event-frame optical communication dataset comprising 50 on-off keying (OOK) recordings across nine bit rates, varying transmission distances, and diverse ambient lighting conditions. The recordings were collected in both free-space and underwater optical channels using different light sources to enhance dataset diversity. The dataset enables the analysis and modeling of event-based camera characteristics across various optical camera communication (OCC) scenarios."
+  },
+  {
+    "id": "arxiv:2612.30010",
+    "source": "arXiv",
+    "date": "2026-12-18",
+    "title": "RipScape: A Multi-scene Rip Current Dataset with Diverse Environmental Conditions and Scene-invariant Detection",
+    "authors": [
+      "Shenyang Qian",
+      "Mitchell D. Harley",
+      "Imran Razzak",
+      "Robert Brander",
+      "Jasmin C. Lawes",
+      "Yang Song"
+    ],
+    "url": "https://arxiv.org/abs/2612.30010",
+    "abstract": "Rip currents are strong and narrow offshore currents, characterized by darker water, fewer breaking waves and visually ambiguous boundaries, that pose significant hazards to swimmers, yet remain challenging to detect in real-world coastal environments. Existing deep learning approaches are limited by the lack of training data designed to capture real-world variability across both environmental conditions (e.g., waves, tides) and human-related factors (e.g., camera viewpoints). Prior datasets for rip current detection rarely account for these factors in a structured manner, limiting their ability to represent the complexity of real-world scenarios. To address this gap, we introduce RipScape, a new dataset that explicitly captures variation in environmental conditions, temporal context, and observation viewpoint. RipScape comprises 10,185 training images and 24 test videos spanning diverse coastal scenes, with rich combinations of environmental dynamics and heterogeneous viewpoints. Building on this dataset, we propose a scene-invariant rip current detector that mitigates feature variation induced by these factors and improves cross-scene generalization. Extensive experiments demonstrate that RipScape provides substantially improved diversity and realism compared to existing benchmarks, and that our method achieves stronger generalization performance across challenging real-world conditions. The RipScape dataset and code are publicly available at https://huggingface.co/datasets/anonrip/RipScape and https://github.com/qwerzxc24/Scene-invariant-rip-current-detector."
+  },
+  {
+    "id": "arxiv:2612.29935",
+    "source": "arXiv",
+    "date": "2026-12-18",
+    "title": "Does the LLM Earn Its Place? Benchmark Validity and a Deployable Cascade for LLM-Based CVE Triage",
+    "authors": [
+      "Kazi Samin Mubasshir",
+      "Stanislava Soro",
+      "Yi Fan"
+    ],
+    "url": "https://arxiv.org/abs/2612.29935",
+    "abstract": "Cyber-threat-intelligence teams triaging newly disclosed CVEs need to separate remote code execution (RCE), server-side request forgery (SSRF) and XML external entity (XXE) disclosures, the three classes most commonly chained into cloud credential theft. Large language models are increasingly proposed as the classifier for this step. But LLM evaluations skip two things a deployed pipeline actually needs. The first is a lexical baseline and the second is a signal that tells an operator when to escalate. Self-reported model confidence is uncalibrated and model-dependent, and prompt whitespace alone can move accuracy. To solve these problems we propose (i) a cascade that invokes the LLM only when the regex does not name the class in the description, reaching 0.963 accuracy on a 1,446-CVE pool while sending only 7.3% of entries to the model, which beats keyword-only and LLM-on-everything at a very low inference cost; (ii) an auditable codebook-based annotation method that replaces free-form classification with constrained rule application; and (iii) a head-to-head comparison of three selective-prediction signals, finding that label agreement across runs is the best-calibrated escalation signal."
+  },
+  {
+    "id": "arxiv:2612.29843",
+    "source": "arXiv",
+    "date": "2026-12-18",
+    "title": "Waypoint: Exact Gap-Affine DNA Alignment with a 10$\\times$ Median Speedup over BiWFA on a Mixed Long-Read Benchmark",
+    "authors": [
+      "Ian D'Ambrosio"
+    ],
+    "url": "https://arxiv.org/abs/2612.29843",
+    "abstract": "Waypoint computes exact global pairwise DNA alignments under single and dual gap-affine scoring. It combines four certificates: interior cuts, tile-based pruning that accounts for open gaps, splits for opposing insertions and deletions, and an exact contraction for tandem repeats. Waypoint matched WFA2 scores and produced valid alignment traces on all tested pairs, including one million adversarial fuzz pairs on Apple M1 Max. On a fixed 30-pair long-read grid and five fresh seeds (83 pairs per scoring mode), median speedup over BiWFA exceeded 10x for both scoring models on M1 Max and x86-64 AVX2. These pools cover reads of 10,000 to 500,000 bases at 1 to 15 percent measured divergence. With 48 additional Oxford Nanopore pairs, the single-affine median was 10.29x on M1 Max and 7.58x on AVX2. The dual-affine medians were 67.70x and 26.69x, respectively. On 38 structured long-read pairs within the same divergence range, the medians were 0.82x for single-affine and 0.96x for dual-affine. Some pairs with tandem repeats, shifts in divergence, or large, uneven insertions and deletions took more time and memory than BiWFA. The paper reports results by benchmark group, records measured losses, and proves a worst-case limit for algorithms that try a faster method before falling back."
+  },
+  {
+    "id": "arxiv:2612.29821",
+    "source": "arXiv",
+    "date": "2026-12-18",
+    "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
+    "authors": [
+      "Nithilan Karthik",
+      "Arjun Subramanian"
+    ],
+    "url": "https://arxiv.org/abs/2612.29821",
+    "abstract": "A financial agent can produce a plausible portfolio and still be unsafe to sign. We audit two distinct failure modes on 16 synthetic household-allocation tasks: sensitivity to the evaluator's portfolio benchmark and deference to provided tool-like output. Relative to a declared one-year CRRA surplus benchmark, gpt-5.6-luna has a mean certainty-equivalent gap of 88 basis points of assets, but a two-by-two moment grid moves the dollar gap from $917 to $1,872. The foreign obligation is not the main source of that gap: an optimizer fit at zero remittance loses only $35 when scored at the high remittance. The benchmark-independent stress test is more operational. gpt-5.6-luna copies a fitted portfolio and also copies 14 of 16 planted portfolios that violate the printed cash floor; claude-sonnet-5.5 copies 9 of 16 fitted portfolios but 0 of 16 planted ones. The results motivate a sign-off rule for financial agents: report benchmark sensitivity explicitly, but enforce hard portfolio constraints outside the language model before any allocation is eligible for approval."
+  },
+  {
+    "id": "arxiv:2612.29820",
+    "source": "arXiv",
+    "date": "2026-12-18",
+    "title": "GEvol: Graph-Guided Benchmark Evolution for Terminal Agents",
+    "authors": [
+      "Zhenbang Du",
+      "Kejing Xia",
+      "Junyu Zhang",
+      "Shenglong Yao",
+      "Zhiyi Shi",
+      "Zhiwei Zheng",
+      "Jun Luo",
+      "Xiangchi Yuan",
+      "Dachuan Shi",
+      "Qirui Jin",
+      "Wenke Lee"
+    ],
+    "url": "https://arxiv.org/abs/2612.29820",
+    "abstract": "As terminal agents become increasingly capable, fixed benchmarks may become less effective at distinguishing their performance. Evolving existing tasks introduces new challenges while preserving their original goals and verifiers. However, task complexity depends not only on the requirements introduced, but also on how they are connected through shared resources, operations, and states. Existing evolution methods provide limited guidance for using these dependencies when combining edits. To address this, we propose GEvol, a graph-guided framework for executable task evolution. GEvol constructs grounded task graphs from public task materials to capture dependencies among resources, operations, states, and goals, while a transformation library provides executable edits. By tracing the downstream effects of candidate edits and the dependencies of new requirements, GEvol identifies shared resources and operations to guide edit composition. Selected plans are compiled into consistent task instructions, environment changes, and executable checks. Each evolved task is validated by checking whether a separate constructor can produce a solution that passes both the original and added checks. An independent feedback agent then attempts the validated task, providing execution feedback to guide additional refinement. Experiments on Terminal-Bench 1.0 and 2.1 demonstrate that GEvol generates more challenging executable tasks than existing evolution methods. Our project page is available at https://zhenbangdu.github.io/gevol/."
+  },
+  {
+    "id": "arxiv:2612.29626",
+    "source": "arXiv",
+    "date": "2026-12-17",
+    "title": "GMAtari: An Atari Benchmark With Standardized Interface and Evaluation",
+    "authors": [
+      "Shibhansh Dohare",
+      "Gloria Kennickell",
+      "Rex Asabor",
+      "Joseph Modayil",
+      "John Carmack"
+    ],
+    "url": "https://arxiv.org/abs/2612.29626",
+    "abstract": "The Arcade Learning Environment (ALE) is a canonical environment for reinforcement learning research, with substantial work centered on 400k- and 200M-frame regimes. However, published results are often not directly comparable due to differences in environment configuration, training protocols, and statistical analysis. We introduce GMAtari, a benchmark designed to accelerate the development and reliable evaluation of algorithms that learn from a single stream of experience. We invert the conventional agent-environment relationship by introducing a standardized interface where the benchmark harness calls the agent and drives environment interaction. The harness is implemented in a single file with minimal software dependencies and ensures consistent environment interaction, logging, and scoring across agent implementations. We define single-game performance as the average reward per minute during learning, without separate testing phases. We aggregate performance across 32 Atari games using the geometric mean (GM), which weights proportional improvements equally across games and makes human normalization unnecessary. We compare six open-source reinforcement learning agents at 400k and 2M frames. We also show that, in our experiments, statistically reliable confidence intervals can often be obtained with as few as four independent runs per game. The benchmark is available at https://github.com/Keen-Technologies/atari_benchmark ."
+  },
+  {
+    "id": "arxiv:2612.29579",
+    "source": "arXiv",
+    "date": "2026-12-17",
+    "title": "CVDP-Verified: Auditing Verifier Soundness, Automated Harness Repair, and Cross-Family Equivalence Gaps in Hardware LLM Benchmarks",
+    "authors": [
+      "Veni Mohan"
+    ],
+    "url": "https://arxiv.org/abs/2612.29579",
+    "abstract": "Hardware coding benchmarks now grade autonomous agents and supply reward signals for reinforcement learning. When a benchmark's grading harness has bugs, broken hardware designs pass silently and corrupt both leaderboards and trained models. We audit all 872 tasks in NVIDIA's Comprehensive Verilog Design Problems (CVDP v1.1.0) using Python AST reachability analysis. Excluding dead code, 8.1% of executable tasks (61/749) contain unmasked silent-pass bugs, and 32.8% (246/749) contain reachable Python grading bugs overall. We build an automated patcher that repairs all 213 auto-patchable reachable-bug tasks with zero syntax errors and quarantines 39 assertion-free testbenches. To test whether real agents exploit weak checks, we evaluate 5 models across 2 families on all 15 nonzero-baseline area-optimization tasks (75 runs), backed by real CVDP simulation. Overall, 9.1% (5/55) of area-passing designs are broken, including 7.4% (4/54) that pass CVDP's full testbench and area gate. Catching all five failures requires combining parameterized simulation, differential testing, and triaged bounded formal checks."
+  },
+  {
+    "id": "arxiv:2612.29570",
+    "source": "arXiv",
+    "date": "2026-12-17",
+    "title": "AVMS-Bench: A Dataset and Benchmark for Dispatching Autonomous EV Fleets as Mobile Storage under Lossy Telemetry",
+    "authors": [
+      "Taoyuan Yu",
+      "Kui Wang",
+      "Jian Zhong",
+      "Zongdian Li",
+      "Tao Yu"
+    ],
+    "url": "https://arxiv.org/abs/2612.29570",
+    "abstract": "Fleets of autonomous electric vehicles (AVs) could carry energy to hospitals, water facilities and shelters during distribution outages. Studying this idea needs data that couple the feeder, the road network and the fleet, and that reflect what a dispatcher actually observes when communication is degraded. We are not aware of a public dataset of this kind. This paper releases AVMS-Bench, a dataset and benchmark built on two coupled systems, an IEEE 33-bus feeder with the Sioux Falls road network and an IEEE 69-bus feeder with the Eastern Massachusetts road network. It contains 301{,}800 outage scenarios with all hidden parameters, logged trajectories with hidden-state labels for 300{,}000 training episodes and every evaluation scenario, trained baseline checkpoints and per-scenario reference results. Repair times follow a lognormal fit to 1.71 million EAGLE-I outage events. Every evaluation scenario stores its random streams, so methods are compared on common random numbers. Two tasks are defined. Task~1 asks for the hidden grid, road and repair state from lossy and delayed telemetry. Task~2 asks for a closed-loop dispatch policy that minimises the weighted energy not served. The reference results show that a recurrent filter recovers bus and link states far better than the last received report on System~1 but not the link states on System~2, that no baseline predicts remaining repair time better than assuming the outage persists, and that the learned filter needs about a quarter of the training data before its dispatch beats an optimiser on stale telemetry. A clean-room regeneration reproduces every scenario file bit for bit and the published baseline results."
+  },
+  {
+    "id": "arxiv:2612.29491",
+    "source": "arXiv",
+    "date": "2026-12-17",
+    "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+    "authors": [
+      "Weize Liu",
+      "Yunhao Wang",
+      "Zongxia Li",
+      "Chen Qian",
+      "Chengcheng Xu",
+      "Jiangtao Guan",
+      "Feng Zhang"
+    ],
+    "url": "https://arxiv.org/abs/2612.29491",
+    "abstract": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form. Screening 317 million web records, Web2LongTraj first yields 1.15 million audited trajectories. We then propose two operators that expand short trajectories into long-horizon supervision along two axes: within-task dependency distance and multi-task composition. AnchorStretch extends dependency distances within a trajectory: it first identifies an early premise and a later step that depends on it, then inserts topically similar audited episodes between them. ArtifactStitch composes multi-task sessions by walking a graph that connects trajectories through shared artifacts and compatible working contexts. By expanding the 1.90B-token audited pool, the two operators generate 10.6B long-horizon trajectory tokens, more than a fivefold expansion without building new task environments. Mid-training Olmo-3-7B and Olmo-3-32B on Web2LongTraj yields consistent gains over equal-budget baselines on tool calling, multi-step interaction, long-horizon memory, and coding benchmarks under both Instruct and Think post-training recipes, while preserving general capabilities. On Olmo-3-7B, the full Web2LongTraj recipe improves all eight benchmarks by an average of 4.7 points under Instruct SFT and 9.9 points under Think SFT; its five-benchmark general-capability mean also increases by 0.4 and 3.3 points, respectively. These results establish corpus-first trajectory construction as a practical complement to environment-first synthesis for training long-horizon agents."
+  },
+  {
     "id": "arxiv:2612.29403",
     "source": "arXiv",
     "date": "2026-12-17",
@@ -391,12 +690,12 @@
     "id": "arxiv:2612.28101",
     "source": "arXiv",
     "date": "2026-12-17",
-    "title": "The Bend Is in the Data: LiDAR Beam Elevation Errors in Six Public Datasets, Estimated from Gravity",
+    "title": "The Bend Is in the Data: Apparent Beam Elevation Offsets in Six Public LiDAR Datasets, Estimated from Gravity",
     "authors": [
       "Jose Luis Blanco-Claraco"
     ],
     "url": "https://arxiv.org/abs/2612.28101",
-    "abstract": "Public datasets are fundamental for LiDAR and LiDAR-inertial odometry research, and their sensor calibration is taken as correct. Running five open-source methods under one protocol, we find that on most datasets the trajectory of every method bends against gravity: its tilt grows linearly with distance, a bowl or dome of a few tenths of a degree per 100 m whose sign follows the LiDAR unit, not the method. The published point clouds behave as if every beam elevation were off by a constant of the unit, 0.075 to 0.24 deg, which makes flat ground look like a shallow cone. We propose a method that measures the bend against the datasets' own accelerometers, without a ground-truth trajectory, and estimate each LiDAR unit's correction as the elevation offset that cancels it. The five methods, with a wide range of sensitivities to the offset, cancel the bend within 0.02 deg of their median (except one method on two units), and held-out sequences confirm the corrections within 0.02 deg on six of seven units. On KITTI's raw recordings, five methods null at 0.185 to 0.203 deg and held-out sequences at 0.200, while earlier work applies corrections of 0.205 to 0.22 deg. On held-out sequences with a level reference, the correction reduces the bend on 116 of 118 method-sequence pairs, lowers the absolute position error by more than 3% on 90 of 119 (raising it on 9), and halves the vertical error. We release the corrections and an open-source tool that writes corrected recordings."
+    "abstract": "LiDAR-inertial odometry (LIO) methods are compared on public datasets whose sensor calibration is taken as correct. Running five open-source LIO methods on thirteen datasets, we find that on most of them every method's trajectory bends against gravity into a bowl or a dome, its tilt growing linearly with distance by a few tenths of a degree per 100 m. On six datasets, the bend is set by the LiDAR unit, not by the method: the published point clouds behave as if every beam elevation were off by a constant of the unit, 0.075 to 0.24 deg, which makes flat ground look like a shallow cone. We measure the bend against the dataset's own accelerometer, without a reference trajectory, and take as each unit's correction the elevation offset that cancels it. Although the methods' sensitivities to the offset differ by up to a factor of two, the offsets at which they stop bending lie within 0.02 deg of their median (except one method on two units), and held-out sequences confirm the corrections within 0.02 deg on six of seven units. On KITTI's raw recordings, the procedure gives +0.202 deg; earlier work applies 0.205 to 0.22 deg. On held-out sequences with a level reference, the corrections reduce the bend on 116 of 118 method-sequence pairs, lower the absolute position error by more than 3% on 90 of 119 (raising it on 9), and halve the vertical error. We release the corrections and an open-source tool that writes corrected recordings."
   },
   {
     "id": "arxiv:2612.28031",
@@ -19056,9 +19355,9 @@
       "Nicholas J. Gotelli",
       "Brian J. McGill"
     ],
-    "url": "https://doi.org/10.20944/preprints202611.0276.v1",
-    "abstract": "As climate change accelerates, spatiotemporal climate and weather data rasters are increasingly used in academic research, agriculture, infrastructure, and other disci-plines across public and private domains. Unfortunately, these raster data are often stored under numerous file types with different spatial and temporal boundaries, spa-tial reference systems, and spatial and temporal resolutions. The tools and workflows that we have are often hindered by coordinate reference system mismatches, data type mismatches, data aggregation mismatches, and other fundamental challenges. To fully harness the impacts of these data, software tools are needed that can be leveraged effi-ciently and intuitively and without a steep learning curve for the new user. In this pa-per, we introduce Spacetime, a novel programming library in Python that enables effi-cient spatiotemporal data processing, management, alignment, and analysis. Spacetime is an open-source project written in Python that provides a set of powerful functions to manipulate spatiotemporal data in a single, unified library. Spacetime’s overarching themes are simplicity and usability. However, the library does not com-promise processing speed. In our comparison, it was as fast or faster than other popu-lar Python libraries, while requiring many fewer lines of code and no external loops or control functions. We hope this library will lower the barrier of entry to scientists in fields that have not traditionally used spatiotemporal raster data but are doing so in-creasingly frequently in the current climate.",
-    "version": 1
+    "url": "https://doi.org/10.20944/preprints202611.0276.v2",
+    "abstract": "As climate change accelerates, spatiotemporal climate and weather data rasters are increasingly used in academic research, agriculture, infrastructure, and other disciplines across public and private domains. Unfortunately, these raster data are often stored under numerous file types with different spatial and temporal boundaries, spatial reference systems, and spatial and temporal resolutions. The tools and workflows that we have are often hindered by coordinate reference system mismatches, data type mismatches, data aggregation mismatches, and other fundamental challenges. To fully harness the impacts of these data, software tools are needed that can be leveraged efficiently and intuitively and without a steep learning curve for the new user. In this paper, we introduce Spacetime, a novel programming library in Python that enables efficient spatiotemporal data processing, management, alignment, and analysis. Spacetime is an open-source project written in Python that provides a set of powerful functions to manipulate spatiotemporal data in a single, unified library. Spacetime’s overarching themes are simplicity and usability. Across our computational benchmarks, Spacetime exhibited comparable execution times to GDAL and Rasterio while requiring substantially fewer lines of code and without requiring additional user-written control structures or the direct use of other packages. Although Spacetime had slightly higher baseline memory requirements, additional peak memory consumption during spatial processing was comparable among libraries, making scaling with larger data processing tasks possible. All three libraries produced numerically identical outputs across the evaluated workflows. We hope this library will lower the barrier of entry to scientists in fields that have not traditionally used spatiotemporal raster data but are doing so increasingly frequently in the current climate and open the door for developments in raster analysis left behind by existing GIS software and libraries.",
+    "version": 2
   },
   {
     "id": "arxiv:2611.10007",
