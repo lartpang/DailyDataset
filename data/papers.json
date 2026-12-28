@@ -1,5 +1,64 @@
 [
   {
+    "id": "preprints:10.20944/preprints202612.2866",
+    "source": "Preprints.org",
+    "date": "2026-12-25",
+    "title": "Toward Reliable Intelligence in High-Stakes Domains: A Survey of Financial Benchmarks",
+    "authors": [
+      "Sijie Dong",
+      "Weixuan Wang",
+      "Yifan Zhu",
+      "Zhi Zhang",
+      "Peng Lu",
+      "Yuanhao Sun",
+      "Jiang-Ming Yang",
+      "Wei Wu"
+    ],
+    "url": "https://doi.org/10.20944/preprints202612.2866.v1",
+    "abstract": "As large language models (LLMs) and LLM-based agents are increasingly explored for financial applications, robust evaluation is essential for understanding their capabilities and limitations. However, differences in benchmark construction, task coverage, and evaluation protocols complicate benchmark selection and the interpretation of reported progress. This survey presents a systematic analysis of financial benchmarks through three complementary perspectives: benchmark characteristics, task requirements, and evaluation methods. We first establish common comparison dimensions covering data curation, evaluation properties, and provenance and adoption. We then organize benchmarks into six static task families and three agent task families based on task objectives and interaction protocols. We further examine outcome-based, stepwise, and trajectory-based evaluation, clarifying the evidence each provides about financial capabilities and its diagnostic limitations. Building on these analyses, we discuss the limitations of existing benchmarks and outline future directions for benchmark construction, execution, and analysis. Together, these perspectives provide a basis for informed benchmark selection and use, meaningful interpretation of model performance, and the development of more reliable and practically relevant financial evaluation.",
+    "version": 1
+  },
+  {
+    "id": "preprints:10.20944/preprints202612.2762",
+    "source": "Preprints.org",
+    "date": "2026-12-25",
+    "title": "Frequency-Specific Analysis of Transient-Evoked Otoacoustic Emissions in Shortened Analysis Windows. Part A: Frequency-Specific Response Loss in Adult Reference Datasets",
+    "authors": [
+      "Stavros Hatzopoulos",
+      "Giovanna Zimatore",
+      "Piotr H. Skarzynski"
+    ],
+    "url": "https://doi.org/10.20944/preprints202612.2762.v1",
+    "abstract": "Background/Objectives:Time–frequency analyses have shown that the low-frequency components of the transient-evoked otoacoustic emission (TEOAE) arrive late, and that shorter analysis windows improve the signal-to-noise ratio. However, the loss of response in each frequency band, and its variability across subjects, have not been quantified. In this first part of a two-part study, we measured how much of the TEOAE response is lost in each band when the TEOAE window is shortened. Methods:We re-analyzed 303 TEOAE recordings from 226 subjects in six adult normative datasets. The reproducible response was measured in three bands (0.5–1, 1–2 and 2–4 kHz). We calculated the percentage of this response discarded if the analysis stopped at 12, 14, 16 or 18 ms instead of 20.48 ms, and counted the subjects who kept at least 95% of their response. Results:At 14 ms, the median low-frequency loss ranged from 13.4% to 25.1% across datasets (about 0.6–1.3 dB in band level). In the largest dataset, the median loss was 20.3% at 0.5–1 kHz, 6.2% at 1–2 kHz and 1.0% at 2–4 kHz; only 12 of 64 subjects kept at least 95% of their low-frequency response, compared with 54 of 67 at 2–4 kHz. Conclusions:Shortening the analysis window removes mainly the low-frequency TEOAE, and a small median loss does not guarantee a small loss in each subject. Frequency-specific analysis windows, deserve clinical evaluation; Part B examines whether the discarded late response is detectable above noise.",
+    "version": 1
+  },
+  {
+    "id": "preprints:10.20944/preprints202612.2707",
+    "source": "Preprints.org",
+    "date": "2026-12-24",
+    "title": "OpenIDSBench: A Reproducible Multi-Dataset, Leakage-Aware Benchmark for Intrusion Detection Under Distribution Shift and Operational Constraints",
+    "authors": [
+      "Miguel Arcos-Argudo",
+      "Gabriela Guevara-Segarra",
+      "Rodolfo Bojorque"
+    ],
+    "url": "https://doi.org/10.20944/preprints202612.2707.v1",
+    "abstract": "Machine-learning-based intrusion detection systems (IDSs) are often evaluated under favorable training and testing conditions that may overestimate their robustness and operational suitability. This study introduces OpenIDSBench, a reproducible, leakage-aware benchmark that jointly evaluates predictive performance, sensitivity to distribution shift, ranking stability, and computational efficiency. Five representative models—Logistic Regression, Decision Tree, Random Forest, XGBoost, and Multi-Layer Perceptron—were evaluated on UNSW-NB15, CICIDS2017, and CSE-CIC-IDS2018 under three dataset-specific protocol stages ranging from IID-oriented splits to more demanding official, temporal, source/day, attack-family, and cleaned/decontaminated settings. Results show that strong IID performance does not reliably translate to shifted conditions: on CSE-CIC-IDS2018, models exceeding 0.96 MCC under the IID-oriented protocol approached zero MCC under distribution shift. XGBoost achieved the best descriptive average MCC rank; however, the Friedman test and Nemenyi post-hoc comparisons found no statistically significant differences among the five models. Multi-objective Pareto analysis further showed that predictive ranking and operational suitability differ: Decision Tree remained non-dominated in all nine harmonized dataset–protocol blocks. OpenIDSBench therefore demonstrates that reliable IDS model selection requires jointly considering evaluation protocol, data quality, robustness, predictive performance, and operational cost while preserving experimental traceability and reproducibility.",
+    "version": 1
+  },
+  {
+    "id": "preprints:10.20944/preprints202612.2684",
+    "source": "Preprints.org",
+    "date": "2026-12-24",
+    "title": "Do Federal CIO Risk Ratings Predict IT Project Overruns? An Archive and Benchmark of the Federal IT Dashboard, 2009–2026",
+    "authors": [
+      "Flavia Abane Ayolka"
+    ],
+    "url": "https://doi.org/10.20944/preprints202612.2684.v1",
+    "abstract": "Federal law requires every agency's Chief Information Officer (CIO) to monitor information technology (IT) investments and report their risk, and since 2009 those ratings have been published on the Federal IT Dashboard. In April 2026 the Office of Management and Budget announced that the Dashboard would be sunset. We archived all twelve of its IT Portfolio data feeds in December 2026, with a SHA-256 provenance log, and built from them a harmonized benchmark of 4,284 finished projects in 608 investments across 26 agencies, completed between 2009 and 2026. Against the plan on file, 5.2% of projects finished 10% or more over budget and 4.6% finished 10% or more late; 63.2% reported a final cost exactly equal to plan. We then asked whether the CIO rating in force when a project started predicted its outcome. On 1,471 rated projects (125 overruns) it did not: the area under the ROC curve was 0.484 (95% cluster-bootstrap interval 0.417–0.553), and projects that started under a low-risk rating overran 9.17% of the time against 8.10% for the rest. Comparing projects within the same agency moved the AUC to 0.548 (0.486–0.614), and in a model with project and agency controls the odds ratio for a low-risk rating was 0.602 (p = 0.062). Across ten specifications no pooled AUC interval excluded 0.5; two within-agency intervals excluded it narrowly, with AUCs near 0.56. Out of sample, the rating added at most 0.01 to the AUC of a model built on project size, length, type and agency. We publish the archive (DOI 10.5281/zenodo.25388815), the benchmark with reference-class tables by investment type and size (DOI 10.5281/zenodo.25491255), and the code that rebuilds every number in this paper.",
+    "version": 1
+  },
+  {
     "id": "arxiv:2612.41423",
     "source": "arXiv",
     "date": "2026-12-24",
